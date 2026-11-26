@@ -10,7 +10,7 @@ from contextlib import closing
 ROOT=Path(__file__).resolve().parent
 DATA=Path(os.getenv('ARCHIVE_DATA',str(ROOT/'data'))); DATA.mkdir(parents=True,exist_ok=True)
 DB=DATA/'archive.sqlite3'
-VERSION='8.0'
+VERSION='9.0'
 RENDER_URL=os.getenv('RENDER_EXTERNAL_URL','').strip().rstrip('/')
 SECURE=os.getenv('ARCHIVE_SECURE_COOKIE','1' if RENDER_URL else '0')=='1'
 def configured_origin(value):
@@ -91,7 +91,7 @@ def progress_clean(o):
     return out
 
 class Handler(BaseHTTPRequestHandler):
-    server_version='ChronicleArchive/8.0'
+    server_version='ChronicleArchive/9.0'
     def setup(self):super().setup();self.connection.settimeout(15)
     def headers_common(self):
         self.send_header('X-Content-Type-Options','nosniff');self.send_header('Referrer-Policy','no-referrer');self.send_header('X-Frame-Options','DENY');self.send_header('Permissions-Policy','camera=(), microphone=(), geolocation=()')
@@ -147,14 +147,15 @@ class Handler(BaseHTTPRequestHandler):
                     elif path=='/api/chapter':
                         if not valid_key(k):raise HTTPError(400,'Chương không hợp lệ.')
                         v=c.execute('SELECT count FROM views WHERE chapter=?',(k,)).fetchone();r=c.execute('SELECT AVG(score) a,COUNT(*) n FROM ratings WHERE chapter=?',(k,)).fetchone()
-                        comments=[dict(x) for x in c.execute("SELECT comments.id,name,body,created,comments.user_id FROM comments JOIN users ON users.id=comments.user_id WHERE chapter=? AND status='approved' ORDER BY comments.id DESC LIMIT 100",(k,))]
+                        comments=[dict(x) for x in c.execute("SELECT comments.id,name,body,created,comments.user_id,users.role AS author_role FROM comments JOIN users ON users.id=comments.user_id WHERE chapter=? AND status='approved' ORDER BY comments.id DESC LIMIT 100",(k,))]
                         for comment in comments:
+                            comment['verified']=comment.pop('author_role')=='admin'
                             comment['mine']=bool(u and comment.pop('user_id')==u['id']) if u else False
                             comment.pop('user_id',None)
                         own=c.execute('SELECT score FROM ratings WHERE chapter=? AND user_id=?',(k,u['id'])).fetchone() if u else None
                         result={'views':v[0] if v else 0,'average':round(r['a'],1) if r['a'] is not None else None,'ratings':r['n'],'own':own[0] if own else None,'comments':comments}
                     elif path=='/api/progress':self.require(u);result={'progress':json.loads(u['progress'])}
-                    elif path=='/api/admin/comments':self.require(u,True);result={'comments':[dict(x) for x in c.execute("SELECT comments.id,chapter,name,body,status,created,(SELECT COUNT(*) FROM comment_reports WHERE comment_id=comments.id) AS reports FROM comments JOIN users ON users.id=comments.user_id WHERE status IN ('pending','approved') ORDER BY reports DESC, CASE status WHEN 'pending' THEN 0 ELSE 1 END, comments.id DESC LIMIT 200")]}
+                    elif path=='/api/admin/comments':self.require(u,True);result={'comments':[dict(x) for x in c.execute("SELECT comments.id,chapter,name,body,status,created,(users.role='admin') AS verified,(SELECT COUNT(*) FROM comment_reports WHERE comment_id=comments.id) AS reports FROM comments JOIN users ON users.id=comments.user_id WHERE status IN ('pending','approved') ORDER BY reports DESC, CASE status WHEN 'pending' THEN 0 ELSE 1 END, comments.id DESC LIMIT 200")]}
                     else:raise HTTPError(404,'Không tìm thấy API.')
                     self.reply(result);return
                 if path in ('/api/register','/api/login'):

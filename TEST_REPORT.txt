@@ -1,4 +1,6 @@
-V8 — kiểm thử cục bộ
-PASS test_v8.py: V7 → V8 SQLite trên DB thử nghiệm; tài khoản, session, bookmark, tiến độ, chương đã đăng, bình luận cũ; đăng trực tiếp, báo cáo, ẩn/khôi phục, tự xóa; quyền sở hữu, chặn URL/email/số điện thoại, báo cáo trùng và giữ bình luận chờ duyệt.
-PASS test_ui_v8.py: Chromium/Playwright, HTML nạp trực tiếp; 50 chương đạt độ dài, 10 chủ đề, 479 mục Wiki/10 bài dài, bộ lọc, mobile 390px, URL lỗi, tùy chọn chủ đề, giao diện bình luận với API giả lập.
-Chưa kiểm thử tích hợp browser với server Render thực, chưa cài PWA trên thiết bị thật, chưa kiểm toán bảo mật/kiểm thử tải lớn. Không có dữ liệu/tài khoản thật trong gói.
+V9.0 — kiểm thử cục bộ
+PASS: 60 chương Part 1 đều 2.000–5.000 chữ theo bộ đếm JS. Ch. 51–60: 2478, 2291, 2371, 2283, 2428, 2369, 2399, 2450, 2676, 2962; tổng 24707. Tổng Part 1: 170548.
+PASS: SQLite V8→V9 với DB thử nghiệm, tài khoản/phiên/tiến độ/bình luận/đánh giá/chương Admin cũ giữ nguyên; integrity_check ok.
+PASS: dấu tích dựa trên role admin, cả bình luận V8 và bình luận mới; reader gửi role/verified không tự nâng quyền; direct comments, report/hide/delete, Origin reject.
+PASS: Chromium nạp HTML trực tiếp; 139 mục Part 1, 60 chương văn xuôi, Wiki mặc định 20 bài >1000 / 484 hồ sơ ngắn / 504 tổng, 10 chủ đề Part, mobile 390px không tràn ngang; bỏ route studio, nút edit/prompt, khối Ấn bản; bản draft cũ không ghi đè truyện. Dấu tích/đăng nhập UI kiểm tra bằng API mô phỏng riêng; backend kiểm thử qua HTTP thật cục bộ.
+Chưa thử trên Render thật, tích hợp browser-host/PWA thật, tải lớn, lưu trình duyệt qua reload hoặc kiểm toán bảo mật.

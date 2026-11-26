@@ -202,6 +202,21 @@ for row in [
 ('selvara','Selvara','Địa lý','Khu cảng của Đảo Nhân Ngư, tiếp nhận đoàn TPO.',['Ch. 50: Neris và Salia Mer đón đoàn, giải thích biến động ma lực và tình hình nhu yếu phẩm. Có nhà tư liệu và các đầu mối hỗ trợ địa phương.'],1,['nacre','tide-heart','arc-1-4'],'Bổ sung biên tập V8'),
 ('nacre','Làng Nacre','Địa lý','Làng ven vùng nước nông thiếu nước ngọt do vận chuyển bị gián đoạn.',['Ch. 50: Lume tổ chức phân phối, Talo đồng hành Yuuto, Miro giới thiệu vật giữ nhịp bài ca không có ma lực. Đoàn hỗ trợ cư dân trước khi khảo sát di vật.'],1,['selvara','tide-heart','arc-1-4'],'Bổ sung biên tập V8'),
 ('tide-heart','Trái Tim Thủy Triều','Báu vật','Tên xuất hiện trong truyền thuyết địa phương. Chưa xác nhận là báu vật có thật.',['Các bản kể mô tả chuông, đá hoặc giọng hát, liên hệ nhịp dòng nước sau biến cố cổ. Neris đề nghị đối chiếu bản ghi gốc. Chưa biết hình dạng, năng lực hoặc mối liên hệ với ký hiệu Aster.'],1,['selvara','nacre','six-map'],'Bổ sung biên tập V8')]:topic(*row)
+# V9: chapters 51–60, newly established narrative only; future outline remains separate.
+for e in entries:
+    if e['id']=='arc-1-4':
+        e['sections']=[z for z in e['sections'] if z['title']!='Đã viết ch. 49–50']+[sec('Diễn biến ch. 49–60',['Ch. 49–50: đoàn tới Selvara, hỗ trợ Nacre, tìm hiểu truyền thuyết. Ch. 51–52: gặp Hajime, Yuu và Shinkou; Maurel Dast đề nghị khảo sát nhưng chưa thống nhất quyền chuyển giao. Ch. 53–54: hỗ trợ Serein và những người đi biển; hai thành viên hội tự do giúp Laris ghi lại tên người thân. Ch. 55–56: kho vỏ sò và đoàn Hiro; Yuuto học cách đánh giá giới hạn của kết giới. Ch. 57–58: lễ tưởng niệm, quá khứ Meret và yêu cầu xem xét hồ sơ. Ch. 59: hội tự do dừng phần hợp đồng tranh chấp. Ch. 60: biến động biển màu tím, hợp tác cứu trợ; chưa xác minh nguồn gốc. Ch. 61–65 vẫn là đề cương.'])]
+    if e['id']=='free-hunters':e['sections'].append(sec('Selvara, ch. 49–60','Các nhóm độc lập có cả nhiệm vụ nhận thù lao và hỗ trợ tự nguyện. Hajime, Yuu, Shinkou không đại diện cho mọi thợ săn độc lập; phần hợp đồng Maurel bị dừng do chưa thống nhất quyền chuyển giao. Hợp tác với TPO dưới điều phối địa phương.'))
+    if e['id']=='tide-heart':e['sections'].append(sec('Ch. 51–60','Kho vỏ sò lưu nhiều bản kể khác nhau. Bản tổng hợp của quỹ mô tả hiện vật như thể đã xác nhận, nhưng chưa có trích dẫn rõ; chưa biết nó có thật hay liên hệ trực tiếp với dị tượng.'))
+    if e['id']=='selvara':e['sections'].append(sec('Ch. 51–60','Quán Beren, nhà tư liệu, kho vỏ sò và nhà lưu niệm mũi bắc. Hội đồng Salia chủ trì họp với quỹ, hỗ trợ lễ tưởng niệm và điều phối các nhóm trong biến động biển.'))
+    if e['id']=='mermaid':e['sections'].append(sec('Ch. 49–60','Đảo có nhiều cộng đồng với ngôn ngữ, nghề nghiệp, cách lưu ký ức khác nhau; Selvara là cảng tiếp nhận, Nacre thiếu nước ngọt, Serein chịu gián đoạn nghề rong phát sáng. Chưa xác minh nguồn biến động.'))
+for row in [
+('beren-tavern','Quán Beren','Địa lý','Quán ăn tại Selvara, nơi Setsuna tái ngộ Hajime.',['Ch. 51: Hajime trả khoản nợ bảy đồng bạc; ch. 57: chủ quán làm bánh cho lễ tưởng niệm.'],1,['selvara','arc-1-4'],'Bổ sung biên tập V9'),
+('serein-village','Làng Serein','Địa lý','Làng ven biển sống một phần bằng nghề rong phát sáng.',['Ch. 53: Orina điều phối phân phối, Vela và Pio kể khó khăn. Ch. 54: các nhóm hỗ trợ một thuyền bị dị tượng đánh lạc hướng. Không đồng nhất với nhân vật Serein ở Vùng đất Quỷ.'],1,['mermaid','selvara','arc-1-4'],'Bổ sung biên tập V9'),
+('shell-archive','Kho vỏ sò Selvara','Địa lý','Kho lưu ký ức bằng vỏ sò và bản chép.',['Ch. 55: Orelle và Talien giới thiệu âm vang, những bản dịch khác nhau, ghi chép cổ về hình ảnh đèn ở nhiều vị trí. Các bản ghi cần đối chiếu bối cảnh và nguồn, không phải chứng minh quyền năng.'],1,['tide-heart','selvara','living-library'],'Bổ sung biên tập V9'),
+('meret-incident','Biến cố thung lũng Meret','Arc & sự kiện','Biến cố quá khứ ảnh hưởng quyết định rời TPO của Hajime.',['Ch. 57: Hajime kể đội khảo sát từng gửi đề nghị cứu trợ, Minato Rei không trở về. Ch. 58: Maki và Kurata tìm mục lục, xác nhận tiếp nhận đề nghị nhưng chưa xác minh trách nhiệm cuối cùng.'],1,['tpo','free-hunters','arc-1-4'],'Bổ sung biên tập V9'),
+('maritime-contract','Tranh chấp hợp đồng hàng hải','Arc & sự kiện','Tranh luận về quyền chuyển giao di vật chưa xác nhận.',['Ch. 51–52: Maurel muốn thuê khảo sát, hội đồng không cho khảo sát nhạy cảm. Ch. 59: Hajime, Yuu, Shinkou đề nghị chấm dứt phần hợp đồng tranh chấp, tiếp tục cứu trợ riêng.'],1,['free-hunters','tide-heart','selvara'],'Bổ sung biên tập V9'),
+('sea-purple','Dị tượng biển tím','Hệ thống','Hiện tượng phản chiếu và biến động ma lực trong ch. 60.',['Một số trạm phía gần vùng bỏ hoang báo trước Selvara; ánh sáng và âm thanh không đồng nhất, Nhẫn Kết Giới và Excalibur phản ứng nhẹ. Chưa xác nhận nguồn và cơ chế.'],1,['tide-heart','ring','excalibur','arc-1-4'],'Bổ sung biên tập V9')]:topic(*row)
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
 for e in entries:
@@ -211,6 +226,6 @@ for e in entries:
         block=block.removeprefix('## '); heading,_,body=block.partition('\n')
         paragraphs=[b.strip() for b in body.strip().split('\n\n') if b.strip()]
         if heading.strip() and paragraphs:e['sections'].append(sec(heading.strip(),paragraphs))
-    e['origin'] += ' · Phân tích biên tập V8'
+    e['origin'] += ' · Phân tích biên tập'
 (root/'wiki.json').write_text(json.dumps(entries,ensure_ascii=False,indent=2),encoding='utf-8')
 print('Wiki:',len(entries),'bài viết')
