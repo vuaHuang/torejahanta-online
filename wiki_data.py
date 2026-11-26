@@ -188,5 +188,29 @@ for row in [
 ('silver-ink','Dự thảo hợp đồng mực bạc','Arc & sự kiện','Chương 39: đề nghị trao đổi tài liệu nghiên cứu giữa Aster và nhóm vùng bỏ hoang.',['Bando, Kana và Zukan trao đổi cùng Nalia, Soren; Ryuga chấp nhận điều kiện sử dụng và ghi nguồn. Chưa ký chính thức. Mực bạc chỉ là mực ghi chép, không có năng lực ma pháp.'],1,['light-echo','tto','aster-port'],'Bổ sung biên tập V7'),
 ('fourth-office','Phòng quản lý số bốn','Tổ chức','Đơn vị quản lý hồ sơ của TPO, nơi Maki và Hugo làm việc.',['Ch. 33, 40: Nozomi, Maki đối chiếu thời điểm lưu và phụ lục Aster. Nori chưa bị xác định có lỗi. Hiro yêu cầu giữ bản gốc và đánh giá độc lập.'],1,['tpo','border-files','arc-1-3'],'Bổ sung biên tập V7'),
 ('mion-investigation','Người mua phép màu và những người bị bỏ lại','Arc & sự kiện','Bài điều tra của Mion xuất bản tại chương 40.',['Ghi nhận các vấn đề về nguồn gốc di vật tại Aster và bí danh Shigure. Không khẳng định mọi giao dịch trái luật hay Shigure thuộc TTO.'],1,['aster-port','fourth-office','arc-1-3'],'Bổ sung biên tập V7')]:topic(*row)
+# V8: stable old article IDs, additional entries and curated long-form editorial articles.
+for e in entries:
+    if e['id']=='arc-1-3':
+        e['sections']=[x for x in e['sections'] if x['title']!='Diễn biến đã viết ch. 31–40']+ [sec('Diễn biến ch. 31–40','TTO họp; đoàn tới Aster; Kanda cung cấp lời khai; Zukan nghiên cứu ánh vọng; Mion công bố bài điều tra về thị trường di vật.'),sec('Diễn biến ch. 41–48','Genba lập nhóm đánh giá độc lập. Setsuna gặp Ryuga ở cầu Đông. Haruka bảo vệ quyền lựa chọn của cư dân. Kanda từ chối bán đồng hồ gia đình Venn. Biến động dưới mưa không tạo kết quả thắng thua. Hugo vẫn giữ bí mật. Đoàn bàn giao hồ sơ và rời Aster theo lời cầu viện của Neris.')]
+    if e['id']=='arc-1-4':e['sections'].append(sec('Đã viết ch. 49–50','Đoàn đi tàu Hương Triều, gặp Kelsa và thợ săn độc lập, tới Selvara, giúp cư dân Nacre và nghe truyền thuyết Trái Tim Thủy Triều. Cuộc tái ngộ Hajime chính thức ở chương 51 theo đề cương.'))
+for row in [
+('east-bridge','Cầu Đông Aster','Địa lý','Cây cầu nối khu cảng cũ và quảng trường, địa điểm cuộc gặp đầu giữa Setsuna và Ryuga.',['Ch. 42: hội đồng Aster tổ chức đối thoại gần cầu. Leona trình bày yêu cầu của cư dân vùng bỏ hoang. Hai phe bất đồng về quyền quyết định tương lai, không có đấu tay đôi. Ch. 45: Ryuga rời khu vực sau biến động ma lực.'],1,['aster-port','arc-1-3','tto'],'Bổ sung biên tập V8'),
+('independent-review','Nhóm đánh giá độc lập Aster','Tổ chức','Được Genba lập để xem xét hồ sơ và lời khai về di vật.',['Ameda Corin, Malik Deren và các đầu mối địa phương phối hợp với Maki, Hiro, Serin. Nhóm bảo vệ thông tin nhân chứng, phân biệt sai lệch dữ liệu với kết luận trách nhiệm. Ch. 48: việc xem xét tiếp tục sau khi đoàn rời Aster.'],1,['tpo','fourth-office','aster-port'],'Bổ sung biên tập V8'),
+('venn-clock','Đồng hồ gia đình Venn','Báu vật','Kỷ vật không xác nhận có ma lực, từng được Kanda mua qua trung gian.',['Ch. 44: Elara nhận ra đồng hồ cũ, hồ sơ chưa xác nhận quyền chuyển nhượng. Kanda từ chối đề nghị mua và đồng ý lưu giữ trung lập. Khác với phù hiệu gia đình chưa tìm thấy.'],1,['aster-emblem','aster-port'],'Bổ sung biên tập V8'),
+('aster-rain','Biến động ma lực dưới mưa','Arc & sự kiện','Ch. 45: phản chiếu hư cấu biến đổi tại Aster.',['Setsuna và Ryuga có một cuộc chạm trán ma lực, không phân thắng bại. Yuuto bảo hộ phạm vi hẹp, Haruka, Kotoha và Serin hỗ trợ cư dân. Nguyên nhân chưa được xác minh.'],1,['light-echo','east-bridge','ring'],'Bổ sung biên tập V8'),
+('huong-trieu','Tàu Hương Triều','Địa lý','Tàu vận chuyển do Maera Sol điều hành.',['Ch. 49–50: đưa đoàn từ Aster tới Selvara, dừng ở trạm nổi; Yuuto nghe về cách gọi địa danh và bài ca thủy triều.'],1,['aster-port','selvara','arc-1-4'],'Bổ sung biên tập V8'),
+('selvara','Selvara','Địa lý','Khu cảng của Đảo Nhân Ngư, tiếp nhận đoàn TPO.',['Ch. 50: Neris và Salia Mer đón đoàn, giải thích biến động ma lực và tình hình nhu yếu phẩm. Có nhà tư liệu và các đầu mối hỗ trợ địa phương.'],1,['nacre','tide-heart','arc-1-4'],'Bổ sung biên tập V8'),
+('nacre','Làng Nacre','Địa lý','Làng ven vùng nước nông thiếu nước ngọt do vận chuyển bị gián đoạn.',['Ch. 50: Lume tổ chức phân phối, Talo đồng hành Yuuto, Miro giới thiệu vật giữ nhịp bài ca không có ma lực. Đoàn hỗ trợ cư dân trước khi khảo sát di vật.'],1,['selvara','tide-heart','arc-1-4'],'Bổ sung biên tập V8'),
+('tide-heart','Trái Tim Thủy Triều','Báu vật','Tên xuất hiện trong truyền thuyết địa phương. Chưa xác nhận là báu vật có thật.',['Các bản kể mô tả chuông, đá hoặc giọng hát, liên hệ nhịp dòng nước sau biến cố cổ. Neris đề nghị đối chiếu bản ghi gốc. Chưa biết hình dạng, năng lực hoặc mối liên hệ với ký hiệu Aster.'],1,['selvara','nacre','six-map'],'Bổ sung biên tập V8')]:topic(*row)
+# Detailed articles are written independently, not repeated to inflate word counts.
+long_dir=root/'wiki_long'
+for e in entries:
+    file=long_dir/(e['id']+'.txt')
+    if not file.exists():continue
+    for block in file.read_text(encoding='utf-8').strip().split('\n## '):
+        block=block.removeprefix('## '); heading,_,body=block.partition('\n')
+        paragraphs=[b.strip() for b in body.strip().split('\n\n') if b.strip()]
+        if heading.strip() and paragraphs:e['sections'].append(sec(heading.strip(),paragraphs))
+    e['origin'] += ' · Phân tích biên tập V8'
 (root/'wiki.json').write_text(json.dumps(entries,ensure_ascii=False,indent=2),encoding='utf-8')
 print('Wiki:',len(entries),'bài viết')

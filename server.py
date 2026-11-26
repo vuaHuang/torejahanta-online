@@ -10,7 +10,7 @@ from contextlib import closing
 ROOT=Path(__file__).resolve().parent
 DATA=Path(os.getenv('ARCHIVE_DATA',str(ROOT/'data'))); DATA.mkdir(parents=True,exist_ok=True)
 DB=DATA/'archive.sqlite3'
-VERSION='7.0'
+VERSION='8.0'
 RENDER_URL=os.getenv('RENDER_EXTERNAL_URL','').strip().rstrip('/')
 SECURE=os.getenv('ARCHIVE_SECURE_COOKIE','1' if RENDER_URL else '0')=='1'
 def configured_origin(value):
@@ -46,6 +46,7 @@ def init():
         CREATE TABLE IF NOT EXISTS ratings(chapter TEXT,user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,score INTEGER CHECK(score BETWEEN 1 AND 5),PRIMARY KEY(chapter,user_id));
         CREATE TABLE IF NOT EXISTS views(chapter TEXT PRIMARY KEY,count INTEGER NOT NULL DEFAULT 0);
         CREATE TABLE IF NOT EXISTS publications(chapter TEXT PRIMARY KEY,title TEXT NOT NULL,text TEXT NOT NULL,updated INTEGER NOT NULL);
+        CREATE TABLE IF NOT EXISTS comment_reports(comment_id INTEGER REFERENCES comments(id) ON DELETE CASCADE,user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,created INTEGER NOT NULL,PRIMARY KEY(comment_id,user_id));
         CREATE INDEX IF NOT EXISTS comments_lookup ON comments(chapter,status);
         ''')
         c.execute('DELETE FROM sessions WHERE expires<?',(int(time.time()),))
@@ -90,7 +91,7 @@ def progress_clean(o):
     return out
 
 class Handler(BaseHTTPRequestHandler):
-    server_version='ChronicleArchive/7.0'
+    server_version='ChronicleArchive/8.0'
     def setup(self):super().setup();self.connection.settimeout(15)
     def headers_common(self):
         self.send_header('X-Content-Type-Options','nosniff');self.send_header('Referrer-Policy','no-referrer');self.send_header('X-Frame-Options','DENY');self.send_header('Permissions-Policy','camera=(), microphone=(), geolocation=()')
@@ -146,11 +147,14 @@ class Handler(BaseHTTPRequestHandler):
                     elif path=='/api/chapter':
                         if not valid_key(k):raise HTTPError(400,'Chương không hợp lệ.')
                         v=c.execute('SELECT count FROM views WHERE chapter=?',(k,)).fetchone();r=c.execute('SELECT AVG(score) a,COUNT(*) n FROM ratings WHERE chapter=?',(k,)).fetchone()
-                        comments=[dict(x) for x in c.execute("SELECT comments.id,name,body,created FROM comments JOIN users ON users.id=comments.user_id WHERE chapter=? AND status='approved' ORDER BY comments.id DESC LIMIT 100",(k,))]
+                        comments=[dict(x) for x in c.execute("SELECT comments.id,name,body,created,comments.user_id FROM comments JOIN users ON users.id=comments.user_id WHERE chapter=? AND status='approved' ORDER BY comments.id DESC LIMIT 100",(k,))]
+                        for comment in comments:
+                            comment['mine']=bool(u and comment.pop('user_id')==u['id']) if u else False
+                            comment.pop('user_id',None)
                         own=c.execute('SELECT score FROM ratings WHERE chapter=? AND user_id=?',(k,u['id'])).fetchone() if u else None
                         result={'views':v[0] if v else 0,'average':round(r['a'],1) if r['a'] is not None else None,'ratings':r['n'],'own':own[0] if own else None,'comments':comments}
                     elif path=='/api/progress':self.require(u);result={'progress':json.loads(u['progress'])}
-                    elif path=='/api/admin/comments':self.require(u,True);result={'comments':[dict(x) for x in c.execute("SELECT comments.id,chapter,name,body,status,created FROM comments JOIN users ON users.id=comments.user_id WHERE status IN ('pending','approved') ORDER BY CASE status WHEN 'pending' THEN 0 ELSE 1 END, comments.id DESC LIMIT 200")]}
+                    elif path=='/api/admin/comments':self.require(u,True);result={'comments':[dict(x) for x in c.execute("SELECT comments.id,chapter,name,body,status,created,(SELECT COUNT(*) FROM comment_reports WHERE comment_id=comments.id) AS reports FROM comments JOIN users ON users.id=comments.user_id WHERE status IN ('pending','approved') ORDER BY reports DESC, CASE status WHEN 'pending' THEN 0 ELSE 1 END, comments.id DESC LIMIT 200")]}
                     else:raise HTTPError(404,'Không tìm thấy API.')
                     self.reply(result);return
                 if path in ('/api/register','/api/login'):
@@ -174,9 +178,21 @@ class Handler(BaseHTTPRequestHandler):
                     c.execute('INSERT INTO ratings VALUES(?,?,?) ON CONFLICT(chapter,user_id) DO UPDATE SET score=excluded.score',(k,uid,score));result={'ok':True}
                 elif path=='/api/comment':
                     uid=self.require(u);self.limit('comment',5,60);body=data.get('body')
+                    if not rate(str(uid),'comment-user',5,60):raise HTTPError(429,'Bạn đang gửi quá nhanh.')
                     if not valid_key(k) or not isinstance(body,str) or not 1<=len(body.strip())<=1000:raise HTTPError(400,'Bình luận từ 1 đến 1.000 ký tự.')
                     if re.search(r'https?://|www\.|\b[^\s@]+@[^\s@]+\.[^\s@]+\b',body,re.I):raise HTTPError(400,'Không đăng liên kết hoặc email trong bình luận.')
-                    c.execute('INSERT INTO comments(chapter,user_id,body,created) VALUES(?,?,?,?)',(k,uid,body.strip(),now));result={'ok':True,'pending':True}
+                    if re.search(r'(?<!\w)(?:\+?\d[ .()\-]*){8,}(?!\w)|(?:telegram|discord|zalo|whatsapp)\s*[:@]',body,re.I):raise HTTPError(400,'Không đăng thông tin liên hệ hoặc số điện thoại.')
+                    if c.execute('SELECT 1 FROM comments WHERE user_id=? AND chapter=? AND body=? AND created>?',(uid,k,body.strip(),now-120)).fetchone():raise HTTPError(409,'Bình luận trùng lặp.')
+                    c.execute('INSERT INTO comments(chapter,user_id,body,status,created) VALUES(?,?,?,?,?)',(k,uid,body.strip(),'approved',now));result={'ok':True,'pending':False}
+                elif path=='/api/comment/report':
+                    uid=self.require(u);self.limit('report',12,60);cid=data.get('id')
+                    if type(cid) is not int or not c.execute("SELECT 1 FROM comments WHERE id=? AND status='approved' AND user_id<>?",(cid,uid)).fetchone():raise HTTPError(404,'Không tìm thấy bình luận có thể báo cáo.')
+                    c.execute('INSERT OR IGNORE INTO comment_reports VALUES(?,?,?)',(cid,uid,now));result={'ok':True}
+                elif path=='/api/comment/delete':
+                    uid=self.require(u);cid=data.get('id')
+                    if type(cid) is not int:raise HTTPError(400,'Bình luận không hợp lệ.')
+                    if not c.execute('DELETE FROM comments WHERE id=? AND user_id=?',(cid,uid)).rowcount:raise HTTPError(404,'Không tìm thấy bình luận của bạn.')
+                    result={'ok':True}
                 elif path=='/api/progress':
                     uid=self.require(u);self.limit('progress',30,60);clean=progress_clean(data.get('progress'));c.execute('UPDATE users SET progress=? WHERE id=?',(json.dumps(clean),uid));result={'ok':True}
                 elif path=='/api/admin/moderate':

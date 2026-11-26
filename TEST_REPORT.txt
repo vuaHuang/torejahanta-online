@@ -1,7 +1,4 @@
-CHRONICLE ARCHIVE V7.0 — Kiểm thử bàn giao
-PASS: 40 chương Part 1 đạt 2.000–5.000 chữ (split whitespace). 139 mục chương, 454 bài Wiki, ID Wiki không trùng. Giữ nguyên nội dung 30 chương đã có và các Part khác.
-PASS: API cục bộ: đăng ký, đăng nhập, phân quyền, tiến độ, lượt xem, đánh giá, kiểm duyệt bình luận, đăng/gỡ chương, health.
-PASS: chạy V6 trên SQLite thử nghiệm, dừng rồi chạy V7 cùng DB: tài khoản/mật khẩu/phiên đăng nhập, bookmark, tiến độ, lượt xem, đánh giá, bình luận đã duyệt và chương Admin đăng vẫn tồn tại.
-PASS: sao lưu nhất quán SQLite và kiểm tra integrity; tự nhận RENDER_EXTERNAL_URL giả lập; Origin tùy chỉnh được ưu tiên; từ chối origin sai, cross-site và thiếu header bảo vệ; cookie Secure được kiểm tra trong response giả lập.
-PASS: Chromium nạp HTML trực tiếp: 40 chương đạt độ dài, 139 mục, Wiki, tìm kiếm, admin giả lập, giao diện 390px không tràn ngang.
-LIMIT: Chromium chặn điều hướng localhost (ERR_BLOCKED_BY_ADMINISTRATOR), nên chưa xác nhận tích hợp browser↔API thật, lưu localStorage qua reload và PWA trên thiết bị thật. Chưa truy cập hoặc deploy lên Render/GitHub của người dùng. Chưa audit bảo mật/tải lớn. Việc giữ dữ liệu thật phụ thuộc ổ đĩa bền vững và bản sao lưu, không chỉ mã nguồn.
+V8 — kiểm thử cục bộ
+PASS test_v8.py: V7 → V8 SQLite trên DB thử nghiệm; tài khoản, session, bookmark, tiến độ, chương đã đăng, bình luận cũ; đăng trực tiếp, báo cáo, ẩn/khôi phục, tự xóa; quyền sở hữu, chặn URL/email/số điện thoại, báo cáo trùng và giữ bình luận chờ duyệt.
+PASS test_ui_v8.py: Chromium/Playwright, HTML nạp trực tiếp; 50 chương đạt độ dài, 10 chủ đề, 479 mục Wiki/10 bài dài, bộ lọc, mobile 390px, URL lỗi, tùy chọn chủ đề, giao diện bình luận với API giả lập.
+Chưa kiểm thử tích hợp browser với server Render thực, chưa cài PWA trên thiết bị thật, chưa kiểm toán bảo mật/kiểm thử tải lớn. Không có dữ liệu/tài khoản thật trong gói.
