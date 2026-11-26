@@ -9,8 +9,20 @@ from urllib.parse import urlsplit,parse_qs
 from contextlib import closing
 ROOT=Path(__file__).resolve().parent
 DATA=Path(os.getenv('ARCHIVE_DATA',str(ROOT/'data'))); DATA.mkdir(parents=True,exist_ok=True)
-DB=DATA/'archive.sqlite3'; SECURE=os.getenv('ARCHIVE_SECURE_COOKIE','0')=='1'
-ORIGIN=os.getenv('ARCHIVE_ORIGIN','').rstrip('/')
+DB=DATA/'archive.sqlite3'
+VERSION='7.0'
+RENDER_URL=os.getenv('RENDER_EXTERNAL_URL','').strip().rstrip('/')
+SECURE=os.getenv('ARCHIVE_SECURE_COOKIE','1' if RENDER_URL else '0')=='1'
+def configured_origin(value):
+    value=value.strip().rstrip('/')
+    if not value:return ''
+    u=urlsplit(value)
+    if u.scheme not in ('http','https') or not u.hostname or u.username or u.password or u.path or u.query or u.fragment:
+        raise ValueError('ARCHIVE_ORIGIN phải là origin đầy đủ, không có đường dẫn hoặc #. Ví dụ https://ten-mien.onrender.com')
+    if SECURE and u.scheme!='https':raise ValueError('HTTPS bắt buộc khi bật cookie Secure.')
+    return value
+ORIGIN=configured_origin(os.getenv('ARCHIVE_ORIGIN','')) or configured_origin(RENDER_URL)
+
 PARTS={p['id']:p['total'] for p in json.loads((ROOT/'story.json').read_text(encoding='utf-8'))}
 TTL=7*86400; MAX_BODY=240000; ITER=600000
 
@@ -78,7 +90,7 @@ def progress_clean(o):
     return out
 
 class Handler(BaseHTTPRequestHandler):
-    server_version='ChronicleArchive/6.0'
+    server_version='ChronicleArchive/7.0'
     def setup(self):super().setup();self.connection.settimeout(15)
     def headers_common(self):
         self.send_header('X-Content-Type-Options','nosniff');self.send_header('Referrer-Policy','no-referrer');self.send_header('X-Frame-Options','DENY');self.send_header('Permissions-Policy','camera=(), microphone=(), geolocation=()')
@@ -117,7 +129,7 @@ class Handler(BaseHTTPRequestHandler):
             data={}
             if post:
                 origin=self.headers.get('Origin');host=self.headers.get('Host','');expected=ORIGIN or ('https://' if SECURE else 'http://')+host
-                if self.headers.get('X-Archive-Request')!='1' or (origin and origin!=expected) or self.headers.get('Sec-Fetch-Site')=='cross-site':raise HTTPError(403,'Yêu cầu không cùng nguồn.')
+                if self.headers.get('X-Archive-Request')!='1' or (origin and origin!=expected) or self.headers.get('Sec-Fetch-Site')=='cross-site':raise HTTPError(403,'Yêu cầu không cùng nguồn. Mở website bằng đúng tên miền HTTPS; quản trị viên kiểm tra ARCHIVE_ORIGIN trong Render.')
                 if self.headers.get('Content-Type','').split(';')[0].strip()!='application/json':raise HTTPError(415,'Yêu cầu JSON.')
                 try:
                     length=int(self.headers.get('Content-Length','0'))
@@ -128,7 +140,8 @@ class Handler(BaseHTTPRequestHandler):
             with closing(db()) as c,c:
                 u=self.user(c);now=int(time.time());k=data.get('chapter') if post else parse_qs(urlsplit(self.path).query).get('chapter',[''])[0]
                 if not post:
-                    if path=='/api/me':result={'user':{'name':u['name'],'role':u['role']} if u else None,'online':True}
+                    if path=='/api/health':result={'ok':True,'version':VERSION,'database':'ready','originConfigured':bool(ORIGIN),'secureCookie':SECURE}
+                    elif path=='/api/me':result={'user':{'name':u['name'],'role':u['role']} if u else None,'online':True}
                     elif path=='/api/publications':result={'chapters':{r['chapter']:{'title':r['title'],'text':r['text'],'status':'prose'} for r in c.execute('SELECT * FROM publications')}}
                     elif path=='/api/chapter':
                         if not valid_key(k):raise HTTPError(400,'Chương không hợp lệ.')
@@ -195,6 +208,8 @@ class Handler(BaseHTTPRequestHandler):
     def log_message(self,fmt,*args):pass # no request-body or credential logs
 
 if __name__=='__main__':
-    init();host=os.getenv('ARCHIVE_HOST','127.0.0.1');port=int(os.getenv('PORT','8000'))
-    print(f'Chronicle Archive V6: http://{host}:{port}',flush=True)
+    init();host=os.getenv('ARCHIVE_HOST','0.0.0.0' if RENDER_URL else '127.0.0.1');port=int(os.getenv('PORT','8000'))
+    print(f'Chronicle Archive V{VERSION}: http://{host}:{port}',flush=True)
+    print(f'Origin: {ORIGIN or "local Host"}; secure cookie: {SECURE}; SQLite: {DB}',flush=True)
+    if RENDER_URL:print('Render: confirm that ARCHIVE_DATA is on a persistent disk. Free files can be lost on redeploy.',flush=True)
     ThreadingHTTPServer((host,port),Handler).serve_forever()

@@ -1,0 +1,11 @@
+data/
+storage/
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+.env
+.env.*
+__pycache__/
+*.pyc
+backups/
