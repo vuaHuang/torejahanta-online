@@ -217,6 +217,19 @@ for row in [
 ('meret-incident','Biến cố thung lũng Meret','Arc & sự kiện','Biến cố quá khứ ảnh hưởng quyết định rời TPO của Hajime.',['Ch. 57: Hajime kể đội khảo sát từng gửi đề nghị cứu trợ, Minato Rei không trở về. Ch. 58: Maki và Kurata tìm mục lục, xác nhận tiếp nhận đề nghị nhưng chưa xác minh trách nhiệm cuối cùng.'],1,['tpo','free-hunters','arc-1-4'],'Bổ sung biên tập V9'),
 ('maritime-contract','Tranh chấp hợp đồng hàng hải','Arc & sự kiện','Tranh luận về quyền chuyển giao di vật chưa xác nhận.',['Ch. 51–52: Maurel muốn thuê khảo sát, hội đồng không cho khảo sát nhạy cảm. Ch. 59: Hajime, Yuu, Shinkou đề nghị chấm dứt phần hợp đồng tranh chấp, tiếp tục cứu trợ riêng.'],1,['free-hunters','tide-heart','selvara'],'Bổ sung biên tập V9'),
 ('sea-purple','Dị tượng biển tím','Hệ thống','Hiện tượng phản chiếu và biến động ma lực trong ch. 60.',['Một số trạm phía gần vùng bỏ hoang báo trước Selvara; ánh sáng và âm thanh không đồng nhất, Nhẫn Kết Giới và Excalibur phản ứng nhẹ. Chưa xác nhận nguồn và cơ chế.'],1,['tide-heart','ring','excalibur','arc-1-4'],'Bổ sung biên tập V9')]:topic(*row)
+
+# V10: new localities and events, with references to prose 61–70.
+for row in [
+('lareth','Lareth','Địa lý','Thành phố đường sắt còn người sinh sống trong khu vực bỏ hoang.',['Ch. 66–70: Enzo dẫn đoàn qua khu dân cư, Tháp Chưa Chạm Đất, trường học, nhà lưu giữ và nhà ga. Nhiều tên phố vẫn được gìn giữ dù bản đồ cũ đã bỏ chúng.'],1,['wasteland','char-1-34','lareth-station'],'Bổ sung biên tập V10'),
+('lareth-station','Sân ga Lareth','Địa lý','Ga cũ với những bản lưu hồ sơ đoàn khảo sát TPO.',['Ch. 69: Varen giữ danh mục, lịch tàu và bản sao ghi chép. Mã đoàn được Maki xác nhận có thật ở ch. 70 nhưng vị trí tài liệu chưa rõ. Dị tượng hình ảnh chưa được xác minh.'],1,['lareth','wasteland','ring'],'Bổ sung biên tập V10'),
+('varn','Varn','Địa lý','Khu phố có trường học và cửa hàng hình chim trắng.',['Ilva xác nhận cách viết tên Varn, không phải Varan trong bản đồ cũ. Ch. 70, dì Luma của Sio được liên hệ qua đầu mối Ilva.'],1,['lareth','wasteland'],'Bổ sung biên tập V10'),
+('free-charter','Điều lệ mới Hội Thợ Săn Tự Do','Arc & sự kiện','Thay đổi quy tắc nội bộ sau vụ Selvara.',['Ch. 63: thành viên thảo luận quyền từ chối công việc, thông tin về cộng đồng, tranh chấp thù lao và cơ chế xem xét nhiều bên. Không phải thỏa thuận gia nhập TPO.'],1,['free-hunters','arc-1-4','char-1-9'],'Bổ sung biên tập V10'),
+('lareth-agreement','Thỏa thuận tại Lareth','Arc & sự kiện','Thỏa thuận hạn chế tranh chấp giữa đoàn TPO, Rita và đại diện cộng đồng.',['Ch. 68: Kotoha đề xuất bảo vệ người ngoài cuộc, quyền quản lý di vật và quyền không gia nhập tổ chức. Rita ký trong phạm vi cá nhân, không đại diện toàn TTO.'],1,['lareth','char-1-16','tpo','tto'],'Bổ sung biên tập V10')]:topic(*row)
+for e in entries:
+    if e['id']=='arc-1-4':e['sections'].append(sec('Kết thúc arc (61–65)','Đoàn dân đảo trở về, Hajime nhận một bữa ăn thay phần thưởng cá nhân, hội sửa điều lệ, Haruka xác định Lareth và cả đội rời Selvara.'))
+    if e['id']=='arc-1-5':e['sections'].append(sec('Chương 66–70 đã xuất bản','Enzo dẫn đội tới Lareth; trả kỷ vật, gặp Rita, phát hiện hồ sơ đường sắt, Samehada hỗ trợ cư dân. Các diễn biến 71–87 vẫn là đề cương.'))
+    if e['id']=='wasteland':e['sections'].append(sec('Góc nhìn cư dân Lareth','Tên khu vực bỏ hoang không có nghĩa nơi này không có cư dân. Enzo, Ilva, Mira, Maiva và những người khác duy trì trường học, ký ức và mạng lưới liên lạc.'))
+
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
 for e in entries:

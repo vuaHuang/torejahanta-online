@@ -1,6 +1,7 @@
-V9.0 — kiểm thử cục bộ
-PASS: 60 chương Part 1 đều 2.000–5.000 chữ theo bộ đếm JS. Ch. 51–60: 2478, 2291, 2371, 2283, 2428, 2369, 2399, 2450, 2676, 2962; tổng 24707. Tổng Part 1: 170548.
-PASS: SQLite V8→V9 với DB thử nghiệm, tài khoản/phiên/tiến độ/bình luận/đánh giá/chương Admin cũ giữ nguyên; integrity_check ok.
-PASS: dấu tích dựa trên role admin, cả bình luận V8 và bình luận mới; reader gửi role/verified không tự nâng quyền; direct comments, report/hide/delete, Origin reject.
-PASS: Chromium nạp HTML trực tiếp; 139 mục Part 1, 60 chương văn xuôi, Wiki mặc định 20 bài >1000 / 484 hồ sơ ngắn / 504 tổng, 10 chủ đề Part, mobile 390px không tràn ngang; bỏ route studio, nút edit/prompt, khối Ấn bản; bản draft cũ không ghi đè truyện. Dấu tích/đăng nhập UI kiểm tra bằng API mô phỏng riêng; backend kiểm thử qua HTTP thật cục bộ.
-Chưa thử trên Render thật, tích hợp browser-host/PWA thật, tải lớn, lưu trình duyệt qua reload hoặc kiểm toán bảo mật.
+V10 — kiểm thử cục bộ
+- 70 chương Part 1 đạt 2.000–5.000 chữ; 10 chương mới 22.998 chữ, toàn bộ 193.546 chữ.
+- 531 mục Wiki, 30 bài >1.000 chữ, 501 hồ sơ ngắn.
+- Migration V9 -> V10 với CSDL tạm: giữ tài khoản, phiên, bình luận, rating, tiến độ, publication.
+- API: từ chối khách chưa đăng nhập, chương chỉ có đề cương, avatar không hợp lệ, origin sai; mỗi chương chỉ +10 điểm một lần; cập nhật avatar; BXH chỉ opt-in; ẩn BXH giữ điểm; xóa tài khoản cascade điểm; đồng bộ tiến độ không tự tạo điểm.
+- UI Chromium: HTML nạp trực tiếp, API và persistence giả lập do localhost bị ERR_BLOCKED_BY_ADMINISTRATOR. Logo/poster, thanh thông báo, 139 mục chương, 70 văn xuôi, 10 chủ đề, Wiki bộ lọc, avatar, xác nhận điểm và BXH, viewport 390px đều qua kiểm tra. Ảnh tài khoản/BXH là mock.
+- Chưa deploy Render thực, chưa kiểm thử tích hợp browser/server thật hoặc lưu trình duyệt qua reload, chưa kiểm toán bảo mật/tải lớn/PWA thiết bị thật.

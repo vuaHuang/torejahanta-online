@@ -10,7 +10,7 @@ from contextlib import closing
 ROOT=Path(__file__).resolve().parent
 DATA=Path(os.getenv('ARCHIVE_DATA',str(ROOT/'data'))); DATA.mkdir(parents=True,exist_ok=True)
 DB=DATA/'archive.sqlite3'
-VERSION='9.0'
+VERSION='10.0'
 RENDER_URL=os.getenv('RENDER_EXTERNAL_URL','').strip().rstrip('/')
 SECURE=os.getenv('ARCHIVE_SECURE_COOKIE','1' if RENDER_URL else '0')=='1'
 def configured_origin(value):
@@ -23,7 +23,18 @@ def configured_origin(value):
     return value
 ORIGIN=configured_origin(os.getenv('ARCHIVE_ORIGIN','')) or configured_origin(RENDER_URL)
 
-PARTS={p['id']:p['total'] for p in json.loads((ROOT/'story.json').read_text(encoding='utf-8'))}
+STORY=json.loads((ROOT/'story.json').read_text(encoding='utf-8'))
+PARTS={p['id']:p['total'] for p in STORY}
+READABLE={f"{p['id']}/{n}" for p in STORY for n,ch in p.get('chapters',{}).items() if ch.get('text') and len(ch['text'].split())>=2000}
+for p in STORY:
+    if len(p.get('opening',{}).get('text','').split())>=2000:READABLE.add(f"{p['id']}/1")
+AVATARS={'compass','sun','moon','bolt','leaf','gem','wave','star','book','cloud'}
+def account_public(c,u):
+    if not u:return None
+    profile=c.execute('SELECT avatar,rank_opt_in FROM users WHERE id=?',(u['id'],)).fetchone()
+    count=c.execute('SELECT COUNT(*) FROM reading_credits WHERE user_id=?',(u['id'],)).fetchone()[0]
+    return {'name':u['name'],'role':u['role'],'avatar':profile['avatar'],'rankOptIn':bool(profile['rank_opt_in']),'points':10*count,'completed':count}
+
 TTL=7*86400; MAX_BODY=240000; ITER=600000
 
 def db():
@@ -48,7 +59,11 @@ def init():
         CREATE TABLE IF NOT EXISTS publications(chapter TEXT PRIMARY KEY,title TEXT NOT NULL,text TEXT NOT NULL,updated INTEGER NOT NULL);
         CREATE TABLE IF NOT EXISTS comment_reports(comment_id INTEGER REFERENCES comments(id) ON DELETE CASCADE,user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,created INTEGER NOT NULL,PRIMARY KEY(comment_id,user_id));
         CREATE INDEX IF NOT EXISTS comments_lookup ON comments(chapter,status);
+        CREATE TABLE IF NOT EXISTS reading_credits(user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE, chapter TEXT NOT NULL, PRIMARY KEY(user_id,chapter));
         ''')
+        cols={row['name'] for row in c.execute('PRAGMA table_info(users)')}
+        if 'avatar' not in cols:c.execute("ALTER TABLE users ADD COLUMN avatar TEXT NOT NULL DEFAULT 'compass'")
+        if 'rank_opt_in' not in cols:c.execute('ALTER TABLE users ADD COLUMN rank_opt_in INTEGER NOT NULL DEFAULT 0')
         c.execute('DELETE FROM sessions WHERE expires<?',(int(time.time()),))
         name=os.getenv('ARCHIVE_ADMIN_NAME','author'); password=os.getenv('ARCHIVE_ADMIN_PASSWORD')
         if password:
@@ -91,7 +106,7 @@ def progress_clean(o):
     return out
 
 class Handler(BaseHTTPRequestHandler):
-    server_version='ChronicleArchive/9.0'
+    server_version='ChronicleArchive/10.0'
     def setup(self):super().setup();self.connection.settimeout(15)
     def headers_common(self):
         self.send_header('X-Content-Type-Options','nosniff');self.send_header('Referrer-Policy','no-referrer');self.send_header('X-Frame-Options','DENY');self.send_header('Permissions-Policy','camera=(), microphone=(), geolocation=()')
@@ -142,18 +157,25 @@ class Handler(BaseHTTPRequestHandler):
                 u=self.user(c);now=int(time.time());k=data.get('chapter') if post else parse_qs(urlsplit(self.path).query).get('chapter',[''])[0]
                 if not post:
                     if path=='/api/health':result={'ok':True,'version':VERSION,'database':'ready','originConfigured':bool(ORIGIN),'secureCookie':SECURE}
-                    elif path=='/api/me':result={'user':{'name':u['name'],'role':u['role']} if u else None,'online':True}
+                    elif path=='/api/me':result={'user':account_public(c,u),'online':True}
                     elif path=='/api/publications':result={'chapters':{r['chapter']:{'title':r['title'],'text':r['text'],'status':'prose'} for r in c.execute('SELECT * FROM publications')}}
                     elif path=='/api/chapter':
                         if not valid_key(k):raise HTTPError(400,'Chương không hợp lệ.')
                         v=c.execute('SELECT count FROM views WHERE chapter=?',(k,)).fetchone();r=c.execute('SELECT AVG(score) a,COUNT(*) n FROM ratings WHERE chapter=?',(k,)).fetchone()
-                        comments=[dict(x) for x in c.execute("SELECT comments.id,name,body,created,comments.user_id,users.role AS author_role FROM comments JOIN users ON users.id=comments.user_id WHERE chapter=? AND status='approved' ORDER BY comments.id DESC LIMIT 100",(k,))]
+                        comments=[dict(x) for x in c.execute("SELECT comments.id,name,body,created,comments.user_id,users.role AS author_role,users.avatar AS avatar FROM comments JOIN users ON users.id=comments.user_id WHERE chapter=? AND status='approved' ORDER BY comments.id DESC LIMIT 100",(k,))]
                         for comment in comments:
                             comment['verified']=comment.pop('author_role')=='admin'
                             comment['mine']=bool(u and comment.pop('user_id')==u['id']) if u else False
                             comment.pop('user_id',None)
                         own=c.execute('SELECT score FROM ratings WHERE chapter=? AND user_id=?',(k,u['id'])).fetchone() if u else None
                         result={'views':v[0] if v else 0,'average':round(r['a'],1) if r['a'] is not None else None,'ratings':r['n'],'own':own[0] if own else None,'comments':comments}
+                    elif path=='/api/ranking':
+                        rows=c.execute('SELECT u.name,u.avatar,u.role,COUNT(r.chapter) AS completed FROM users u LEFT JOIN reading_credits r ON r.user_id=u.id WHERE u.rank_opt_in=1 GROUP BY u.id ORDER BY completed DESC,u.name COLLATE NOCASE LIMIT 100').fetchall()
+                        result={'readers':[{'name':x['name'],'avatar':x['avatar'],'verified':x['role']=='admin','completed':x['completed'],'points':x['completed']*10} for x in rows],'me':account_public(c,u)}
+                    elif path=='/api/reading/status':
+                        self.require(u)
+                        if not valid_key(k):raise HTTPError(400,'Chương không hợp lệ.')
+                        result={'credited':bool(c.execute('SELECT 1 FROM reading_credits WHERE user_id=? AND chapter=?',(u['id'],k)).fetchone()),'user':account_public(c,u)}
                     elif path=='/api/progress':self.require(u);result={'progress':json.loads(u['progress'])}
                     elif path=='/api/admin/comments':self.require(u,True);result={'comments':[dict(x) for x in c.execute("SELECT comments.id,chapter,name,body,status,created,(users.role='admin') AS verified,(SELECT COUNT(*) FROM comment_reports WHERE comment_id=comments.id) AS reports FROM comments JOIN users ON users.id=comments.user_id WHERE status IN ('pending','approved') ORDER BY reports DESC, CASE status WHEN 'pending' THEN 0 ELSE 1 END, comments.id DESC LIMIT 200")]}
                     else:raise HTTPError(404,'Không tìm thấy API.')
@@ -167,12 +189,24 @@ class Handler(BaseHTTPRequestHandler):
                     account=c.execute('SELECT * FROM users WHERE name=?',(name,)).fetchone()
                     check=pw_hash(pw,account['salt'] if account else '0'*32)
                     if not account or not hmac.compare_digest(check,account['hash']):raise HTTPError(401,'Tên hoặc mật khẩu không đúng.')
-                    tok=secrets.token_urlsafe(32);c.execute('DELETE FROM sessions WHERE expires<? OR token=?',(now,digest(self.token())));c.execute('INSERT INTO sessions VALUES(?,?,?)',(digest(tok),account['id'],now+TTL));c.commit();self.reply({'user':{'name':account['name'],'role':account['role']}},cookie=self.cookie(tok,TTL));return
+                    tok=secrets.token_urlsafe(32);c.execute('DELETE FROM sessions WHERE expires<? OR token=?',(now,digest(self.token())));c.execute('INSERT INTO sessions VALUES(?,?,?)',(digest(tok),account['id'],now+TTL));c.commit();self.reply({'user':account_public(c,account)},cookie=self.cookie(tok,TTL));return
                 if path=='/api/logout':c.execute('DELETE FROM sessions WHERE token=?',(digest(self.token()),));c.commit();self.reply({'ok':True},cookie=self.cookie());return
                 if path=='/api/view':
                     self.limit('view',180,60)
                     if not valid_key(k):raise HTTPError(400,'Chương không hợp lệ.')
                     c.execute('INSERT INTO views(chapter,count) VALUES(?,1) ON CONFLICT(chapter) DO UPDATE SET count=count+1',(k,));result={'ok':True}
+                elif path=='/api/profile':
+                    uid=self.require(u);self.limit('profile',30,60)
+                    avatar=data.get('avatar');opt=data.get('rankOptIn')
+                    if not isinstance(avatar,str) or avatar not in AVATARS or type(opt) is not bool:raise HTTPError(400,'Cấu hình hồ sơ không hợp lệ.')
+                    c.execute('UPDATE users SET avatar=?,rank_opt_in=? WHERE id=?',(avatar,int(opt),uid));result={'user':account_public(c,u)}
+                elif path=='/api/reading/complete':
+                    uid=self.require(u);self.limit('reading-complete',30,60)
+                    if not valid_key(k):raise HTTPError(400,'Chương không hợp lệ.')
+                    pub=c.execute('SELECT text FROM publications WHERE chapter=?',(k,)).fetchone()
+                    if not (k in READABLE or (pub and len(pub['text'].split())>=2000)):raise HTTPError(400,'Chỉ chương đã có văn xuôi hoàn chỉnh mới được tính điểm.')
+                    added=c.execute('INSERT OR IGNORE INTO reading_credits(user_id,chapter) VALUES(?,?)',(uid,k)).rowcount
+                    result={'added':10 if added else 0,'credited':True,'user':account_public(c,u)}
                 elif path=='/api/rate':
                     uid=self.require(u);self.limit('rating',30,60);score=data.get('score')
                     if not valid_key(k) or type(score) is not int or score not in range(1,6):raise HTTPError(400,'Đánh giá không hợp lệ.')
