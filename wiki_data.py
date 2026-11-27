@@ -235,10 +235,26 @@ for e in entries:
     if e['id']=='arc-1-5':
         e['sections'].append(sec('Chương 71–75 (đủ độ dài)', 'Erena và Mirov cung cấp bản sao hồ sơ Lareth; Maki rà soát; Hugo tự xác nhận vai trò hai mặt và sai phạm hồ sơ; Genba yêu cầu công bố thông tin đã xác minh. Chưa xác định đầy đủ nguyên nhân thảm họa.'))
         e['sections'].append(sec('Chương 76–84 (đủ độ dài)', 'Gen trở lại và cùng Setsuna giúp gia đình Dema ở Meren; Yuuto trải qua hành lang khả thể và tạm ngừng dùng nhẫn. Tại Ordel, hội đồng yêu cầu quyền quản lý phiến đá ký ức, Bando phản đối quyết định đơn phương; Zukan và Haruka đối chiếu dữ liệu. Arven cho xem bản ghi phía bắc, Ren gửi bản chép Kurogawa, Genba yêu cầu tổ đội về trụ sở sau bàn giao. Khi bầu trời Ordel phản chiếu hai cảnh, các phe hỗ trợ cư dân; chưa xác định nguyên nhân.'))
-    if e['id']=='arc-1-6':e['sections'].append(sec('Bản ngắn 88–90', 'Hiro hỗ trợ Yuuto nghỉ ngơi; Haruka và Nao ghi nhận hiện tượng của chiếc nhẫn; Genba nhận báo cáo riêng từ Lục địa Đen. Chưa xác nhận liên hệ giữa hai vấn đề.'))
+    if e['id']=='arc-1-6':e['sections'].append(sec('Chương 88–90 (đủ độ dài)', 'Hiro hỗ trợ Yuuto nghỉ ngơi; Haruka và Nao ghi nhận hiện tượng của chiếc nhẫn; Genba nhận báo cáo riêng từ Lục địa Đen. Chưa xác nhận liên hệ giữa hai vấn đề.'))
     if e['id']=='lareth':e['sections'].append(sec('Hồ sơ viện nghiên cứu (71–75)', 'Nhà lưu giữ Erena, Mirov và nhân chứng Davel giúp đoàn đối chiếu tài liệu. Các cơ quan từng có nhiều mục tiêu; chưa thể xác định toàn bộ trách nhiệm.'))
     if e['id']=='char-1-15':e['summary'] += ' Ch. 71–75: xác nhận thân phận hai mặt và sai phạm hồ sơ, quyền hạn ở TPO bị đình chỉ.'
     if e['id']=='char-1-19':e['summary'] += ' Ch. 71–75: phối hợp rà soát hồ sơ Lareth và ghi nhận lời khai Hugo.'
+
+# V11.3: verified narrative developments through chapter 104.
+for e in entries:
+    if e['id']=='arc-1-6':
+        e['summary']='Chương 88–105 · Khủng hoảng Nhẫn Kết Giới, Yuuto, Setsuna kế thừa và báo cáo liên lục địa. Văn xuôi đã hoàn thiện đến chương 104.'
+        e['related']=list(dict.fromkeys(e['related']+['ring','char-1-1','char-1-3','char-1-45','black-continent']))
+    if e['id']=='ring':
+        e['sections'].append(sec('V11.3 · Chương 95–101', ['Dị tượng lan ra phòng sinh hoạt; Setsuna tìm Yuuto trong không gian ký ức. Yuuto muốn trở lại với đồng đội nhưng không qua khỏi khủng hoảng.', 'Ở chương 100, chiếc nhẫn rời nơi lưu giữ và tự gắn kết với Setsuna. Chương 101: Nao, Hiro và Haruka đánh giá các phản ứng mới; chưa xác định quyền năng có được chuyển nguyên vẹn hay không.']))
+    if e['id']=='black-continent':
+        e['related']=list(dict.fromkeys(e['related']+['arc-1-6','arc-1-7','forest','wasteland']))
+    if e['id']=='char-1-6':
+        e['related']=list(dict.fromkeys(e['related']+['char-1-1','arc-1-6','char-1-7']))
+    if e['id']=='char-1-45':
+        e['related']=list(dict.fromkeys(e['related']+['ring','arc-1-6','char-1-2']))
+    if e['id']=='timeline':
+        e['related']=list(dict.fromkeys(e['related']+['arc-1-6','black-continent']))
 
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'

@@ -1,13 +1,13 @@
-V11.2
-Chronicle Archive V11.1: http://127.0.0.1:8769
-Origin: local Host; secure cookie: False; SQLite: /tmp/tmp3txxns11/archive.sqlite3
+V11.3
 Chronicle Archive V11.2: http://127.0.0.1:8769
-Origin: local Host; secure cookie: False; SQLite: /tmp/tmp3txxns11/archive.sqlite3
-PASS: V11.1 -> V11.2 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
+Origin: local Host; secure cookie: False; SQLite: /tmp/tmpsr1fxzc5/archive.sqlite3
+Chronicle Archive V11.3: http://127.0.0.1:8769
+Origin: local Host; secure cookie: False; SQLite: /tmp/tmpsr1fxzc5/archive.sqlite3
+PASS: V11.2 -> V11.3 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
 
 Real browser localhost unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8771/
 Call log:
   - navigating to "http://127.0.0.1:8771/", waiting until "domcontentloaded"
 
-Last 10: [3126, 3069, 3076, 3034, 3053, 3061, 3017, 3010, 3017, 3019] 30482 total 263621
-PASS Chromium: HTML with mock API; separate real API test passed ; 94 full-length chapters, 35 long wiki articles, 10 themes, avatar, leaderboard, credit button, mobile layouts, announcement.
+Last 10: [3097, 3090, 3070, 3051, 3052, 3028, 3038, 3022, 3011, 3048] 30507 total 294128
+PASS Chromium: HTML with mock API; separate real API test passed ; 104 full-length chapters, 45 long wiki articles, 10 themes, avatar, leaderboard, credit button, mobile layouts, announcement.
