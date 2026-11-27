@@ -426,6 +426,32 @@ for e in entries:
     if e['id'] in ['char-2-8','char-2-9','char-2-10','char-2-11','char-2-13']:
         e['related']=list(dict.fromkeys(e['related']+['kajuran','part-6','char-2-6','neralis']))
 
+# V12.4: verified developments in ch.57–66.
+add('elnor-exhibition','Triển lãm hiện vật Elnor','Arc & sự kiện','Cuộc rà soát triển lãm của Tatsumi En trong ch.58, phân biệt vật thật, bản sao và giả thuyết.',2,'Bổ sung biên tập V12.4',sections=[sec('Diễn biến',['Chiharu phỏng vấn En; Garou, Akemi và Daichi kiểm tra mô tả hiện vật. Neria phản đối dùng hình ảnh gia đình chưa được phép. Lysa sửa bảng giới thiệu.','Demian nhận ra nét hoa văn tương tự, không xác nhận nguồn gốc mọi hiện vật. Triển lãm tạm hoãn để rà soát.'])],related=['elnor','char-2-3','char-2-18','char-2-31'])
+add('bell-corridor','Hành lang của những chiếc chuông','Arc & sự kiện','Dị tượng tại nhà quan sát cổ Neralis cuốn Raido và Cross vào không gian chồng lấn ở ch.65–66.',2,'Bổ sung biên tập V12.4',sections=[sec('Diễn biến',['Hình ảnh khu vườn Kajuran và các địa điểm loài người chồng lấn; Cross nhận ra tiếng chuông và bóng người giống Maru nhưng chưa có căn cứ xác nhận đó là Maru thật.','Raido từ chối sử dụng Zeus theo yêu cầu chưa rõ hậu quả; hai người đối đầu bằng ma lực giả tưởng, Cross bộc lộ sự tiến hóa. Rin, Garou, Rossa, Sena, Hiro, Faust và Tengen duy trì liên lạc. Hai người cùng trở về, chưa phân thắng bại.']),sec('Giới hạn canon','Chưa hợp nhất, chưa Phase 1; nguồn gốc dị tượng còn mở.')],related=['neralis','char-2-1','char-2-5','char-2-7','apollo','zeus','arc-2-3'])
+updates124={
+'part-2':'Ch.57–66: Cross tới Neralis và gặp Raido, Larkan trực tiếp trao đổi với Hajime, dị tượng Veldran kéo dài. Raido và Cross đối đầu trong hành lang rồi cùng trở về, chưa phân thắng bại, chưa hợp nhất.',
+'arc-2-3':'Ch.57–66: Cross và Larkan xuất hiện trực tiếp, tiếp tục bất đồng về Zeus. Ch.65–66 có cuộc đối đầu đầu tiên trong hành lang; chưa có kết quả cuối.',
+'char-2-1':'Ch.59 gặp Cross; ch.60 dừng cuộc đua với Gemoe khi dị tượng xuất hiện; ch.62–64 tự quyết định giới hạn khảo sát Zeus; ch.65–66 đối đầu Cross và trở về, chưa kích hoạt Phase.',
+'char-2-5':'Ch.57 hồi tưởng Maru; ch.59 đến Neralis; ch.65–66 bộc lộ tiến hóa trong hành lang, cùng Raido trở về; chưa hợp nhất.',
+'char-2-6':'Ch.62 đề nghị khảo sát Zeus; ch.64 tới Neralis, gặp Hajime; ch.66 tiếp tục yêu cầu nghiên cứu.',
+'char-2-2':'Ch.61 trao đổi với Rossa; ch.65–66 duy trì liên lạc với Raido, đưa cuốn sổ vào hình chiếu.',
+'char-2-3':'Ch.58 rà soát triển lãm; ch.61–66 đối chiếu dữ liệu, dùng cuốn sổ Raido như lời nhắn.',
+'char-2-4':'Ch.58 hỗ trợ kiểm tra triển lãm; ch.63 cùng Taira, Shou hỗ trợ Veldran và ghi nhận bản vẽ Avel.',
+'char-2-7':'Ch.57,61,65–66: xuất hiện trong hồi tưởng hoặc hình ảnh giống ký ức. Không xác nhận Maru còn sống hay hồi sinh.',
+'char-2-8':'Ch.60 giao lưu tốc độ với Raido, dừng giữa chừng vì dị tượng, chưa có kết quả chính thức.',
+'char-2-9':'Ch.61 trao đổi với Cross, Rin và Akemi; ch.65–66 hỗ trợ liên lạc với Cross.',
+'char-2-12':'Ch.57–66 tiếp tục điều phối Apollo, phân biệt dị tượng tự xuất hiện với lần mở cổng; hỗ trợ duy trì liên lạc trong hành lang.',
+'char-2-13':'Ch.57–61 cho Cross xem tài liệu khu vườn cũ, phân biệt ký ức với chứng cứ; ch.66 gọi Cross trở lại với hiện tại.',
+'zeus':'Ch.65–66 phản ứng trong hành lang chồng lấn khi tiếp xúc ma lực Cross, chưa xác định nguyên nhân, chưa Phase.',
+'neralis':'Ch.59–64 tiếp nhận Cross và Larkan; ch.65–66 hai người bị cuốn vào dị tượng rồi trở về.',
+'elnor':'Ch.58 rà soát triển lãm, Neria xác nhận chưa cho phép sử dụng hình ảnh; Demian cung cấp bản vẽ.',
+'veldran':'Ch.63 hai mùa xuất hiện kéo dài, Taira và Akemi phối hợp cư dân và phía Kajuran.'}
+for e in entries:
+    if e['id'] in updates124:
+        e['sections'].append(sec('Diễn biến V12.4 (ch.57–66)',updates124[e['id']]))
+        e['related']=list(dict.fromkeys(e['related']+['bell-corridor','arc-2-3']))
+
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
 for e in entries:

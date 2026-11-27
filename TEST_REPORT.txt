@@ -1,8 +1,9 @@
-V12.3 local tests
+V12.4 local tests
 Part1 405646
-Part2 178697 [3092, 3059, 3052, 3089, 3069, 3081, 3058, 3101, 3079, 3045]
-Wiki 70
-[['Gemoe Kajuran', 1245], ['Rossa Kajuran', 1339], ['Rokuso Kajuran', 1159], ['Demian Kajuran', 1203], ['Tengen Kajuran', 1203]]
+Part2 210551 [3334, 3368, 3121, 3030, 3009, 3147, 3183, 3119, 3038, 3505]
+Wiki 72
+[['Cross Kajuran', 1457], ['Larkan Kajuran', 1540]]
 PASS UI: modal, snow controls, reduced motion, cover, chapter counts, Wiki and mobile.
-PASS: V12.2 -> V12.3 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
-Not tested: live Render, PWA install, persistence on reload, large load, security audit.
+PASS: V12.3 -> V12.4 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
+
+Not tested: live Render, integrated online browser, PWA install, persistence on reload, large load, security audit.
