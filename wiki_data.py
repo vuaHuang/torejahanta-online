@@ -452,6 +452,33 @@ for e in entries:
         e['sections'].append(sec('Diễn biến V12.4 (ch.57–66)',updates124[e['id']]))
         e['related']=list(dict.fromkeys(e['related']+['bell-corridor','arc-2-3']))
 
+# V12.5: narrative changes, separately identified from concept spoilers.
+add('shorai-tai','Shorai-Tai — Phase 1','Hệ thống','Hình thái đầu tiên của Raido sau khi Cross tồn tại trong cậu; xuất hiện ở ch.72.',2,'Concept gốc · Bổ sung biên tập V12.5',sections=[sec('Trạng thái hiện tại','Ch.72: xuất hiện đầy đủ lần đầu tại Neralis; ch.74–76 chỉ ghi nhận dấu hiệu một phần. Raido vẫn tự kiểm soát, chưa kích hoạt Phase 2–4.')],related=['raido-phases','zeus','char-2-1','char-2-5','arc-2-4'],link='#read/2/72')
+add('minoa','Minoa','Địa lý','Khu dân cư ngoài thủ đô; xuất hiện ở chương 75 với dị tượng mái vòm.',2,'Bổ sung biên tập V12.5',sections=[sec('Đời sống','Khu chợ, nhà sinh hoạt chung và các gia đình từ vùng khác chuyển tới sau đại thảm họa. Sumi phụ trách nhà sinh hoạt chung; Harun và Umi cung cấp các góc nhìn khác nhau.'),sec('Dị tượng','Akemi, Kyou và Kazui ghi nhận mái vòm lạ. Garou và Raido hỗ trợ từ trụ sở; Cross nhận ra nét giống kiến trúc Kajuran, chưa xác nhận nguồn gốc.')],related=['part-2','arc-2-4','char-2-4'],link='#read/2/75')
+add('cross-coexistence','Sự hợp nhất Raido – Cross','Arc & sự kiện','Bước ngoặt ch.69–70: Cross thất bại rồi tồn tại trong Raido.',2,'Concept gốc · Bổ sung biên tập V12.5',sections=[sec('Sự kiện','Raido đánh bại Cross trong vùng chồng lấn ch.69. Ch.70 Cross xác nhận dùng tiến hóa để tồn tại trong Raido; hai người có thể trò chuyện trong nhận thức. Không xác định cơ chế tách ra.'),sec('Phân biệt','Không phải sự kiện bản ngã bóng tối của Yuuto. Raido vẫn kiểm soát cơ thể trong ch.70–76.')],related=['char-2-1','char-2-5','arc-2-4','shorai-tai'],link='#read/2/70')
+updates125={
+'part-2':'Ch.67–69 Raido đánh bại Cross trong dị tượng, kết arc 3. Ch.70–76 mở arc 4: Cross tồn tại trong Raido; Shorai-Tai xuất hiện ở ch.72, chưa tái hiện hoàn chỉnh sau đó.',
+'arc-2-3':'Ch.67–69 giao lưu Raido–Cross chuyển thành biến cố không gian; Raido thắng, Cross biến mất, kết thúc arc.',
+'arc-2-4':'Ch.70–76: hai ý chí cùng tồn tại, Shorai-Tai thức tỉnh, tổ đội trở về thủ đô và đối diện yêu cầu mới của Kajuran. Ch.77–91 chưa có văn xuôi.',
+'char-2-1':'Ch.69 thắng Cross; ch.70 biết Cross tồn tại trong nhận thức. Ch.72 kích hoạt Shorai-Tai lần đầu. Ch.74–76 mới ghi nhận hoa văn một phần, tiếp tục giữ quyền kiểm soát.',
+'char-2-5':'Ch.69 thất bại, ch.70 thừa nhận đã dùng năng lực tiến hóa để tồn tại trong Raido. Ch.71–76 trò chuyện và gửi lời tới bạn cũ, hỗ trợ nhận biết một số nét kiến trúc; chưa tự kiểm soát cơ thể Raido.',
+'char-2-6':'Ch.69–72 muốn khảo sát tình trạng mới. Ch.76 yêu cầu đại diện và quyền tiếp cận dữ liệu, TPO từ chối phạm vi không giới hạn.',
+'char-2-2':'Ch.72 nhận ra dấu hiệu Shorai-Tai; ch.74 cùng Hiro và Garou theo dõi buổi đánh giá.',
+'char-2-3':'Ch.70–76 lưu ghi chép về hai ý chí và hoa văn; phối hợp Nao và Kenzan, hỗ trợ nhóm Minoa.',
+'char-2-4':'Ch.75 dẫn tuyến khảo sát Minoa cùng Kyou và Kazui; phối hợp từ xa với Garou và Raido.',
+'char-2-8':'Ch.71 nói chuyện với Cross qua Raido; chưa có kết quả mới cho cuộc đua Gemoe–Raido.',
+'char-2-9':'Ch.69 yêu cầu dừng giao lưu khi dị tượng xảy ra; ch.71 nhận lời giữ bản vẽ Cross; ch.76 phản đối coi TPO là người quyết định thay Raido.',
+'char-2-12':'Ch.69 duy trì liên lạc qua Apollo; ch.70–76 chưa xác định cách tách Cross hoặc tác động của việc đi qua Apollo.',
+'char-2-13':'Ch.70 xác minh lời Cross về bản vẽ; ch.73 trở về Kajuran; ch.76 yêu cầu tôn trọng quyền quyết định của cả hai.',
+'zeus':'Ch.72 xuất hiện Phase 1 với hoa văn xanh trắng; những dấu hiệu sau đó chưa tái hiện hoàn chỉnh, không xác định mức tăng sức mạnh.',
+'raido-phases':'Ch.72 xác nhận Phase 1 xuất hiện; Phase 2–4 vẫn là spoiler concept, chưa diễn ra đến ch.76.',
+'neralis':'Ch.67–69 tổ chức giao lưu; dị tượng mặt trời giả và biến cố Raido–Cross. Ch.70–73 chăm sóc Raido rồi đội Hiro trở về thủ đô.',
+'kajuran':'Ch.76 chương trình nghiên cứu mới của Larkan gặp phản đối về phạm vi quyền hạn; chưa có thỏa thuận mới với TPO.'}
+for e in entries:
+    if e['id'] in updates125:
+        e['sections'].append(sec('Diễn biến V12.5 (ch.67–76)',updates125[e['id']]))
+        e['related']=list(dict.fromkeys(e['related']+['shorai-tai','cross-coexistence','arc-2-4']))
+
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
 for e in entries:

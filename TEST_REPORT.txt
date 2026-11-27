@@ -1,9 +1,10 @@
-V12.4 local tests
+V12.5 local tests
 Part1 405646
-Part2 210551 [3334, 3368, 3121, 3030, 3009, 3147, 3183, 3119, 3038, 3505]
-Wiki 72
-[['Cross Kajuran', 1457], ['Larkan Kajuran', 1540]]
+Part2 242338 [3672, 3106, 3072, 3046, 3077, 3036, 3040, 3123, 3152, 3463]
+Wiki 74
+[['Part 2 · Hai ý chí một cơ thể', 1382], ['Shorai-Tai — Phase 1', 1252]]
 PASS UI: modal, snow controls, reduced motion, cover, chapter counts, Wiki and mobile.
-PASS: V12.3 -> V12.4 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
+
+PASS: V12.4 -> V12.5 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
 
 Not tested: live Render, integrated online browser, PWA install, persistence on reload, large load, security audit.
