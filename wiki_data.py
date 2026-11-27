@@ -336,6 +336,15 @@ for e in entries:
     if e['id'] in ('part-2','arc-2-1','char-2-1','char-2-2','char-2-3','char-2-4','supernova'):
         e['sections'].append(sec('Diễn biến đã viết (Part 2, ch.1–6)',['Raido gia nhập nhóm Hiro cùng Rin và Garou; gặp lại Akemi và Shou, trao đổi với Taira. Ch.4 giới thiệu đủ 12 Siêu Tân Tinh.','Hajime giao nhiệm vụ Arvenza; nhóm khảo sát dải sáng, chưa xác định nguồn gốc. Các Phase và cuộc xâm lược thuộc mốc sau.']))
 
+# V11.8 — Arvenza and the first Kajuran contact.
+add('arvenza-archive','Kho lưu giữ Arvenza','Địa lý','Kho địa phương do Ema và Meria gìn giữ, lưu phiến đĩa, bản đồ và thanh nhớ.',2,'Bổ sung biên tập V11.8',sections=[sec('Chương 7–10',['Soren, Ema và bà Meria trao đổi tư liệu với nhóm Hiro. Các hiện vật tạo hình chiếu về thành phố giữa mây; chưa xác định đầy đủ nguồn gốc.','Hồ sơ của Leston và các đời quản thủ được lưu như lời chứng, phân biệt với dữ liệu đo.'])],related=['arvenza','kajuran','zeus'],link='#read/2/10')
+add('arvenza-convergence','Giao hội Arvenza','Arc & sự kiện','Cuộc tiếp xúc ngắn với hình ảnh và tên gọi Kajuran tại chương 16.',2,'Bổ sung biên tập V11.8',sections=[sec('Diễn biến',['Raido cảm nhận nhịp qua Zeus. TPO ghi nhận hình chiếu hai người và âm tiết Kajuran; buổi quan sát kết thúc khi không còn phù hợp để duy trì.','Danh tính hai người chưa được khẳng định; chưa kích hoạt Phase hay mở cuộc xâm lược công khai.'])],related=['arvenza','kajuran','arvenza-archive','supernova'],link='#read/2/16')
+for e in entries:
+    if e['id'] in ('part-2','arc-2-1','char-2-1','char-2-2','char-2-3','char-2-4','supernova','zeus','kajuran','arvenza'):
+        e['sections'].append(sec('Diễn biến đã viết (Part 2, ch.7–16)',['Nhóm Hiro điều tra các vòng sáng, phiến đĩa, bản đồ, thanh nhớ và mảnh vật liệu tại Arvenza. Bảo hộ đoàn xe Vale; Taira và Akemi phối hợp với nhóm.','Tìm thấy âm tiết Kajuran ở hang gió. Ch.16 diễn ra giao hội ngắn, chưa xác định danh tính các bóng người và chưa kích hoạt Phase của Raido.']))
+        e['related']=list(dict.fromkeys(e['related']+['arvenza','arvenza-convergence']))
+    if e['id']=='char-6-1': e['related']=list(dict.fromkeys(e['related']+['part-6','char-6-2','char-6-3','kajuran']))
+
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
 for e in entries:

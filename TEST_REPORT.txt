@@ -1,4 +1,8 @@
-V11.7
-PASS test_v117.py: API local V11.6 → V11.7 migration, accounts, sessions, comments, avatar, credits, ranking, duplicate credits, outline rejection.
-PASS test_ui_v117.py: offline Chromium, 139 Part 1 chapters, 6 Part 2 chapters, 10 new chapters all 3000–5000 whitespace words, transition, Part 5 cover, 54 detailed Wiki tiles, mobile 390px.
+V11.8
+Part1 405646 [3055, 3041, 3000, 3045]
+Part2 51009 [3044, 3023, 3027, 3045, 3032, 3018, 3267, 3260, 3205, 3226, 3403, 3216, 3215, 3141, 3185, 3702]
+Wiki long tiles 56
+PASS offline Chromium: chapter lengths, cross-part navigation, new cover, Wiki, mobile layout.
+PASS: V11.7 -> V11.8 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
+
 No live Render deployment or integrated online browser test.

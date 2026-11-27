@@ -1108,7 +1108,7 @@
       {
         "title": "Quy tắc tính liên tục",
         "body": [
-          "Năm năm sau Part 1. Raido và Cross là hai ý chí; bốn Phase theo đúng thứ tự. Không nhầm Kajuran với một chủng tộc khác. Larkan là đối thủ chính. Raido biến mất ở mốc hậu truyện 36 năm sau. V11.7: ch.1 Raido (20), Rin (21) và Garou (23) vào đội Hiro. Ch.2 khảo sát giả lập; ch.3 Akemi và Rin trao đổi phong kiếm, Mugai Shou gặp lại Raido; ch.4 giới thiệu đủ 12 Siêu Tân Tinh đúng thứ hạng. Ch.5 Hajime giao nhiệm vụ Arvenza; ch.6 khảo sát kho lưu giữ, Huy hiệu Zeus phản ứng ngắn với dải sáng chưa rõ nguyên nhân. Trạm phía bắc ghi nhận đường sáng từ ch.1. Chưa xác nhận nguồn ngoài hành tinh, chưa gặp Larkan hoặc Cross; không kích hoạt Phase. Arvenza và cư dân mới là bổ sung biên tập."
+          "Năm năm sau Part 1. Raido và Cross là hai ý chí; bốn Phase theo đúng thứ tự. Không nhầm Kajuran với một chủng tộc khác. Larkan là đối thủ chính. Raido biến mất ở mốc hậu truyện 36 năm sau. V11.7: ch.1 Raido (20), Rin (21) và Garou (23) vào đội Hiro. Ch.2 khảo sát giả lập; ch.3 Akemi và Rin trao đổi phong kiếm, Mugai Shou gặp lại Raido; ch.4 giới thiệu đủ 12 Siêu Tân Tinh đúng thứ hạng. Ch.5 Hajime giao nhiệm vụ Arvenza; ch.6 khảo sát kho lưu giữ, Huy hiệu Zeus phản ứng ngắn với dải sáng chưa rõ nguyên nhân. Trạm phía bắc ghi nhận đường sáng từ ch.1. Chưa xác nhận nguồn ngoài hành tinh, chưa gặp Larkan hoặc Cross; không kích hoạt Phase. Arvenza và cư dân mới là bổ sung biên tập. V11.8: ch.7–8 mở rộng vụ Arvenza với phiến đĩa, bản đồ lạ và kẻ xâm nhập; ch.9 tháp Arvenza ghi hình chiếu đầu tiên. Ch.10 xác nhận di sản kho lưu giữ và thanh nhớ. Ch.11–12 nhiệm vụ hộ tống, thử thách thực địa và Raido so tài cùng Taira. Ch.13 xuất hiện vết nứt bầu trời và mảnh rơi lạ. Ch.14 phát hiện tên “Kajuran” trong hang gió. Ch.15 kẻ phá hoại đột nhập lễ hội. Ch.16 thử nghiệm giao hội cho cuộc tiếp xúc ngắn đầu tiên với phía Kajuran; vẫn chưa xác nhận đầy đủ thân phận từng cá nhân và chưa xuất hiện Larkan/Cross trong hiện thực."
         ]
       },
       {
@@ -1116,6 +1116,13 @@
         "body": [
           "Raido gia nhập nhóm Hiro cùng Rin và Garou; gặp lại Akemi và Shou, trao đổi với Taira. Ch.4 giới thiệu đủ 12 Siêu Tân Tinh.",
           "Hajime giao nhiệm vụ Arvenza; nhóm khảo sát dải sáng, chưa xác định nguồn gốc. Các Phase và cuộc xâm lược thuộc mốc sau."
+        ]
+      },
+      {
+        "title": "Diễn biến đã viết (Part 2, ch.7–16)",
+        "body": [
+          "Nhóm Hiro điều tra các vòng sáng, phiến đĩa, bản đồ, thanh nhớ và mảnh vật liệu tại Arvenza. Bảo hộ đoàn xe Vale; Taira và Akemi phối hợp với nhóm.",
+          "Tìm thấy âm tiết Kajuran ở hang gió. Ch.16 diễn ra giao hội ngắn, chưa xác định danh tính các bóng người và chưa kích hoạt Phase của Raido."
         ]
       }
     ],
@@ -1127,7 +1134,9 @@
       "arc-2-5",
       "arc-2-6",
       "arc-2-7",
-      "arc-2-8"
+      "arc-2-8",
+      "arvenza",
+      "arvenza-convergence"
     ],
     "link": "#part/2"
   },
@@ -1155,7 +1164,13 @@
           "Akiyama Hajime",
           "Kasayuki Hiro",
           "Mizuki Nao",
-          "Minase Chiharu"
+          "Minase Chiharu",
+          "Ema Lorne",
+          "Soren Ilva",
+          "Meria",
+          "Leston",
+          "Orin Vale",
+          "Karel"
         ]
       },
       {
@@ -1170,10 +1185,19 @@
           "Raido gia nhập nhóm Hiro cùng Rin và Garou; gặp lại Akemi và Shou, trao đổi với Taira. Ch.4 giới thiệu đủ 12 Siêu Tân Tinh.",
           "Hajime giao nhiệm vụ Arvenza; nhóm khảo sát dải sáng, chưa xác định nguồn gốc. Các Phase và cuộc xâm lược thuộc mốc sau."
         ]
+      },
+      {
+        "title": "Diễn biến đã viết (Part 2, ch.7–16)",
+        "body": [
+          "Nhóm Hiro điều tra các vòng sáng, phiến đĩa, bản đồ, thanh nhớ và mảnh vật liệu tại Arvenza. Bảo hộ đoàn xe Vale; Taira và Akemi phối hợp với nhóm.",
+          "Tìm thấy âm tiết Kajuran ở hang gió. Ch.16 diễn ra giao hội ngắn, chưa xác định danh tính các bóng người và chưa kích hoạt Phase của Raido."
+        ]
       }
     ],
     "related": [
-      "part-2"
+      "part-2",
+      "arvenza",
+      "arvenza-convergence"
     ],
     "link": "#read/2/1"
   },
@@ -10317,6 +10341,13 @@
         ]
       },
       {
+        "title": "Diễn biến đã viết (Part 2, ch.7–16)",
+        "body": [
+          "Nhóm Hiro điều tra các vòng sáng, phiến đĩa, bản đồ, thanh nhớ và mảnh vật liệu tại Arvenza. Bảo hộ đoàn xe Vale; Taira và Akemi phối hợp với nhóm.",
+          "Tìm thấy âm tiết Kajuran ở hang gió. Ch.16 diễn ra giao hội ngắn, chưa xác định danh tính các bóng người và chưa kích hoạt Phase của Raido."
+        ]
+      },
+      {
         "title": "Khái quát và vị trí trong series",
         "body": [
           "Hikaru Raido là nhân vật chính của Part 2, Hoshi no Shinryakusha, thiên truyện có 189 chương theo concept. Câu chuyện diễn ra năm năm sau các sự kiện chính của Part 1. Raido thuộc một thế hệ mới của Treasure Protection Organization, hoạt động trong bối cảnh những người sống sót từ thời Setsuna tiếp tục xây dựng tổ chức sau đại thảm họa. Part 2 mở rộng phạm vi của thế giới từ các lục địa đến chủng tộc ngoài hành tinh Kajuran và những biến cố liên quan tới vũ trụ. Trong V11.4, Raido được dùng làm nhân vật trung tâm của bìa riêng Part 2; phần lớn nội dung thiên truyện này vẫn ở dạng concept và đề cương, do quá trình viết văn xuôi đang tập trung vào Part 1.",
@@ -10358,7 +10389,9 @@
       }
     ],
     "related": [
-      "part-2"
+      "part-2",
+      "arvenza",
+      "arvenza-convergence"
     ],
     "link": "#characters/2"
   },
@@ -10390,10 +10423,19 @@
           "Raido gia nhập nhóm Hiro cùng Rin và Garou; gặp lại Akemi và Shou, trao đổi với Taira. Ch.4 giới thiệu đủ 12 Siêu Tân Tinh.",
           "Hajime giao nhiệm vụ Arvenza; nhóm khảo sát dải sáng, chưa xác định nguồn gốc. Các Phase và cuộc xâm lược thuộc mốc sau."
         ]
+      },
+      {
+        "title": "Diễn biến đã viết (Part 2, ch.7–16)",
+        "body": [
+          "Nhóm Hiro điều tra các vòng sáng, phiến đĩa, bản đồ, thanh nhớ và mảnh vật liệu tại Arvenza. Bảo hộ đoàn xe Vale; Taira và Akemi phối hợp với nhóm.",
+          "Tìm thấy âm tiết Kajuran ở hang gió. Ch.16 diễn ra giao hội ngắn, chưa xác định danh tính các bóng người và chưa kích hoạt Phase của Raido."
+        ]
       }
     ],
     "related": [
-      "part-2"
+      "part-2",
+      "arvenza",
+      "arvenza-convergence"
     ],
     "link": "#characters/2"
   },
@@ -10425,10 +10467,19 @@
           "Raido gia nhập nhóm Hiro cùng Rin và Garou; gặp lại Akemi và Shou, trao đổi với Taira. Ch.4 giới thiệu đủ 12 Siêu Tân Tinh.",
           "Hajime giao nhiệm vụ Arvenza; nhóm khảo sát dải sáng, chưa xác định nguồn gốc. Các Phase và cuộc xâm lược thuộc mốc sau."
         ]
+      },
+      {
+        "title": "Diễn biến đã viết (Part 2, ch.7–16)",
+        "body": [
+          "Nhóm Hiro điều tra các vòng sáng, phiến đĩa, bản đồ, thanh nhớ và mảnh vật liệu tại Arvenza. Bảo hộ đoàn xe Vale; Taira và Akemi phối hợp với nhóm.",
+          "Tìm thấy âm tiết Kajuran ở hang gió. Ch.16 diễn ra giao hội ngắn, chưa xác định danh tính các bóng người và chưa kích hoạt Phase của Raido."
+        ]
       }
     ],
     "related": [
-      "part-2"
+      "part-2",
+      "arvenza",
+      "arvenza-convergence"
     ],
     "link": "#characters/2"
   },
@@ -10460,10 +10511,19 @@
           "Raido gia nhập nhóm Hiro cùng Rin và Garou; gặp lại Akemi và Shou, trao đổi với Taira. Ch.4 giới thiệu đủ 12 Siêu Tân Tinh.",
           "Hajime giao nhiệm vụ Arvenza; nhóm khảo sát dải sáng, chưa xác định nguồn gốc. Các Phase và cuộc xâm lược thuộc mốc sau."
         ]
+      },
+      {
+        "title": "Diễn biến đã viết (Part 2, ch.7–16)",
+        "body": [
+          "Nhóm Hiro điều tra các vòng sáng, phiến đĩa, bản đồ, thanh nhớ và mảnh vật liệu tại Arvenza. Bảo hộ đoàn xe Vale; Taira và Akemi phối hợp với nhóm.",
+          "Tìm thấy âm tiết Kajuran ở hang gió. Ch.16 diễn ra giao hội ngắn, chưa xác định danh tính các bóng người và chưa kích hoạt Phase của Raido."
+        ]
       }
     ],
     "related": [
-      "part-2"
+      "part-2",
+      "arvenza",
+      "arvenza-convergence"
     ],
     "link": "#characters/2"
   },
@@ -11276,6 +11336,258 @@
         "body": [
           "Vai trò: Cư dân Arvenza",
           "Người tham gia cuộc trao đổi về việc lưu giữ và quyền sở hữu đồ vật."
+        ]
+      },
+      {
+        "title": "Arc liên quan",
+        "body": [
+          "Siêu Tân Tinh (ch. 1–22)"
+        ]
+      }
+    ],
+    "related": [
+      "part-2",
+      "arc-2-1"
+    ],
+    "link": "#characters/2"
+  },
+  {
+    "id": "char-2-36",
+    "title": "Leston",
+    "category": "Nhân vật",
+    "summary": "Người phụ trách bảo dưỡng công trình. Cung cấp hồ sơ đèn và chuông, tham gia họp an toàn cho buổi giao hội; xuất hiện ch.7–16.",
+    "part": 2,
+    "origin": "Bổ sung biên tập",
+    "sections": [
+      {
+        "title": "Hồ sơ",
+        "body": [
+          "Vai trò: Nhân vật nền · Công trình Arvenza",
+          "Người phụ trách bảo dưỡng công trình. Cung cấp hồ sơ đèn và chuông, tham gia họp an toàn cho buổi giao hội; xuất hiện ch.7–16."
+        ]
+      },
+      {
+        "title": "Arc liên quan",
+        "body": [
+          "Siêu Tân Tinh (ch. 1–22)"
+        ]
+      }
+    ],
+    "related": [
+      "part-2",
+      "arc-2-1"
+    ],
+    "link": "#characters/2"
+  },
+  {
+    "id": "char-2-37",
+    "title": "Nilo",
+    "category": "Nhân vật",
+    "summary": "Cháu của người bán bánh; những bức vẽ của em phản ánh cách trẻ em nhìn các vòng sáng và nhóm thợ săn. Ch.7–16.",
+    "part": 2,
+    "origin": "Bổ sung biên tập",
+    "sections": [
+      {
+        "title": "Hồ sơ",
+        "body": [
+          "Vai trò: Nhân vật nền · Arvenza",
+          "Cháu của người bán bánh; những bức vẽ của em phản ánh cách trẻ em nhìn các vòng sáng và nhóm thợ săn. Ch.7–16."
+        ]
+      },
+      {
+        "title": "Arc liên quan",
+        "body": [
+          "Siêu Tân Tinh (ch. 1–22)"
+        ]
+      }
+    ],
+    "related": [
+      "part-2",
+      "arc-2-1"
+    ],
+    "link": "#characters/2"
+  },
+  {
+    "id": "char-2-38",
+    "title": "Darek",
+    "category": "Nhân vật",
+    "summary": "Lao động được thuê tìm hiện vật; bị giữ sau sự kiện trạm ngắm. Cung cấp lời khai giới hạn về người môi giới; chưa xác định kết quả xử lý. Ch.8.",
+    "part": 2,
+    "origin": "Bổ sung biên tập",
+    "sections": [
+      {
+        "title": "Hồ sơ",
+        "body": [
+          "Vai trò: Nhân vật nền · Vụ hiện vật",
+          "Lao động được thuê tìm hiện vật; bị giữ sau sự kiện trạm ngắm. Cung cấp lời khai giới hạn về người môi giới; chưa xác định kết quả xử lý. Ch.8."
+        ]
+      },
+      {
+        "title": "Arc liên quan",
+        "body": [
+          "Siêu Tân Tinh (ch. 1–22)"
+        ]
+      }
+    ],
+    "related": [
+      "part-2",
+      "arc-2-1"
+    ],
+    "link": "#characters/2"
+  },
+  {
+    "id": "char-2-39",
+    "title": "Velin",
+    "category": "Nhân vật",
+    "summary": "Thợ may đặt câu hỏi về trách nhiệm với cư dân và công tác thông báo, hỗ trợ nhà cộng đồng. Ch.9,13.",
+    "part": 2,
+    "origin": "Bổ sung biên tập",
+    "sections": [
+      {
+        "title": "Hồ sơ",
+        "body": [
+          "Vai trò: Nhân vật nền · Arvenza",
+          "Thợ may đặt câu hỏi về trách nhiệm với cư dân và công tác thông báo, hỗ trợ nhà cộng đồng. Ch.9,13."
+        ]
+      },
+      {
+        "title": "Arc liên quan",
+        "body": [
+          "Siêu Tân Tinh (ch. 1–22)"
+        ]
+      }
+    ],
+    "related": [
+      "part-2",
+      "arc-2-1"
+    ],
+    "link": "#characters/2"
+  },
+  {
+    "id": "char-2-40",
+    "title": "Meria",
+    "category": "Nhân vật",
+    "summary": "Cựu quản thủ, lưu giữ các cuốn sổ và thanh nhớ; giúp nhóm phân biệt lời kể, nguồn tư liệu và giả thuyết. Ch.10–16.",
+    "part": 2,
+    "origin": "Bổ sung biên tập",
+    "sections": [
+      {
+        "title": "Hồ sơ",
+        "body": [
+          "Vai trò: Nhân vật phụ · Kho lưu giữ",
+          "Cựu quản thủ, lưu giữ các cuốn sổ và thanh nhớ; giúp nhóm phân biệt lời kể, nguồn tư liệu và giả thuyết. Ch.10–16."
+        ]
+      },
+      {
+        "title": "Arc liên quan",
+        "body": [
+          "Siêu Tân Tinh (ch. 1–22)"
+        ]
+      }
+    ],
+    "related": [
+      "part-2",
+      "arc-2-1"
+    ],
+    "link": "#characters/2"
+  },
+  {
+    "id": "char-2-41",
+    "title": "Orin Vale",
+    "category": "Nhân vật",
+    "summary": "Người dẫn đoàn xe vùng biên; ưu tiên an toàn và hỗ trợ người lái Benor. Ch.11.",
+    "part": 2,
+    "origin": "Bổ sung biên tập",
+    "sections": [
+      {
+        "title": "Hồ sơ",
+        "body": [
+          "Vai trò: Nhân vật phụ · Vận chuyển",
+          "Người dẫn đoàn xe vùng biên; ưu tiên an toàn và hỗ trợ người lái Benor. Ch.11."
+        ]
+      },
+      {
+        "title": "Arc liên quan",
+        "body": [
+          "Siêu Tân Tinh (ch. 1–22)"
+        ]
+      }
+    ],
+    "related": [
+      "part-2",
+      "arc-2-1"
+    ],
+    "link": "#characters/2"
+  },
+  {
+    "id": "char-2-42",
+    "title": "Sella",
+    "category": "Nhân vật",
+    "summary": "Nhân viên trạm y tế Vale, cùng con trai đi nhận thuốc; gửi thư xác nhận việc bàn giao hàng. Ch.11.",
+    "part": 2,
+    "origin": "Bổ sung biên tập",
+    "sections": [
+      {
+        "title": "Hồ sơ",
+        "body": [
+          "Vai trò: Nhân vật nền · Vale",
+          "Nhân viên trạm y tế Vale, cùng con trai đi nhận thuốc; gửi thư xác nhận việc bàn giao hàng. Ch.11."
+        ]
+      },
+      {
+        "title": "Arc liên quan",
+        "body": [
+          "Siêu Tân Tinh (ch. 1–22)"
+        ]
+      }
+    ],
+    "related": [
+      "part-2",
+      "arc-2-1"
+    ],
+    "link": "#characters/2"
+  },
+  {
+    "id": "char-2-43",
+    "title": "Benor",
+    "category": "Nhân vật",
+    "summary": "Người lái chiếc xe thứ ba, được đoàn hỗ trợ trong giông; giúp Raido nhìn nhận giá trị của phối hợp đồng đội. Ch.11.",
+    "part": 2,
+    "origin": "Bổ sung biên tập",
+    "sections": [
+      {
+        "title": "Hồ sơ",
+        "body": [
+          "Vai trò: Nhân vật nền · Vale",
+          "Người lái chiếc xe thứ ba, được đoàn hỗ trợ trong giông; giúp Raido nhìn nhận giá trị của phối hợp đồng đội. Ch.11."
+        ]
+      },
+      {
+        "title": "Arc liên quan",
+        "body": [
+          "Siêu Tân Tinh (ch. 1–22)"
+        ]
+      }
+    ],
+    "related": [
+      "part-2",
+      "arc-2-1"
+    ],
+    "link": "#characters/2"
+  },
+  {
+    "id": "char-2-44",
+    "title": "Karel",
+    "category": "Nhân vật",
+    "summary": "Cựu người khảo sát hang gió, thợ sửa nhạc cụ; cung cấp bản vẽ và ghi nhận về di sản hang. Ch.14.",
+    "part": 2,
+    "origin": "Bổ sung biên tập",
+    "sections": [
+      {
+        "title": "Hồ sơ",
+        "body": [
+          "Vai trò: Nhân vật nền · Arvenza",
+          "Cựu người khảo sát hang gió, thợ sửa nhạc cụ; cung cấp bản vẽ và ghi nhận về di sản hang. Ch.14."
         ]
       },
       {
@@ -12962,7 +13274,7 @@
     "category": "Nhân vật",
     "summary": "Người anh song sinh có năng lực chữa lành.",
     "part": 6,
-    "origin": "Concept gốc / hồ sơ biên tập",
+    "origin": "Concept gốc / hồ sơ biên tập · Phân tích biên tập",
     "sections": [
       {
         "title": "Hồ sơ",
@@ -12977,10 +13289,54 @@
           "Anh song sinh của Cross, nhân hậu và thường giúp đỡ người yếu. Năng lực hồi phục ma thuật đặc biệt.",
           "Được Doki dìu dắt. Là trung tâm tình cảm của Part 6, mất mát của cậu là nền tảng tâm lý Cross ở Part 2."
         ]
+      },
+      {
+        "title": "Tổng quan và vị trí trong dòng thời gian",
+        "body": [
+          "Maru Kajuran là một trong hai nhân vật chính của Part 6, Kajuran no Sosei, và là anh trai song sinh của Cross. Theo concept do người sáng tác cung cấp, Part 6 được xây dựng từ phần tiền truyện của Part 2 rồi trở thành một thiên truyện riêng gồm 99 chương. Đây vẫn là lịch sử của vũ trụ gốc, trước cuộc xâm lược được kể trong Hoshi no Shinryakusha; không phải phần tiếp theo diễn ra trong thế giới Reset. Việc đặt tiền truyện sau Part 5 theo thứ tự đọc có tác dụng mở lại những câu hỏi về Cross mà độc giả đã gặp trước đó, cho thấy nền văn minh Kajuran từng tồn tại với những nhân vật, quan hệ và xung đột nội bộ phức tạp.",
+          "Maru được mô tả là một người thiện lành, vui tính, thân thiện và sẵn sàng giúp đỡ những người yếu thế. Trong câu chuyện về chủng tộc sở hữu lượng ma lực lớn và nhiều cá nhân có khả năng chiến đấu đặc biệt, lòng tốt của Maru tạo ra một đối trọng đáng chú ý với cách nhìn nhận quyền lực của những nhân vật khác. Điều này không có nghĩa toàn bộ Kajuran ngoài Maru đều xấu. Các nhân vật như Doki, Zett và Larkan đều có lý tưởng, mối quan hệ và những giới hạn khác nhau. Maru giúp người đọc nhìn chủng tộc này như một nền văn minh có nhiều lựa chọn, chứ không chỉ như một phe đối địch với loài người."
+        ]
+      },
+      {
+        "title": "Thiết kế ngoại hình",
+        "body": [
+          "Concept xác định mái tóc Maru có màu xanh bạc hà, cắt ngắn và tạo kiểu dựng ngược, đánh xù tự nhiên. Một chiếc băng đô đen bản dày giữ tóc ra sau. Mắt màu xanh ngọc lục bảo, cùng con mắt thứ ba trên trán và đôi tai nhọn đặc trưng của Kajuran. Cross có nhiều đường nét tương tự vì là em song sinh, nhưng mái tóc gọn gàng hơn. Sự khác biệt trong cách tạo hình giúp phân biệt hai anh em mà vẫn duy trì quan hệ huyết thống trực quan.",
+          "Trang phục của Maru gồm áo dài tay trắng kem với ống tay rộng, cổ cao phối xanh lá và cổ tay bo màu xanh. Bên ngoài là áo vạt dài không tay màu xanh đậm, đường viền vàng hoặc trắng, cùng tà áo chia để thuận tiện di chuyển. Một dải vải tím quấn quanh eo và buông dài tạo điểm nhấn trên nền màu xanh; quần rộng màu xanh rêu và bốt đen cao hoàn thành bộ trang phục. Đây là những chi tiết đã được xác định trong concept, không phải quy định chung cho mọi Kajuran. Bìa Part 6 được người sáng tác cung cấp cho V11.8 thể hiện Maru giữa thành phố nổi, những vòng ma lực và các hình ảnh nhân vật ở hậu cảnh. Những biểu tượng xuất hiện trên bìa có thể được hiểu như gợi ý thị giác, không đủ để xác nhận một tình tiết cụ thể trong văn xuôi chưa được xuất bản."
+        ]
+      },
+      {
+        "title": "Ma lực và năng lực chữa lành",
+        "body": [
+          "Maru sở hữu lượng ma lực dồi dào đặc biệt so với những Kajuran khác và khả năng chữa lành, hồi phục ở cấp độ rất cao. Doki cũng dạy cậu võ thuật. Concept chưa đưa ra giới hạn định lượng chi tiết của năng lực, vì vậy không thể suy ra rằng Maru bất tử, chữa được mọi trạng thái hay có khả năng đưa mọi người đã mất trở lại. Việc xác định giới hạn và cái giá của quyền năng sẽ cần được phát triển nhất quán khi Part 6 được viết thành các chương đầy đủ.",
+          "Xét về chủ đề, năng lực chữa lành có liên hệ trực tiếp với tính cách của Maru. Cậu có thể sử dụng sức mạnh để giúp người khác thay vì chỉ theo đuổi thứ hạng chiến đấu. Tuy nhiên, lựa chọn giúp đỡ vẫn đòi hỏi khả năng hiểu hoàn cảnh và nhận ra giới hạn của chính mình. Part 6 đặt sự nhân hậu bên cạnh những cuộc tranh giành quyền lực trong Kajuran, từ đó tạo điều kiện khai thác khác biệt giữa mong muốn bảo vệ một người và khả năng thực hiện mong muốn ấy. Phân tích này thuộc phần diễn giải biên tập, chưa phải các quy tắc năng lực chính thức mới."
+        ]
+      },
+      {
+        "title": "Mối quan hệ với Cross và Doki",
+        "body": [
+          "Cross là người em song sinh có năng lực tiến hóa vô hạn, đóng vai trò quan trọng ở Part 2. Từ concept, hai người khác nhau rõ rệt về tính cách: Maru cởi mở và tốt bụng, còn Cross dần trở nên tiêu cực, độc đoán và xa cách sau mất mát. Không nên giản lược Cross thành một người vốn không có khả năng quan tâm người khác, bởi chính mối quan hệ với Maru có ý nghĩa lớn trong quá trình phát triển của cậu. Sự thay đổi của Cross tiếp tục được khai thác khi cậu tiếp xúc với Raido trong tâm trí ở Part 2.",
+          "Doki là thành viên Thất Tinh thời kỳ trước và bạn thân của Larkan. Anh rất quý hai anh em, gọi họ là Maru chan và Kuro chan, đồng thời hướng dẫn Maru. Quan hệ thầy trò giúp liên kết câu chuyện của thế hệ trẻ với biến động chính trị của thế hệ đi trước. Gemoe cùng độ tuổi với hai anh em và là bạn, đối thủ trong nhiều khía cạnh; Demian là người nhỏ tuổi nhất trong nhóm. Tengen cũng có vai trò quan trọng đối với quá trình trưởng thành của Cross. Những quan hệ này đã có trong concept, nhưng lời thoại, hoàn cảnh gặp gỡ cụ thể và diễn biến hằng ngày vẫn cần được xây dựng trong phần văn xuôi."
+        ]
+      },
+      {
+        "title": "Biến động lịch sử và kết cục theo concept",
+        "body": [
+          "Thời kỳ đầu Part 6, Zett là người đứng đầu Kajuran. Thất Tinh gồm Tengen, Larkan, Doki, Faust, Rokuso, Viktor và Sojin. Sojin bất mãn với địa vị của mình và phản bội Zett, dẫn tới biến cố khiến Zett, Doki và Viktor qua đời. Larkan không trở về kịp trong thời gian làm nhiệm vụ ở một hành tinh xa. Sau đó anh đánh bại Sojin và trở thành thủ lĩnh mới. Đây là bối cảnh lớn tác động đến cuộc sống của Maru và Cross, nhưng không đồng nghĩa với việc tất cả nguyên nhân của những lựa chọn sau này của Cross đều nằm ở riêng một biến cố.",
+          "Theo kết thúc đã định, Maru qua đời sau khi đặt lòng tốt và niềm tin vào sai chỗ. Sự kiện này ảnh hưởng sâu sắc đến Cross và là một trong những nguyên nhân dẫn tới thái độ của cậu ở đầu Part 2. Part 6 vì thế đặt ra câu hỏi về việc giữ lại lòng nhân hậu trong một xã hội thay đổi nhanh chóng. Kết cục không phủ nhận giá trị của những việc Maru từng làm; nó giúp lý giải vì sao người em tiếp tục mang theo ký ức ấy. Cơ chế cụ thể và hoàn cảnh của biến cố cuối chưa được viết thành văn xuôi đầy đủ trong V11.8."
+        ]
+      },
+      {
+        "title": "Tình trạng xuất bản tại V11.8",
+        "body": [
+          "Part 6 hiện có bìa minh họa riêng, mục lục 99 chương và các hồ sơ liên quan. Văn xuôi đầy đủ của tiền truyện chưa được triển khai. Trong Part 2, chương 7–16 đã cho thấy một số hình ảnh và tên gọi Kajuran qua sự kiện Arvenza, nhưng không công khai xác nhận hai bóng người là Maru và Cross. Cần phân biệt phần thông tin đã biết từ concept Part 6 với những điều Raido và đồng đội thực sự biết tại mốc chương 16. Bài Wiki này có tiết lộ các sự kiện dự kiến của tiền truyện; những chi tiết chưa chốt không được trình bày như sự thật đã xảy ra trong bản light novel."
+        ]
       }
     ],
     "related": [
-      "part-6"
+      "part-6",
+      "char-6-2",
+      "char-6-3",
+      "kajuran"
     ],
     "link": "#characters/6"
   },
@@ -15441,6 +15797,13 @@
         ]
       },
       {
+        "title": "Diễn biến đã viết (Part 2, ch.7–16)",
+        "body": [
+          "Nhóm Hiro điều tra các vòng sáng, phiến đĩa, bản đồ, thanh nhớ và mảnh vật liệu tại Arvenza. Bảo hộ đoàn xe Vale; Taira và Akemi phối hợp với nhóm.",
+          "Tìm thấy âm tiết Kajuran ở hang gió. Ch.16 diễn ra giao hội ngắn, chưa xác định danh tính các bóng người và chưa kích hoạt Phase của Raido."
+        ]
+      },
+      {
         "title": "Khái niệm và thời điểm ra đời trong truyện",
         "body": [
           "Siêu Tân Tinh là tên gọi của mười hai thợ săn trẻ nổi bật xuất thân từ học viện TPO trong Part 2. Hoshi no Shinryakusha mở đầu năm năm sau đại thảm họa Lục địa Đen, tại thời điểm tổ chức do Akiyama Hajime lãnh đạo đang đào tạo và tiếp nhận một thế hệ mới. Bảng xếp hạng là một đặc điểm quan trọng của thế hệ này, tạo ra những mối quan hệ cạnh tranh, những kỳ vọng từ công chúng và cơ hội để các nhân vật chứng minh khả năng của mình. Nó không phải danh sách mười hai người mạnh nhất trong tất cả các thời kỳ của Torejāhantā no Nikki. Khi so sánh nhân vật thuộc Part 2 với người của Part 1 hoặc các Part sau, cần xem xét bối cảnh, năng lực và thời điểm thay vì chỉ dựa vào con số trên bảng."
@@ -15477,7 +15840,9 @@
     ],
     "related": [
       "tpo",
-      "part-2"
+      "part-2",
+      "arvenza",
+      "arvenza-convergence"
     ],
     "link": null
   },
@@ -15496,12 +15861,21 @@
           "Part 6 kể giai đoạn Zett, Doki, Larkan, Maru và Cross trước cuộc xâm lược Part 2.",
           "Thất Tinh là nhóm chiến binh cấp cao; các thành viên thay đổi theo thời đại."
         ]
+      },
+      {
+        "title": "Diễn biến đã viết (Part 2, ch.7–16)",
+        "body": [
+          "Nhóm Hiro điều tra các vòng sáng, phiến đĩa, bản đồ, thanh nhớ và mảnh vật liệu tại Arvenza. Bảo hộ đoàn xe Vale; Taira và Akemi phối hợp với nhóm.",
+          "Tìm thấy âm tiết Kajuran ở hang gió. Ch.16 diễn ra giao hội ngắn, chưa xác định danh tính các bóng người và chưa kích hoạt Phase của Raido."
+        ]
       }
     ],
     "related": [
       "seven-stars",
       "part-2",
-      "part-6"
+      "part-6",
+      "arvenza",
+      "arvenza-convergence"
     ],
     "link": null
   },
@@ -15898,11 +16272,20 @@
         "body": [
           "Tích trữ và điều khiển sấm sét trong hệ ma lực hư cấu. Phối hợp với sự tiến hóa của Cross tạo các Phase."
         ]
+      },
+      {
+        "title": "Diễn biến đã viết (Part 2, ch.7–16)",
+        "body": [
+          "Nhóm Hiro điều tra các vòng sáng, phiến đĩa, bản đồ, thanh nhớ và mảnh vật liệu tại Arvenza. Bảo hộ đoàn xe Vale; Taira và Akemi phối hợp với nhóm.",
+          "Tìm thấy âm tiết Kajuran ở hang gió. Ch.16 diễn ra giao hội ngắn, chưa xác định danh tính các bóng người và chưa kích hoạt Phase của Raido."
+        ]
       }
     ],
     "related": [
       "raido-phases",
-      "part-2"
+      "part-2",
+      "arvenza",
+      "arvenza-convergence"
     ],
     "link": null
   },
@@ -18759,7 +19142,7 @@
     "category": "Địa lý",
     "summary": "Thị trấn vùng biên có kho lưu giữ đồ vật của cư dân, nhiệm vụ đầu tiên của tổ đội Raido.",
     "part": 2,
-    "origin": "Bổ sung biên tập V11.7",
+    "origin": "Bổ sung biên tập V11.7 · Phân tích biên tập",
     "sections": [
       {
         "title": "Diễn biến ch.5–6",
@@ -18767,13 +19150,104 @@
           "Ema Lorne và Soren Ilva phối hợp Kido Fumihiro, Hiro, Rin, Garou và Raido.",
           "Dải sáng được quan sát; Huy hiệu Zeus phản ứng ngắn, chưa xác nhận nguồn gốc. Các gia đình được thông báo về kết quả ban đầu."
         ]
+      },
+      {
+        "title": "Diễn biến đã viết (Part 2, ch.7–16)",
+        "body": [
+          "Nhóm Hiro điều tra các vòng sáng, phiến đĩa, bản đồ, thanh nhớ và mảnh vật liệu tại Arvenza. Bảo hộ đoàn xe Vale; Taira và Akemi phối hợp với nhóm.",
+          "Tìm thấy âm tiết Kajuran ở hang gió. Ch.16 diễn ra giao hội ngắn, chưa xác định danh tính các bóng người và chưa kích hoạt Phase của Raido."
+        ]
+      },
+      {
+        "title": "Địa lý và vị trí trong Part 2",
+        "body": [
+          "Arvenza là một thị trấn vùng biên được mở rộng trong bản light novel, xuất hiện khi Hikaru Raido nhận nhiệm vụ đầu tiên với Tomaru Rin và Gotoh Garou dưới sự quản lý của Kasayuki Hiro. Không phải một thủ đô hay một căn cứ quân sự lớn, Arvenza phát triển quanh các con đường dốc, những ngôi nhà bậc thang, các mái cầu bằng đá và một quảng trường dùng cho sinh hoạt cộng đồng. Trạm ngắm cổ trên sườn phía bắc, kho lưu giữ cạnh quảng trường và hang gió ở phía tây bắc trở thành ba địa điểm chính của chuỗi điều tra. Tên gọi cũ trong truyền thuyết địa phương có nghĩa gần với cửa sổ của những người lạc đường. Bản truyện chưa xác nhận tên ấy xuất phát từ một sự kiện lịch sử cụ thể hay chỉ là cách người đời sau giải thích phong cảnh của thị trấn.",
+          "Khi Part 2 mở đầu, TPO đang hoạt động trong một thế giới mới chỉ trải qua năm năm kể từ đại thảm họa của Part 1. Nhiệm vụ tại Arvenza cho phép độc giả nhận ra những thay đổi về phương thức bảo hộ báu vật: hội trưởng Hajime trao trách nhiệm cho những thợ săn trẻ, nhưng yêu cầu họ làm việc cùng hội đồng và cư dân. Hiro trực tiếp hướng dẫn cách báo cáo và cách ứng xử trước hiện tượng chưa rõ nguồn gốc. Thành phố không được coi như vùng đất trống để TPO tự quyết định việc sử dụng mọi hiện vật. Quyền tiếp cận di sản và an toàn của cư dân có ảnh hưởng thực sự đến diễn biến nhiệm vụ."
+        ]
+      },
+      {
+        "title": "Cộng đồng, nhân chứng và truyền thống",
+        "body": [
+          "Ema Lorne phụ trách kho lưu giữ, là đầu mối giữa TPO và những người đã bảo quản di vật qua các thế hệ. Soren Ilva đảm nhận công việc nghiên cứu và so sánh bản ghi. Bà Meria, cựu quản thủ, cung cấp thông tin về phiến đĩa và thanh nhớ, giải thích vì sao lời kể của nhân chứng cần được ghi đầy đủ cả những phần không chắc chắn. Haren am hiểu các công trình và truyền thuyết địa phương, còn Maret duy trì công việc buôn bán, hỗ trợ người dân trong các buổi xuất hiện dị tượng.",
+          "Các chương 7–16 bổ sung Leston, người lưu hồ sơ bảo dưỡng đèn và đồng hồ; Velin, thợ may đặt câu hỏi về trách nhiệm trước những ảnh hưởng đến nhà cửa; Nilo, đứa trẻ gửi tranh cho tổ đội; và Karel, cựu thành viên đoàn khảo sát hang gió. Các lời chứng này mở rộng phạm vi hiểu biết của nhóm: một sự cố tưởng chừng nhỏ trong sổ bảo dưỡng có thể khiến họ xem xét lại thời điểm hiện tượng bắt đầu, còn bản vẽ của Karel giúp so sánh hình khắc cũ với những gì còn tồn tại. Nilo không có quyền năng đặc biệt; vai trò của em là cho thấy người dân nhỏ tuổi tiếp nhận bí ẩn và hình ảnh thợ săn theo cách khác người trưởng thành.",
+          "Lễ thắp đèn ở chương 15 là một sinh hoạt theo mùa đã được lên kế hoạch từ trước. Khi xảy ra vụ đột nhập, người dân không đồng loạt bỏ lễ hay tiếp tục như không có chuyện gì. Haren, Maret và hội đồng lựa chọn chỉ mở lại những phần đã được xác nhận an toàn. Nhờ vậy, lễ hội vừa tạo bối cảnh cho tình tiết kịch tính vừa thể hiện khả năng tự tổ chức của cộng đồng. Truyền thống địa phương không được giải thích là nghi thức kích hoạt cổng không gian; việc các biến cố xảy ra cùng một đêm chưa đủ để kết luận chúng có liên hệ nguyên nhân trực tiếp."
+        ]
+      },
+      {
+        "title": "Hệ thống hiện vật",
+        "body": [
+          "Phiến đĩa trắng có viền kim loại đen và hoa văn cánh hoa sáu cánh là một trong những vật đầu tiên cho thấy dấu hiệu cộng hưởng với các vòng sáng. Tấm da mang sơ đồ khác với bản đồ lục địa quen thuộc; các đường cong có tính tuần hoàn khiến Garou xem xét khả năng nó mô tả một hệ thống định vị xa lạ. Thanh nhớ được Meria lưu trong hộp đồng, phản chiếu những hình ảnh không hoàn chỉnh về các công trình và thành phố giữa mây. Mảnh vật liệu rơi xuống trong chương 13 không trùng với những hợp kim mà nhóm nhận ra trong kho tư liệu của TPO. Không một hiện vật riêng lẻ nào đủ để chứng minh toàn bộ giả thuyết về Kajuran.",
+          "Ở hang gió, tổ đội tìm thấy các nét khắc có điểm chung với tấm bản đồ và thanh nhớ, đồng thời chạm trán một sinh vật hình sói bằng đá. Đây là sinh vật giả tưởng có đặc tính chưa được xác định đầy đủ. Garou không khẳng định mục đích chế tạo của nó chỉ từ việc nó phản ứng với nhóm thợ săn. Soren đọc được nhóm âm tiết gần với Kajuran, đánh dấu lần đầu tên gọi này xuất hiện trong chuỗi điều tra. Danh tính những người để lại các hiện vật, tuổi đời chính xác của chúng và phương thức liên lạc vẫn chưa được giải đáp trong các chương đã xuất bản."
+        ]
+      },
+      {
+        "title": "Vai trò trong cốt truyện",
+        "body": [
+          "Trong chương 7–8, các vòng sáng, sự cố quảng trường và cuộc tìm kiếm bản đồ đưa nhiệm vụ từ quan sát địa phương sang một vụ việc có yếu tố tranh đoạt hiện vật. Chương 9–10 mở rộng bằng cuộc quan sát trên tháp và lời kể của Meria. Chương 11 đưa tổ đội ra khỏi kho lưu giữ để bảo hộ đoàn xe tới Vale; chương 12 phát triển sự cạnh tranh giữa Raido và Hisamitsu Taira thông qua một nhiệm vụ thu thập dữ liệu. Hai chương này không chỉ bổ sung hành động mà còn thay đổi cách Raido nhìn nhận thứ hạng và trách nhiệm.",
+          "Các chương 13–16 tăng quy mô dị tượng, đưa Akemi vào tuyến thực địa và dẫn đến cuộc tiếp xúc ngắn với hai bóng người ở phía bên kia hiện tượng giao hội. Raido có thể cảm nhận nhịp lạ qua Zeus, nhưng chưa thể dịch lời đối phương. Sau buổi quan sát, nhóm xác nhận có bằng chứng đáng chú ý về một nền văn minh khác. Việc đối phương gọi tên Kajuran chưa phải sự xác nhận về thân phận cụ thể, mục đích hay khoảng cách giữa hai thế giới. Các Phase của Raido và cuộc xâm lược công khai của Larkan chưa diễn ra tại mốc chương 16."
+        ]
+      },
+      {
+        "title": "Giá trị trong hành trình của thế hệ mới",
+        "body": [
+          "Arvenza đặt Raido trước những công việc không đem lại danh tiếng ngay lập tức: đọc hồ sơ, nghe nhân chứng, phối hợp với Garou, giúp đỡ các cư dân và chấp nhận dừng quan sát khi cần thiết. Cậu vẫn tham vọng trở thành người nhanh nhất, nhưng bắt đầu hiểu rằng tốc độ chỉ là một năng lực trong một đội có nhiều trách nhiệm khác nhau. Rin có cơ hội thể hiện khả năng trao đổi với người dân; Garou có vai trò độc lập trong việc kiểm chứng; Akemi và Taira phát triển ngoài các cuộc so sánh thứ hạng. Vì vậy, thị trấn là điểm giao nhau giữa tuyến bí ẩn Kajuran và câu chuyện trưởng thành của Siêu Tân Tinh."
+        ]
       }
     ],
     "related": [
       "part-2",
       "supernova",
-      "zeus"
+      "zeus",
+      "arvenza",
+      "arvenza-convergence"
     ],
     "link": "#read/2/5"
+  },
+  {
+    "id": "arvenza-archive",
+    "title": "Kho lưu giữ Arvenza",
+    "category": "Địa lý",
+    "summary": "Kho địa phương do Ema và Meria gìn giữ, lưu phiến đĩa, bản đồ và thanh nhớ.",
+    "part": 2,
+    "origin": "Bổ sung biên tập V11.8",
+    "sections": [
+      {
+        "title": "Chương 7–10",
+        "body": [
+          "Soren, Ema và bà Meria trao đổi tư liệu với nhóm Hiro. Các hiện vật tạo hình chiếu về thành phố giữa mây; chưa xác định đầy đủ nguồn gốc.",
+          "Hồ sơ của Leston và các đời quản thủ được lưu như lời chứng, phân biệt với dữ liệu đo."
+        ]
+      }
+    ],
+    "related": [
+      "arvenza",
+      "kajuran",
+      "zeus"
+    ],
+    "link": "#read/2/10"
+  },
+  {
+    "id": "arvenza-convergence",
+    "title": "Giao hội Arvenza",
+    "category": "Arc & sự kiện",
+    "summary": "Cuộc tiếp xúc ngắn với hình ảnh và tên gọi Kajuran tại chương 16.",
+    "part": 2,
+    "origin": "Bổ sung biên tập V11.8",
+    "sections": [
+      {
+        "title": "Diễn biến",
+        "body": [
+          "Raido cảm nhận nhịp qua Zeus. TPO ghi nhận hình chiếu hai người và âm tiết Kajuran; buổi quan sát kết thúc khi không còn phù hợp để duy trì.",
+          "Danh tính hai người chưa được khẳng định; chưa kích hoạt Phase hay mở cuộc xâm lược công khai."
+        ]
+      }
+    ],
+    "related": [
+      "arvenza",
+      "kajuran",
+      "arvenza-archive",
+      "supernova"
+    ],
+    "link": "#read/2/16"
   }
 ]
