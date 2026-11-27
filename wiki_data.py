@@ -296,6 +296,36 @@ for e in entries:
     if e['id']=='black-continent':e['sections'].append(sec('Chương 119–121','Hình thể được gọi là Vua Lục địa Đen xuất hiện ở phía ngoài Orel. Genba không qua khỏi khi đối đầu. Phạm vi hiện tượng thay đổi nhưng không có xác nhận toàn bộ thảm họa đã kết thúc.'))
     if e['id']=='char-3-1':e['related']=list(dict.fromkeys(e['related']+['part-3','char-3-2','char-3-3','char-3-5']))
 
+# V11.6 — narrative updates through chapter 135, preserving the prior records.
+for row in [
+ ('ryuga-final','Cuộc đối đầu cuối cùng giữa Setsuna và Ryuga','Arc & sự kiện','Ch. 125–130, vùng dị tượng ngoài Ordel.',['Setsuna từ chối những khả thể ký ức giả tưởng và bảo vệ quyền tự quyết của các cộng đồng. Ryuga không chấp nhận dừng ý định của mình; bị đánh bại và qua đời ở ch. 129. Setsuna dùng phần ma lực cuối để giữ lại sự sống ở ch. 130, mất quyền năng.'],1,['char-1-1','char-1-8','ring','arc-1-7']),
+ ('tto-hearing','Phiên điều trần hậu TTO','Arc & sự kiện','Ch. 133, giai đoạn xem xét trách nhiệm sau khi TTO tan rã.',['Kana và Bando bị TPO giữ. Kiyose Rina ghi nhận lời khai; Olsa đại diện cư dân Ordel. Chưa có kết luận trách nhiệm cuối cùng; không quy chụp những người từng nhận hỗ trợ của TTO.'],1,['arc-1-8','tto','char-1-10','char-1-11','tpo']),
+ ('yuuto-diary','Nhật ký của Sakurai Yuuto','Hệ thống','Ghi chép cá nhân của Yuuto, được bảo toàn trong kho lưu trữ.',['Ch. 135: Ayami Kotoha bàn giao theo thỏa thuận với gia đình, Hoshino Maki phân biệt phần được đồng ý chia sẻ với ghi chép riêng. Không đổi tên tác giả hay biến cuốn sổ thành báo cáo của TPO.'],1,['char-1-3','char-1-7','char-1-19','arc-1-8'])
+]:
+    id,title,cat,summary,body,part,related=row
+    add(id,title,cat,summary,part=part,origin='Bổ sung biên tập V11.6',sections=[sec('Diễn biến đã xuất bản',body)],related=related)
+for e in entries:
+    if e['id']=='arc-1-7':
+        e['summary']='Chương 106–132 · Đại thảm họa Lục địa Đen; đã hoàn thành toàn bộ arc.'
+        e['sections'].append(sec('Chương 126–132 đã xuất bản',['126–128: Setsuna và Ryuga đối đầu, các khả thể ký ức hiện ra; Setsuna không chấp nhận thế giới thay thế.','129–130: Ryuga thất bại và qua đời. Setsuna dùng phần ma lực cuối để sống sót, quyền năng biến mất.','131–132: Setsuna tỉnh lại; giai đoạn lan rộng của đại thảm họa chấm dứt, các cộng đồng tiếp tục phục hồi.']))
+        e['related']=list(dict.fromkeys(e['related']+['ryuga-final','arc-1-8']))
+    if e['id']=='arc-1-8':
+        e['summary']='Chương 133–139 · Hậu chiến và di sản. Đã viết 133–135, còn 136–139 ở dạng đề cương.'
+        e['related']=list(dict.fromkeys(e['related']+['tto-hearing','yuuto-diary','char-1-9','char-1-5']))
+    if e['id']=='char-1-1':e['sections'].append(sec('Chương 126–135','Đánh bại Ryuga, dùng ma lực cuối của Nhẫn Kết Giới để giữ lại sự sống và mất quyền năng. Tỉnh lại ở ch. 131, hồi phục và chuẩn bị lựa chọn hành trình tiếp theo; chưa rời thủ đô.'))
+    if e['id']=='char-1-8':e['sections'].append(sec('Kết cục ch. 129','Ryuga từ chối dừng ý định áp đặt tương lai. Setsuna ngăn được hắn, Ryuga không qua khỏi cuộc đối đầu. Không khẳng định hắn đã từ bỏ lý tưởng trước khi qua đời.'))
+    if e['id']=='ring':e['sections'].append(sec('Chương 127–130','Chiếc nhẫn phản chiếu ký ức về những người đồng đội. Setsuna từ chối khả thể thay thế hiện tại; dùng phần quyền năng cuối để sống sót ở ch. 130. Ma lực biến mất; cơ chế cụ thể chưa được xác nhận đầy đủ.'))
+    if e['id']=='char-1-9':e['sections'].append(sec('Chương 134','Akiyama Hajime chính thức kế nhiệm Gotoh Genba. Cam kết tiếp tục xem xét sai phạm và tôn trọng quyền lựa chọn của Hội Thợ Săn Tự Do; không bắt Yuu hay Shinkou gia nhập TPO.'))
+    if e['id']=='char-1-5':e['sections'].append(sec('Chương 131–135','Thăm Setsuna và tiếp tục hỗ trợ cộng đồng sau khi Excalibur vỡ. Chương 135, Hiro tổ chức buổi giới thiệu công việc bảo hộ và nhận trách nhiệm quản lý cấp cao, hướng dẫn thế hệ mới.'))
+    if e['id']=='char-1-7':e['sections'].append(sec('Chương 135','Kotoha bàn giao nhật ký Yuuto theo thỏa thuận với gia đình và gặp lại Setsuna trong thời gian anh hồi phục.'))
+    if e['id']=='char-1-3':e['related']=list(dict.fromkeys(e['related']+['yuuto-diary']))
+    if e['id']=='char-1-19':e['sections'].append(sec('Chương 132–135','Maki tổng hợp báo cáo sáu lục địa, hỗ trợ điều trần và lưu giữ nhật ký Yuuto dưới tên người viết với giới hạn truy cập phù hợp.'))
+    if e['id'] in ('char-1-10','char-1-11'):e['sections'].append(sec('Chương 133','Bị TPO giữ trong thời gian xem xét các sai phạm. Trình bày lời khai và tiếp tục chờ kết luận; không gán một bản án cuối cùng chưa được viết.'))
+    if e['id']=='tto':e['sections'].append(sec('Hậu quả ch. 129–133','Ryuga không qua khỏi cuộc đối đầu, TTO tan rã; Kana và Bando bị giữ. Những người từng tham gia TTO hoặc nhận hỗ trợ không bị coi là một nhóm phải chịu chung trách nhiệm.'))
+    if e['id']=='tpo':e['sections'].append(sec('Chương 133–135','Hajime kế nhiệm Genba, Hiro nhận trách nhiệm quản lý cấp cao; quá trình xem xét sai phạm và hỗ trợ cộng đồng tiếp tục.'))
+    if e['id']=='black-continent':e['sections'].append(sec('Chương 132','Giai đoạn lan rộng kết thúc theo báo cáo mới nhất; chưa xác nhận đầy đủ số phận thực thể được gọi là Vua Lục địa Đen hay nguyên nhân toàn bộ dị tượng.'))
+    if e['id']=='char-4-1':e['related']=list(dict.fromkeys(e['related']+['part-4','char-4-2','char-4-3','char-4-5','char-4-6']))
+
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
 for e in entries:

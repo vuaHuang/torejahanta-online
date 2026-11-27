@@ -1,7 +1,7 @@
-V11.5
+V11.6
 Build: PASS (python build.py)
-API: PASS (python test_v115.py /mnt/data/v11_4)
-Chromium: PASS (python test_ui_v115.py); offline HTML + mocked API because localhost browser access blocked; actual API separately tested.
-Chapter 116–125 words: 3314,3121,3131,3070,3033,3052,3006,3047,3111,3372; total 31257. Part 1: 125/139 full chapters, 360516 words. 14 outlines.
-Wiki: 572 items, 50 long (>1000 body whitespace units), 522 short. Part 1: 189 character profiles; series 363.
-Part 3 cover desktop/mobile, all 10 themes, wiki, announcement, avatar, reading credits, leaderboard passed. No real Render deployment or production security audit.
+API: PASS (python test_v116.py /mnt/data/v11_5)
+Chromium: PASS (python test_ui_v116.py); offline HTML + mocked API because localhost browser access blocked; actual API separately tested.
+Chapter 126–135 words: 3405,3443,3200,3112,3054,3060,3361,3239,3487,3628; total 32989. Part 1: 135/139 full chapters, 393505 words. 4 outlines. Chapters 1–125 unchanged.
+Wiki: 582 items, 52 long (>1000 body whitespace units), 530 short. Part 1: 196 character profiles; series 370.
+Part 4 cover desktop/mobile, all 10 themes, wiki, announcement, avatar, reading credits, leaderboard passed. No real Render deployment or production security audit.
