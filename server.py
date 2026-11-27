@@ -10,7 +10,7 @@ from contextlib import closing
 ROOT=Path(__file__).resolve().parent
 DATA=Path(os.getenv('ARCHIVE_DATA',str(ROOT/'data'))); DATA.mkdir(parents=True,exist_ok=True)
 DB=DATA/'archive.sqlite3'
-VERSION='12.5'
+VERSION='12.7'
 RENDER_URL=os.getenv('RENDER_EXTERNAL_URL','').strip().rstrip('/')
 SECURE=os.getenv('ARCHIVE_SECURE_COOKIE','1' if RENDER_URL else '0')=='1'
 def configured_origin(value):
@@ -106,7 +106,7 @@ def progress_clean(o):
     return out
 
 class Handler(BaseHTTPRequestHandler):
-    server_version='ChronicleArchive/12.5'
+    server_version='ChronicleArchive/12.7'
     def setup(self):super().setup();self.connection.settimeout(15)
     def headers_common(self):
         self.send_header('X-Content-Type-Options','nosniff');self.send_header('Referrer-Policy','no-referrer');self.send_header('X-Frame-Options','DENY');self.send_header('Permissions-Policy','camera=(), microphone=(), geolocation=()')

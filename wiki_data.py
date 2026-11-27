@@ -459,7 +459,7 @@ add('cross-coexistence','Sự hợp nhất Raido – Cross','Arc & sự kiện',
 updates125={
 'part-2':'Ch.67–69 Raido đánh bại Cross trong dị tượng, kết arc 3. Ch.70–76 mở arc 4: Cross tồn tại trong Raido; Shorai-Tai xuất hiện ở ch.72, chưa tái hiện hoàn chỉnh sau đó.',
 'arc-2-3':'Ch.67–69 giao lưu Raido–Cross chuyển thành biến cố không gian; Raido thắng, Cross biến mất, kết thúc arc.',
-'arc-2-4':'Ch.70–76: hai ý chí cùng tồn tại, Shorai-Tai thức tỉnh, tổ đội trở về thủ đô và đối diện yêu cầu mới của Kajuran. Ch.77–91 chưa có văn xuôi.',
+'arc-2-4':'Ch.70–76: hai ý chí cùng tồn tại, Shorai-Tai thức tỉnh, tổ đội trở về thủ đô và đối diện yêu cầu mới của Kajuran. Tại V12.5, ch.77–91 chưa có văn xuôi; xem cập nhật V12.6 bên dưới.',
 'char-2-1':'Ch.69 thắng Cross; ch.70 biết Cross tồn tại trong nhận thức. Ch.72 kích hoạt Shorai-Tai lần đầu. Ch.74–76 mới ghi nhận hoa văn một phần, tiếp tục giữ quyền kiểm soát.',
 'char-2-5':'Ch.69 thất bại, ch.70 thừa nhận đã dùng năng lực tiến hóa để tồn tại trong Raido. Ch.71–76 trò chuyện và gửi lời tới bạn cũ, hỗ trợ nhận biết một số nét kiến trúc; chưa tự kiểm soát cơ thể Raido.',
 'char-2-6':'Ch.69–72 muốn khảo sát tình trạng mới. Ch.76 yêu cầu đại diện và quyền tiếp cận dữ liệu, TPO từ chối phạm vi không giới hạn.',
@@ -478,6 +478,73 @@ for e in entries:
     if e['id'] in updates125:
         e['sections'].append(sec('Diễn biến V12.5 (ch.67–76)',updates125[e['id']]))
         e['related']=list(dict.fromkeys(e['related']+['shorai-tai','cross-coexistence','arc-2-4']))
+
+# V12.6: narrative changes and new localities.
+add('selencao','Đồng cỏ Selen','Địa lý','Khu vực nối các cộng đồng với Veldran, nơi xuất hiện dị tượng trắng ở ch.84.',2,'Bổ sung biên tập V12.6',sections=[sec('Sự kiện','Hình ảnh giống tuyết trắng xuất hiện dù không có tuyết thật; các đoàn xe tạm dừng, Kido Fumihiro cùng Taira, Rin và Raido hỗ trợ trao đổi thông tin. Faust ghi nhận một vùng đồng cỏ Kajuran cùng xuất hiện hình ảnh đoàn xe. Chưa rõ nguyên nhân.'),sec('Nhân vật','Leni Hart, Barto và các nhóm hỗ trợ địa phương góp phần vào việc tiếp nhận và trao đổi thông tin.')],related=['part-2','arc-2-4','char-2-21','char-2-27'],link='#read/2/84')
+add('kajuran-lower-ruin','Công trình tầng thấp Kajuran','Địa lý','Công trình cổ có mái vòm, bậc thềm và chiếc chuông, được rà soát ở ch.82–86.',2,'Bổ sung biên tập V12.6',sections=[sec('Lịch sử chưa đầy đủ','Chương trình bảo tồn từng tạm ngừng; Navel, Riven, Velora và Tengen tìm lại danh sách và bản vẽ của Sael. Chưa xác nhận nguồn gốc mảnh đá TPO đang giữ.'),sec('Dị tượng','Ch.86 ghi nhận mái vòm và hình khối giống sinh vật bằng đá xuất hiện ở cả công trình lẫn học viện TPO. Apollo không mở cổng; chưa xác định bản chất hình ảnh.'),sec('Manh mối','Cuối ch.86 Velora tìm bản vẽ có chuông và hai đường cong; chú thích còn đọc được một phần nói về những con đường không gặp nhau vẫn có thể nghe thấy nhau.')],related=['kajuran','bell-echoes','arc-2-4','char-2-13','char-2-12'],link='#read/2/82')
+add('starlight-collection','Bộ sưu tập ánh sao','Arc & sự kiện','Tatsumi En quảng bá các hộp hiện vật tại thủ đô, một hộp chưa có hồ sơ đầy đủ xuất hiện trong sự cố ch.80.',2,'Bổ sung biên tập V12.6',sections=[sec('Điều tra','Daichi, Kuyou, Shou, Fumi Arai và Chiharu thu thập lời chứng. Một số hiện vật được xác nhận là đồ trang trí; nguồn gốc mảnh đá hình bầu dục chưa được xác định.'),sec('Trạng thái','Mảnh đá được giữ tại kho bảo tồn TPO theo thỏa thuận. Ch.82 và 86 ghi nhận âm thanh, thay đổi màu sắc và hình chiếu. Chưa kết luận En gây ra dị tượng hoặc toàn bộ bộ sưu tập là giả.')],related=['char-2-31','char-2-30','char-2-19','kajuran-lower-ruin'],link='#read/2/80')
+add('bell-echoes','Dị tượng tiếng chuông hai thế giới','Arc & sự kiện','Biến cố ch.86 đồng thời tại TPO và Kajuran, có mái vòm và hình khối đá.',2,'Bổ sung biên tập V12.6',sections=[sec('Diễn biến','Hình ảnh mái vòm xuất hiện trên bầu trời, kho bảo tồn và khu vườn học viện. Rin/Akemi phối hợp hỗ trợ; Rossa/Rokuso ghi nhận phía Kajuran. Hoa văn Shorai-Tai xuất hiện khi Raido và Cross nghe tiếng chuông, thấy cánh cửa tâm trí nhưng không mở.'),sec('Giới hạn thông tin','Đến hết chương 86 chưa xác nhận vật thể là sinh vật thật, ký ức hoặc hiện tượng ma lực; chưa xác định mảnh đá hoặc Zeus là nguyên nhân; Phase 2–4 chưa xuất hiện.')],related=['kajuran-lower-ruin','cross-coexistence','shorai-tai','arc-2-4'],link='#read/2/86')
+updates126={
+'part-2':'Ch.77–86 tiếp nối arc 4: Shorai-Tai tái hiện tự nguyện ch.79, điều tra thương hội, giao lưu Rin–Rossa, đối chiếu công trình tầng thấp, hỗ trợ Selen, hội nghị Hajime–Larkan và dị tượng tiếng chuông. Tại V12.6, Part 2 có 86 chương văn xuôi; xem cập nhật V12.7 bên dưới.',
+'arc-2-4':'Ch.77–86: xác lập cách chuyển lời Cross, khảo sát Minoa, Shorai-Tai tái hiện, điều tra hiện vật, ký ức Maru, hỗ trợ Selen, bất đồng hội đồng và dị tượng tiếng chuông. Tại V12.6 có 17/22 chương arc; xem cập nhật V12.7 bên dưới.',
+'char-2-1':'Ch.79 tái hiện Shorai-Tai ngoài vùng chồng lấn và tự kết thúc. Ch.84 hỗ trợ Selen không gọi hình thái; ch.86 Shorai-Tai tái hiện khi có dị tượng, Raido giữ quyền kiểm soát.',
+'char-2-2':'Ch.81 hoàn thành giao lưu với Rossa, tự chọn kết thúc, không xác định người thắng. Ch.84 hỗ trợ Selen; ch.86 phối hợp Akemi ở học viện.',
+'char-2-3':'Ch.79 và 86 ghi nhận hai lần biểu hiện Phase 1 trong điều kiện khác nhau; ch.82 cùng Kenzan đối chiếu mảnh đá và tài liệu Kajuran, chưa kết luận nguyên nhân.',
+'char-2-4':'Ch.78 trở lại Minoa; ch.81 trao đổi về Phong Kiếm; ch.85 trình bày ý kiến cư dân, ch.86 hỗ trợ học viện cùng Rin.',
+'char-2-5':'Ch.77 tự chọn phần muốn chuyển lời. Ch.83 kể ký ức về Maru và Doki, không xác nhận giấc mơ là ký ức chính xác. Ch.86 nhận thấy cánh cửa tâm trí, không mở; chưa kiểm soát thân thể Raido.',
+'char-2-6':'Ch.85 tiếp tục đề nghị mở rộng khảo sát Zeus, chưa được TPO chấp thuận. Ch.86 ghi nhận dị tượng tại công trình tầng thấp, không xác định nguyên nhân.',
+'char-2-9':'Ch.81 kết thúc cuộc giao lưu với Rin không có kết quả phân hạng; ch.85–86 nêu lập trường riêng, hỗ trợ công trình tầng thấp.',
+'char-2-12':'Ch.78–86 ghi nhận hiện tượng ở Kajuran tương ứng về hình ảnh hoặc thời điểm với các báo cáo TPO; Apollo không mở cổng trong những sự kiện được mô tả.',
+'char-2-13':'Ch.78 về khu vườn cũ; ch.82–86 đối chiếu hồ sơ công trình, nhắc giữ riêng lời chứng và giả thuyết.',
+'char-2-19':'Ch.80 tham gia kiểm tra hiện vật cùng Daichi và Shou; không dùng Bản Sao Hoàn Hảo với vật chưa rõ tính chất.',
+'char-2-20':'Ch.82 đối chiếu hồ sơ Keral và các bản ghi cũ, ch.84–86 cùng Garou tổng hợp dữ liệu.',
+'char-2-21':'Ch.84 đánh giá nhận biết dấu hiệu khi di chuyển cùng Raido; hỗ trợ Selen, không xác định người thắng tốc độ.',
+'char-2-22':'Ch.85 hội nghị với Larkan; đồng ý trao đổi thông tin ở các địa điểm đã liên lạc, chưa thông qua khảo sát rộng hơn. Ch.86 điều phối TPO.',
+'char-2-30':'Ch.80 thu thập lời chứng về bộ sưu tập ánh sao và ghi nhận lời giải thích của En.',
+'char-2-31':'Ch.80 mở bộ sưu tập ánh sao, một hộp không hồ sơ đầy đủ xuất hiện khi dị tượng xảy ra. Điều tra vẫn tiếp tục đến ch.86.',
+'zeus':'Ch.79 Shorai-Tai xuất hiện đầy đủ tự nguyện, ch.86 tái hiện khi dị tượng xảy ra. Chưa xác nhận nguồn gốc hoặc mức tăng sức mạnh cố định.',
+'raido-phases':'Đến ch.86 chỉ có Phase 1, lần đầu ch.72, tái hiện ở ch.79 và trong dị tượng ch.86. Phase 2–4 chưa xuất hiện.',
+'shorai-tai':'Ch.79 hình thái tái hiện đầy đủ ngoài dị tượng, Raido/Cross cùng chọn kết thúc; ch.86 hoa văn tái hiện trong biến cố tiếng chuông. Raido vẫn kiểm soát cơ thể.',
+'minoa':'Ch.78 Umi, Sumi, Harun và Mera Fenn hỗ trợ khảo sát mái kính; hình ảnh khu vườn và ghế đá xuất hiện. Faust ghi nhận hình ảnh mái kính tại Kajuran.',
+'cross-coexistence':'Ch.77 thống nhất hình thức chuyển lời tự nguyện; ch.79 cùng lựa chọn quan sát Phase 1; ch.83 Cross tự kể ký ức riêng; ch.86 chưa mở cánh cửa tâm trí.',
+'kajuran':'Ch.85 chương trình khảo sát mới chưa được thông qua toàn bộ. Ch.86 dị tượng tiếng chuông tại công trình tầng thấp xuất hiện cùng hình ảnh ở TPO.'}
+for e in entries:
+    if e['id'] in updates126:
+        e['sections'].append(sec('Diễn biến V12.6 (ch.77–86)',updates126[e['id']]))
+        e['related']=list(dict.fromkeys(e['related']+['bell-echoes','kajuran-lower-ruin']))
+
+# V12.7: complete arc 4 and begin arc 5.
+add('jinsoku-raijin','Jinsoku Raijin — Phase 2','Hệ thống','Hình thái thứ hai của Raido, lần đầu xuất hiện chương 95 tại Asterin.',2,'Concept gốc · Bổ sung biên tập V12.7',sections=[sec('Trạng thái hiện tại','Đã xuất hiện, Raido giữ quyền kiểm soát, chưa làm chủ; Phase 3–4 chưa xuất hiện.')],related=['shorai-tai','raido-phases','zeus','char-2-1','char-2-5','asterin','arc-2-5'],link='#read/2/95')
+add('asterin','Đồng bằng Asterin','Địa lý','Địa phương có trạm quan sát và sân sinh hoạt, bối cảnh ch.92–96 và lần thức tỉnh Phase 2.',2,'Bổ sung biên tập V12.7',sections=[sec('Địa điểm','Đồng bằng, các tuyến vận chuyển nông sản, trạm quan sát, nhà sinh hoạt và lớp học. Chưa có tọa độ chính thức.')],related=['ashel','jinsoku-raijin','arc-2-5','char-2-21','echo-phenomena'],link='#read/2/92')
+add('lorn-station','Ga Lorn','Địa lý','Nhà ga cũ được cộng đồng tái sử dụng, có mái vòm và các bức ảnh lịch sử.',2,'Bổ sung biên tập V12.7',sections=[sec('Lịch sử','Elna Voss quản lý khu sinh hoạt; Oren Hal cung cấp lời chứng. Ảnh Genba tại ga ghi nhận nhiều người cùng hỗ trợ cư dân, không xác nhận toàn bộ hoạt động do Genba thực hiện.'),sec('Dị tượng','Ch.88–90 ghi nhận tiếng chuông và dải sáng; hình ảnh có điểm giống Ashel nhưng chưa chứng minh liên hệ lịch sử. Mael Rinn từng vẽ biểu tượng tại ga, nguồn cảm hứng chưa rõ.')],related=['ashel','echo-phenomena','bell-echoes'],link='#read/2/88')
+add('ashel','Ashel','Địa lý','Tên khu vực Kajuran cũ xuất hiện trên tấm thẻ Lumea lưu giữ.',2,'Bổ sung biên tập V12.7',sections=[sec('Lịch sử chưa xác nhận','Talis và Emon lưu giữ các lời kể về mái vòm và nơi chờ đợi. Không khẳng định tất cả lời kể mô tả một công trình thật.'),sec('Sự kiện','Ch.94–95 Rossa/Rokuso hỗ trợ cư dân; hình ảnh đồng bằng xuất hiện, chưa xác định nguồn gốc.')],related=['lorn-station','asterin','kajuran-lower-ruin','echo-phenomena'],link='#read/2/94')
+add('echo-phenomena','Hiện tượng hồi âm','Hệ thống','Tên tạm cho nhóm dấu hiệu liên quan tới chuông, mái vòm và hình ảnh chồng lấn.',2,'Bổ sung biên tập V12.7',sections=[sec('Quy ước','Tengen đề xuất tên hồi âm ở ch.91. Không xác nhận các hiện tượng có chung nguyên nhân hoặc cánh cửa tâm trí là một lối đi thật.'),sec('Tiến triển','Ch.87–90 tìm tấm thẻ Ashel và khảo sát Lorn. Ch.91 không mở cánh cửa; ch.92–96 khảo sát Asterin, ghi nhận vệt tối và hai mái vòm. Chưa kết luận Zeus hoặc Cross gây ra dị tượng.')],related=['bell-echoes','lorn-station','ashel','asterin','cross-coexistence'],link='#read/2/91')
+updates127={
+'part-2':'Ch.87–91 khép arc 4; ch.92–96 mở arc 5 tại Asterin. Jinsoku Raijin lần đầu xuất hiện ch.95. Part 2 có 96/189 chương văn xuôi; ch.97 trở đi vẫn là đề cương.',
+'arc-2-4':'Ch.87–90 khảo sát Lorn và Ashel, đủ 12 Siêu Tân Tinh gặp lại; ch.91 Raido và Cross cùng chọn không mở cửa tâm trí. Arc đã hoàn thành 22/22 chương.',
+'arc-2-5':'Ch.92–93 khảo sát Asterin, Taira và Raido đối chiếu cảm nhận tốc độ; ch.94 Rossa/Rokuso phản đối đề nghị khảo sát thiếu giới hạn; ch.95 Phase 2 thức tỉnh; ch.96 lời mời Kajuran chưa nhận lời. Đã có 5/24 chương văn xuôi.',
+'char-2-1':'Ch.90 tái hiện Shorai-Tai tự nguyện. Ch.95 Jinsoku Raijin xuất hiện ngoài dự định, Raido vẫn kiểm soát và tự kết thúc. Ch.96 chưa xác định mức tăng tốc hoặc quyền năng mới, chưa nhận lời đi Kajuran.',
+'char-2-5':'Ch.87–91 cùng Raido giữ cánh cửa tâm trí chưa mở; không xác nhận bóng người là Maru. Ch.95 chứng kiến Phase 2, không kiểm soát cơ thể; ch.96 muốn thăm khu vườn Kajuran nhưng chưa có quyết định đi.',
+'char-2-6':'Ch.94 không đạt đồng thuận về phạm vi khảo sát; ch.96 gửi lời mời gặp tại thành phố nổi, có quyền từ chối. Raido/Cross chưa chấp nhận.',
+'char-2-9':'Ch.94 phản đối phạm vi quyền hạn không rõ, hỗ trợ cư dân Ashel cùng Rokuso, Gemoe và Demian; ch.95 tiếp tục hỗ trợ khi xuất hiện dị tượng.',
+'char-2-10':'Ch.94 cùng Rossa nêu ý kiến và hỗ trợ Ashel; ch.95 phối hợp người phụ trách, chưa đối đầu Larkan trực tiếp.',
+'char-2-21':'Ch.89 gặp 12 Siêu Tân Tinh; ch.90 và 93 giao lưu không phân hạng; ch.95 hỗ trợ nhóm học viên cùng Rin; chưa thi tốc độ với Phase 2.',
+'char-2-3':'Ch.87–93 đối chiếu các ghi chép hồi âm; ch.95 chứng kiến lần đầu Jinsoku Raijin; ch.96 tách lời chứng và các giả thuyết, không xác định mức sức mạnh.',
+'char-2-2':'Ch.87–91 hỗ trợ Raido/Cross, ch.95 phối hợp Taira và cư dân Asterin, ch.96 góp ý nội dung công bố.',
+'char-2-4':'Ch.87 hỗ trợ thư viện, ch.88–91 tham gia khảo sát Lorn và phối hợp tổ đội, chưa thay đổi năng lực Phong Kiếm.',
+'char-2-12':'Ch.88–95 phối hợp xác minh các bản ghi Ashel/Asterin, Apollo chưa được xác nhận là nguyên nhân; ch.96 góp ý lời mời Kajuran.',
+'char-2-13':'Ch.87–91 giải nghĩa hồi âm tạm thời, không xác nhận bóng người; ch.92–96 đối chiếu tài liệu và hai mái vòm, vẫn chưa có lời giải.',
+'char-2-30':'Ch.96 xác minh bức tranh có sừng và đuôi là hình minh họa bị mất chú thích, không phải thiết kế Phase 2.',
+'char-2-31':'Ch.96 yêu cầu xem lại các bản ghi ánh sáng tối của thương hội, chưa xác định liên quan trực tiếp đến Asterin.',
+'raido-phases':'Phase 1: ch.72; Phase 2: ch.95, Raido vẫn kiểm soát; Phase 3–4 chưa xuất hiện đến ch.96.',
+'shorai-tai':'Ch.90 tái hiện ngoài dị tượng; ch.95 xuất hiện trước Jinsoku Raijin, không xác định cơ chế chuyển Phase.',
+'zeus':'Ch.95 xuất hiện sét đen cùng hoa văn Shorai-Tai. Chưa có kết luận Zeus gây ra hiện tượng hồi âm.',
+'cross-coexistence':'Ch.91 hai ý chí thống nhất không mở cửa; ch.95 Raido vẫn kiểm soát trong Phase 2, Cross tiếp tục tồn tại độc lập.',
+'bell-echoes':'Ch.87–96 bổ sung nhóm hiện tượng hồi âm tại Lorn, Ashel, Asterin. Chưa xác định chung nguyên nhân hoặc bản chất cánh cửa.'}
+for e in entries:
+    if e['id'] in updates127:
+        e['sections'].append(sec('Diễn biến V12.7 (ch.87–96)',updates127[e['id']]))
+        e['related']=list(dict.fromkeys(e['related']+['jinsoku-raijin','echo-phenomena','asterin']))
 
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
