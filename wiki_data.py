@@ -227,7 +227,7 @@ for row in [
 ('lareth-agreement','Thỏa thuận tại Lareth','Arc & sự kiện','Thỏa thuận hạn chế tranh chấp giữa đoàn TPO, Rita và đại diện cộng đồng.',['Ch. 68: Kotoha đề xuất bảo vệ người ngoài cuộc, quyền quản lý di vật và quyền không gia nhập tổ chức. Rita ký trong phạm vi cá nhân, không đại diện toàn TTO.'],1,['lareth','char-1-16','tpo','tto'],'Bổ sung biên tập V10')]:topic(*row)
 for e in entries:
     if e['id']=='arc-1-4':e['sections'].append(sec('Kết thúc arc (61–65)','Đoàn dân đảo trở về, Hajime nhận một bữa ăn thay phần thưởng cá nhân, hội sửa điều lệ, Haruka xác định Lareth và cả đội rời Selvara.'))
-    if e['id']=='arc-1-5':e['sections'].append(sec('Chương 66–70 đã xuất bản','Enzo dẫn đội tới Lareth; trả kỷ vật, gặp Rita, phát hiện hồ sơ đường sắt, Samehada hỗ trợ cư dân. Chương 71–84 đã có văn xuôi đủ độ dài; chương 85–87 là bản ngắn.'))
+    if e['id']=='arc-1-5':e['sections'].append(sec('Chương 66–70 đã xuất bản','Enzo dẫn đội tới Lareth; trả kỷ vật, gặp Rita, phát hiện hồ sơ đường sắt, Samehada hỗ trợ cư dân. Chương 71–87 đã có văn xuôi đủ độ dài.'))
     if e['id']=='wasteland':e['sections'].append(sec('Góc nhìn cư dân Lareth','Tên khu vực bỏ hoang không có nghĩa nơi này không có cư dân. Enzo, Ilva, Mira, Maiva và những người khác duy trì trường học, ký ức và mạng lưới liên lạc.'))
 
 # V11: verified prose 71–75; short drafts 76–90 are not full chapters.
@@ -243,7 +243,7 @@ for e in entries:
 # V11.3: verified narrative developments through chapter 104.
 for e in entries:
     if e['id']=='arc-1-6':
-        e['summary']='Chương 88–105 · Khủng hoảng Nhẫn Kết Giới, Yuuto, Setsuna kế thừa và báo cáo liên lục địa. Văn xuôi đã hoàn thiện đến chương 104.'
+        e['summary']='Chương 88–105 · Khủng hoảng Nhẫn Kết Giới, Yuuto, Setsuna kế thừa và báo cáo liên lục địa. Toàn bộ arc đã có văn xuôi đủ độ dài đến chương 105.'
         e['related']=list(dict.fromkeys(e['related']+['ring','char-1-1','char-1-3','char-1-45','black-continent']))
     if e['id']=='ring':
         e['sections'].append(sec('V11.3 · Chương 95–101', ['Dị tượng lan ra phòng sinh hoạt; Setsuna tìm Yuuto trong không gian ký ức. Yuuto muốn trở lại với đồng đội nhưng không qua khỏi khủng hoảng.', 'Ở chương 100, chiếc nhẫn rời nơi lưu giữ và tự gắn kết với Setsuna. Chương 101: Nao, Hiro và Haruka đánh giá các phản ứng mới; chưa xác định quyền năng có được chuyển nguyên vẹn hay không.']))
@@ -255,6 +255,22 @@ for e in entries:
         e['related']=list(dict.fromkeys(e['related']+['ring','arc-1-6','char-1-2']))
     if e['id']=='timeline':
         e['related']=list(dict.fromkeys(e['related']+['arc-1-6','black-continent']))
+
+# V11.4 — new narrative material, with spoilers through chapter 115.
+for row in [
+('venn','Venn','Địa lý','Thị trấn tiếp nhận dân cư trong đại thảm họa.',['Ch. 109–111: Radel, Talia Venn, Fara và các nhóm địa phương phối hợp với Gen, Kotoha. Gen không qua khỏi biến cố; những người anh hỗ trợ được tiếp nhận.'],1,['arc-1-7','char-1-6','kurogawa'],'Bổ sung biên tập V11.4'),
+('six-council','Hội đồng sáu lục địa','Arc & sự kiện','Cuộc họp liên lục địa trong chương 108.',['Genba, Maki, Liora, Neris, Serein, Hajime và các đại diện địa phương thống nhất phối hợp hỗ trợ theo nhu cầu, tôn trọng cộng đồng và di sản.'],1,['tpo','free-hunters','arc-1-7'],'Bổ sung biên tập V11.4'),
+('haruka-map','Bản đồ của Haruka','Hệ thống','Hồ sơ tổng hợp quan sát và giả thuyết ranh giới, chương 115.',['Haruka đối chiếu dữ liệu từ sáu lục địa, lời kể của Setsuna, Hiro và ghi chép Excalibur. Giả thuyết ma lực tưởng tượng chưa được kiểm chứng ở quy mô liên lục địa.'],1,['char-1-2','ring','excalibur','arc-1-7'],'Bổ sung biên tập V11.4')]:topic(*row)
+for e in entries:
+    if e['id']=='arc-1-7':
+        e['summary']='Chương 106–132 · Đại thảm họa Lục địa Đen; văn xuôi đã hoàn thiện đến chương 115.'
+        e['sections'].append(sec('Chương 105–115 đã xuất bản',['105–108: dị tượng lan tới sáu lục địa, TPO và các cộng đồng tổ chức tiếp nhận, phối hợp qua hội đồng.','109–111: Gen hỗ trợ cư dân Venn, không qua khỏi biến cố; Kotoha tiếp tục gìn giữ ký ức.','112–114: Excalibur hỗ trợ ba ngày đêm trước khi tan vỡ; Hiro sống sót.','115: Haruka tổng hợp dữ liệu, đề xuất giả thuyết ranh giới, chưa xác định phương án cuối cùng.']))
+        e['related']=list(dict.fromkeys(e['related']+['venn','six-council','haruka-map','excalibur']))
+    if e['id']=='char-1-6':e['sections'].append(sec('Chương 109–111','Gen cùng Kotoha hỗ trợ Venn, có lời hẹn về một chuyến đi bình thường. Anh không qua khỏi biến cố khi bảo vệ cư dân. Kotoha giữ lời hẹn và những kỷ vật, không biến mất mát thành hận thù.'))
+    if e['id']=='char-1-5':e['sections'].append(sec('Chương 112–114','Hiro dùng Excalibur trong công tác bảo hộ ba ngày đêm, có đội ngũ hỗ trợ. Thanh kiếm vỡ, anh sống sót và tiếp tục giữ lý tưởng của mình.'))
+    if e['id']=='excalibur':e['sections'].append(sec('Sự kiện tan vỡ đã được viết thành văn xuôi','Chương 112–114: Aven, Haruka và Rie ghi lại sự bất ổn của thanh kiếm, các nhóm hỗ trợ chuẩn bị phương án thay thế. Excalibur tan vỡ ngày thứ ba; Hiro trở về cùng đồng đội.'))
+    if e['id']=='char-1-2':e['sections'].append(sec('Chương 115','Haruka tổng hợp các quan sát từ sáu lục địa, ghi nhận ma lực tưởng tượng như một giả thuyết về ổn định ranh giới. Cô trao hồ sơ cho Maki để các bên tiếp tục đánh giá.'))
+    if e['id']=='black-continent':e['sections'].append(sec('Chương 105–115','Sinh vật lạ xuất hiện bên ngoài vùng vốn được coi là cách biệt. Nguồn gốc chính xác của biến động chưa được xác nhận ở thời điểm chương 115.'))
 
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'

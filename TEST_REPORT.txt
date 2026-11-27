@@ -1,13 +1,9 @@
-V11.3
-Chronicle Archive V11.2: http://127.0.0.1:8769
-Origin: local Host; secure cookie: False; SQLite: /tmp/tmpsr1fxzc5/archive.sqlite3
-Chronicle Archive V11.3: http://127.0.0.1:8769
-Origin: local Host; secure cookie: False; SQLite: /tmp/tmpsr1fxzc5/archive.sqlite3
-PASS: V11.2 -> V11.3 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
-
-Real browser localhost unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8771/
-Call log:
-  - navigating to "http://127.0.0.1:8771/", waiting until "domcontentloaded"
-
-Last 10: [3097, 3090, 3070, 3051, 3052, 3028, 3038, 3022, 3011, 3048] 30507 total 294128
-PASS Chromium: HTML with mock API; separate real API test passed ; 104 full-length chapters, 45 long wiki articles, 10 themes, avatar, leaderboard, credit button, mobile layouts, announcement.
+V11.4
+Build: PASS (python build.py).
+API regression: PASS (python test_v114.py /mnt/data/v11_3).
+Chromium: PASS (python test_ui_v114.py); browser localhost blocked by environment, offline HTML plus mocked API used for browser checks. Real API separately tested.
+New chapter word counts: 3198, 3102, 3138, 3511, 3098, 3087, 3044, 3169, 3194, 3076, 3514 (whitespace units; total 35131).
+Part 1 total: 329259; 115 chapters 2000–5000, 24 outlines. All new chapters 3000–5000.
+Wiki: 559 entries; 48 articles with body >1000 whitespace units, 511 shorter reference entries.
+Part 2 illustration, original Part 1 illustration, all ten themes, mobile viewport 390px, update announcement, account/avatar/ranking UI and credit UI tested.
+No real Render deployment or production security audit.
