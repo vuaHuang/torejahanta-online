@@ -345,6 +345,19 @@ for e in entries:
         e['related']=list(dict.fromkeys(e['related']+['arvenza','arvenza-convergence']))
     if e['id']=='char-6-1': e['related']=list(dict.fromkeys(e['related']+['part-6','char-6-2','char-6-3','kajuran']))
 
+# V11.9 — close the first arc, open the Elnor signal investigation.
+add('elnor','Elnor','Địa lý','Thị trấn ven biển phía bắc, nơi nhóm Daichi và Hiro đối chiếu dị tượng sau Arvenza.',2,'Bổ sung biên tập V11.9',sections=[sec('Diễn biến ch.23–26',['Natsuki Fuyuno và Kido Fumihiro trực tại trạm quan sát. Kana và Bando hỗ trợ bảo tồn cùng Adela Voss.','Neria cho phép quan sát hiện vật ba đường cong; Orelan kể về đường chân trời hai lớp. Ch.26 có hình chiếu ngắn chưa xác định danh tính.'])],related=['part-2','arc-2-2','arvenza','char-2-18'],link='#read/2/23')
+add('tidal-archive-elnor','Nhà lưu dấu thủy triều Elnor','Địa lý','Công trình ghi dấu mùa nước, nay lưu giữ ký ức của người đi biển.',2,'Bổ sung biên tập V11.9',sections=[sec('Công việc bảo tồn',['Adela Voss phụ trách. Các bản sao và hiện vật có điều kiện sử dụng riêng; Kana và Bando đối chiếu ký ức Ordel với dữ liệu Elnor.','Nguồn gốc các ký hiệu vẫn chưa xác định.'])],related=['elnor','arvenza-archive'],link='#read/2/24')
+for e in entries:
+    if e['id'] in ('part-2','arc-2-1','char-2-1','char-2-2','char-2-3','char-2-4','supernova'):
+        e['sections'].append(sec('Diễn biến đã viết (Part 2, ch.17–22)',['Bàn giao Arvenza, đánh giá nhiệm vụ, cuộc gặp mười hai Siêu Tân Tinh và ngày hội học viện. Kenzan mời Daichi đối chiếu dữ liệu phía bắc.','Arc Siêu Tân Tinh đã hoàn thành 22 chương.']))
+    if e['id'] in ('part-2','arc-2-2','char-2-18','char-2-12','kajuran','zeus'):
+        e['sections'].append(sec('Diễn biến đã viết (Part 2, ch.23–26)',['Daichi và đội Hiro tới Elnor. Kana/Bando trở lại trong vai trò thợ săn theo thỏa thuận bảo tồn. Nhiều trạm ghi nhận dị tượng; chưa xác định nguyên nhân.','Faust xuất hiện từ góc nhìn Kajuran ở ch.26, chưa được tổ đội nhận diện; Larkan và Cross chưa trực tiếp đối đầu.']))
+        e['related']=list(dict.fromkeys(e['related']+['elnor','tidal-archive-elnor']))
+    if e['id'] in ('char-2-24','char-2-25','char-1-10','char-1-11'):
+        e['sections'].append(sec('Trở lại ở Part 2','Ch.24–26: tham gia đối chiếu hiện vật Elnor theo thỏa thuận với hội đồng. Trở lại nghề không xóa trách nhiệm quá khứ.'))
+    if e['id']=='char-7-1':e['related']=list(dict.fromkeys(e['related']+['part-7','iron-wall','apocalypse','char-7-2']))
+
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
 for e in entries:
