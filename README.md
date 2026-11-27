@@ -1,4 +1,4 @@
-# Torejāhantā no Nikki — Chronicle Archive V11.1
+# Torejāhantā no Nikki — Chronicle Archive V11.2
 
 Bản Big Update kỷ niệm 37 năm: logo và bìa trang chủ dùng poster người sáng tác cung cấp; thanh thông báo có thể đóng; avatar thợ săn; điểm kiên trì và bảng điểm độc giả tự nguyện. Giữ 10 chủ đề Part, font tiếng Việt, Wiki, bình luận trực tiếp, dấu tích Admin và trang quản trị. Không phục hồi Xưởng viết hoặc Ấn bản.
 
@@ -9,13 +9,13 @@ Mở `index.html` bằng trình duyệt. HTML chứa dữ liệu và ảnh nhún
 Cài Python 3.10+. Mở `START_WINDOWS.bat` hoặc `python run_local.py`. Nếu chưa có Admin, tạo bí danh và mật khẩu riêng. Mở http://127.0.0.1:8000/. Dữ liệu tại `data/archive.sqlite3` hoặc thư mục `ARCHIVE_DATA`. Đăng nhập tại Tài khoản. Mật khẩu băm PBKDF2, cookie HttpOnly/SameSite=Strict, kiểm tra Origin và phân quyền phía server. Trước khi phục vụ cộng đồng cần HTTPS, lưu trữ bền vững, sao lưu, kiểm duyệt và rà soát bảo mật; server hiện là bản thử nghiệm Python HTTP Server.
 
 ## Nâng cấp GitHub/Render
-Đọc `UPDATE_V11_1.md`. Giữ nguyên DB, cấu hình, Web Service và tên miền hiện tại. V11.1 giữ nguyên schema V11, không chủ động xóa dữ liệu V11. Gói ZIP không chứa tài khoản hay DB thật. Render Free dùng file tạm nên có nguy cơ mất SQLite khi redeploy. Sao lưu trước.
+Đọc `UPDATE_V11_2.md`. Giữ nguyên DB, cấu hình, Web Service và tên miền hiện tại. V11.2 giữ nguyên schema V11, không chủ động xóa dữ liệu V11. Gói ZIP không chứa tài khoản hay DB thật. Render Free dùng file tạm nên có nguy cơ mất SQLite khi redeploy. Sao lưu trước.
 
 ## Nội dung
-10 Part, 1.508 mục chương. Part 1 có 84/139 chương đạt 2.000–5.000 chữ, 6 bản ngắn (85–90), 49 đề cương (91–139). Tổng 236.410 chữ văn xuôi; chương 76–84 gồm 28.167 chữ. Wiki giữ 35 bài chuyên sâu cũ. bổ sung hồ sơ tham chiếu ngắn cho nhân vật mới. Các bản ngắn được gắn nhãn và không được tính điểm. Nội dung bổ sung biên tập.
+10 Part, 1.508 mục chương. Part 1 có 94/139 chương đạt 2.000–5.000 chữ, 45 đề cương (95–139). Tổng 263.621 chữ văn xuôi; chương 85–94 gồm 30.482 chữ, mỗi chương trên 3.000 chữ. Bìa riêng Part 1 dùng ảnh Setsuna người dùng cung cấp, được nhúng trong HTML. Wiki giữ 543 mục, 35 bài chuyên sâu; cập nhật mô tả Yuuto và Hiro. Các bản ngắn được gắn nhãn và không được tính điểm. Nội dung bổ sung biên tập.
 
 ## Điểm và quyền riêng tư
 Người đăng nhập nhấn xác nhận hoàn thành chương văn xuôi tại cuối chương để nhận 10 điểm; một bản ghi duy nhất cho mỗi user/chapter. Không tính đề cương, chỉ mở trang, đọc lại hoặc đánh dấu tiến độ cũ. Điểm do server tính, không nhận điểm tự khai từ client. Không kiểm tra đọc thật sự. Avatar là 10 biểu tượng có sẵn, không upload ảnh cá nhân. BXH tối đa 100 hồ sơ tự nguyện, chỉ hiển thị bí danh/avatar/tổng điểm/số chương; không hiện trạng thái đọc theo thời gian thực. Tắt quyền công khai không mất điểm. Không có streak, hạn chót, phần thưởng theo thời gian. Xóa tài khoản độc giả xóa các bản ghi điểm liên quan.
 
 ## Mã nguồn
-`story.json`, `chapter_001.txt`…`chapter_090.txt`, `part1_plan.txt`: truyện. `index.template.html`, `build.py`, `wiki_data.py`, `wiki_long/`, `wiki_ui.js`, `wiki.css`, `part_themes.css`, `online_ui.js`, `online.css`: dựng HTML. `anniversary-cover.jpg`, `anniversary-logo.jpg` là ảnh do người dùng cung cấp được đổi kích thước và nhúng khi build; `icon-*.png` là icon PWA. Chạy `python build.py` khi chỉnh nội dung. `server.py`, `run_local.py`, `START_WINDOWS.bat`: chạy thử. `backup_db.py`: sao lưu. `test_v11.py /path/to/v10` kiểm tra migration với thư mục mã nguồn V10. `test_ui_v11.py` kiểm tra Chromium với Playwright, cần Chromium ở /usr/bin/chromium hoặc sửa đường dẫn. Xem TEST_REPORT.txt. Các file build không cần chạy khi deploy bản đã dựng sẵn.
+`story.json`, `chapter_001.txt`…`chapter_094.txt`, `part1_plan.txt`: truyện. `index.template.html`, `build.py`, `wiki_data.py`, `wiki_long/`, `wiki_ui.js`, `wiki.css`, `part_themes.css`, `online_ui.js`, `online.css`: dựng HTML. `anniversary-cover.jpg`, `anniversary-logo.jpg` là ảnh do người dùng cung cấp được đổi kích thước và nhúng khi build; `icon-*.png` là icon PWA. Chạy `python build.py` khi chỉnh nội dung. `server.py`, `run_local.py`, `START_WINDOWS.bat`: chạy thử. `backup_db.py`: sao lưu. `test_v112.py /path/to/v11_1` kiểm tra migration với thư mục mã nguồn V11.1. `test_ui_v112.py` kiểm tra Chromium với Playwright, cần Chromium ở /usr/bin/chromium hoặc sửa đường dẫn. Xem TEST_REPORT.txt. Các file build không cần chạy khi deploy bản đã dựng sẵn.
