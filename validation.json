@@ -1,0 +1,22 @@
+{
+  "data_checks": "passed",
+  "previous_part2_chapters_preserved": 116,
+  "other_parts_preserved": 9,
+  "new_chapters_word_counts": {
+    "117": 3020,
+    "118": 3098,
+    "119": 3013,
+    "120": 3095,
+    "121": 3111,
+    "122": 3016,
+    "123": 3009,
+    "124": 3042,
+    "125": 3029,
+    "126": 3212
+  },
+  "wiki_unique_ids": 718,
+  "new_wiki_links_valid": true,
+  "javascript_syntax_scripts_checked": 3,
+  "browser_runtime": "not verified: browser administrator blocks file and localhost navigation",
+  "server_pwa": "not included or tested"
+}

@@ -1,87 +1,63 @@
 {
-  "version": "12.9",
-  "base": "12.8",
+  "version": "13.0",
   "part": 2,
-  "chapters_with_prose": 116,
-  "chapters_3000_5000_words": 106,
+  "total_chapters": 189,
+  "chapters_with_prose": 126,
+  "qualified_chapters": 116,
   "new_chapters": [
     {
-      "chapter": 107,
-      "title": "Những chiếc ghế còn trống",
-      "words": 1344,
-      "status": "draft-short"
+      "chapter": 117,
+      "title": "Buổi sáng của một người khác",
+      "words": 3020
     },
     {
-      "chapter": 108,
-      "title": "Mười hai ngôi sao dưới một mái nhà",
-      "words": 1313,
-      "status": "draft-short"
+      "chapter": 118,
+      "title": "Lá thư không có con dấu",
+      "words": 3098
     },
     {
-      "chapter": 109,
-      "title": "Bưu thiếp từ một mùa đông khác",
-      "words": 1254,
-      "status": "draft-short"
+      "chapter": 119,
+      "title": "Mùa hè mà Cross đánh mất",
+      "words": 3013
     },
     {
-      "chapter": 110,
-      "title": "Nhà ga nằm ngoài tấm bản đồ",
-      "words": 1246,
-      "status": "draft-short"
+      "chapter": 120,
+      "title": "Ngày Neralis mất đường chân trời",
+      "words": 3095
     },
     {
-      "chapter": 111,
-      "title": "Hào quang trước cửa hội đồng",
-      "words": 1268,
-      "status": "draft-short"
+      "chapter": 121,
+      "title": "Không phải một phép màu miễn phí",
+      "words": 3111
     },
     {
-      "chapter": 112,
-      "title": "Một ngày không có bảng xếp hạng",
-      "words": 1347,
-      "status": "draft-short"
+      "chapter": 122,
+      "title": "Ghế thứ ba tại bàn thương lượng",
+      "words": 3016
     },
     {
-      "chapter": 113,
-      "title": "Khi những mái vòm cùng ngân tiếng",
-      "words": 1231,
-      "status": "draft-short"
+      "chapter": 123,
+      "title": "Chiếc chuông dưới đáy hồ",
+      "words": 3009
     },
     {
-      "chapter": 114,
-      "title": "Biên giới của lời hứa",
-      "words": 1297,
-      "status": "draft-short"
+      "chapter": 124,
+      "title": "Nhà ga có hai mùa",
+      "words": 3042
     },
     {
-      "chapter": 115,
-      "title": "Vượt qua đường chân trời",
-      "words": 1493,
-      "status": "draft-short"
+      "chapter": 125,
+      "title": "Mười hai ánh sao không cùng một bầu trời",
+      "words": 3029
     },
     {
-      "chapter": 116,
-      "title": "Người đứng bên kia mặt nước",
-      "words": 1526,
-      "status": "draft-short"
+      "chapter": 126,
+      "title": "Lời chào từ phía bên này",
+      "words": 3212
     }
   ],
-  "total_new_words": 13319,
-  "wiki_entries": 714,
-  "base_sha256": "3d4d0df76c28ee84173ef990991efc91a3812e53206114cbc2b7847f3823c101",
-  "output_sha256": "43e0c671a3d7f464c69492d7995e2293e9b8bbfb43823d3fbecafb7fd057328e",
-  "checks": [
-    "Original chapters 1–106 equal",
-    "Other 9 Parts equal",
-    "10 new readers render",
-    "Chapter 117 remains outline",
-    "Wiki Seika-Tai renders",
-    "Mobile reader fits 390px",
-    "No uncaught page errors in Chromium set_content test"
-  ],
-  "limitations": [
-    "Ten new chapters below requested 3000–5000 words",
-    "Only standalone HTML recovered; original server.py/PWA/ZIP not recovered or tested",
-    "Direct URL navigation restricted by test environment; Chromium tested by loading HTML contents"
-  ]
+  "new_words": 30645,
+  "wiki_entries": 718,
+  "character_updates": 36,
+  "html_sha256": "c623e4579eb35769fdccb90def6d1a4ff899dbe47635b3f39b79add354cae394"
 }
