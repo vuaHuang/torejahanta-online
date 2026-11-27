@@ -1,11 +1,11 @@
-V12.7 local tests
+V12.8 local tests
 Part1 405646
-Part2 303718 [3140, 3039, 3014, 3048, 3070, 3065, 3046, 3012, 3008, 3148]
-Wiki 80
-[['Part 2 · Hai ý chí một cơ thể', 1509], ['Tomaru Rin', 1396], ['Gotoh Garou', 1425], ['Kuroui Akemi', 1398], ['Hisamitsu Taira', 1213], ['Shorai-Tai — Phase 1', 1302], ['Jinsoku Raijin — Phase 2', 1349], ['Đồng bằng Asterin', 1437]]
+Part2 335196 [3191, 3153, 3103, 3176, 3170, 3234, 3163, 3014, 3058, 3216]
+Wiki 82
+[['Part 2 · Hai ý chí một cơ thể', 1509], ['Tomaru Rin', 1452], ['Gotoh Garou', 1501], ['Kuroui Akemi', 1451], ['Hisamitsu Taira', 1255], ['Shorai-Tai — Phase 1', 1302], ['Jinsoku Raijin — Phase 2', 1389], ['Ashel', 1662], ['Thành phố nổi Kajuran', 1667]]
 PASS UI: modal, snow controls, reduced motion, cover, chapter counts, Wiki and mobile.
 
-PASS: V12.6 -> V12.7 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
+PASS: V12.7 -> V12.8 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
 
-PASS: Part 1 and Parts 3–10 unchanged, Part 2 chapters 1–86 unchanged.
+PASS: Part 1 and Parts 3–10 unchanged, Part 2 chapters 1–96 unchanged, all 10 covers unchanged.
 Not tested: live Render, integrated online browser, PWA install, persistence on reload, large load, security audit.

@@ -520,7 +520,7 @@ add('lorn-station','Ga Lorn','Địa lý','Nhà ga cũ được cộng đồng t
 add('ashel','Ashel','Địa lý','Tên khu vực Kajuran cũ xuất hiện trên tấm thẻ Lumea lưu giữ.',2,'Bổ sung biên tập V12.7',sections=[sec('Lịch sử chưa xác nhận','Talis và Emon lưu giữ các lời kể về mái vòm và nơi chờ đợi. Không khẳng định tất cả lời kể mô tả một công trình thật.'),sec('Sự kiện','Ch.94–95 Rossa/Rokuso hỗ trợ cư dân; hình ảnh đồng bằng xuất hiện, chưa xác định nguồn gốc.')],related=['lorn-station','asterin','kajuran-lower-ruin','echo-phenomena'],link='#read/2/94')
 add('echo-phenomena','Hiện tượng hồi âm','Hệ thống','Tên tạm cho nhóm dấu hiệu liên quan tới chuông, mái vòm và hình ảnh chồng lấn.',2,'Bổ sung biên tập V12.7',sections=[sec('Quy ước','Tengen đề xuất tên hồi âm ở ch.91. Không xác nhận các hiện tượng có chung nguyên nhân hoặc cánh cửa tâm trí là một lối đi thật.'),sec('Tiến triển','Ch.87–90 tìm tấm thẻ Ashel và khảo sát Lorn. Ch.91 không mở cánh cửa; ch.92–96 khảo sát Asterin, ghi nhận vệt tối và hai mái vòm. Chưa kết luận Zeus hoặc Cross gây ra dị tượng.')],related=['bell-echoes','lorn-station','ashel','asterin','cross-coexistence'],link='#read/2/91')
 updates127={
-'part-2':'Ch.87–91 khép arc 4; ch.92–96 mở arc 5 tại Asterin. Jinsoku Raijin lần đầu xuất hiện ch.95. Part 2 có 96/189 chương văn xuôi; ch.97 trở đi vẫn là đề cương.',
+'part-2':'Ch.87–91 khép arc 4; ch.92–96 mở arc 5 tại Asterin. Jinsoku Raijin lần đầu xuất hiện ch.95. Tại V12.7, Part 2 có 96/189 chương văn xuôi; xem diễn biến V12.8 bên dưới.',
 'arc-2-4':'Ch.87–90 khảo sát Lorn và Ashel, đủ 12 Siêu Tân Tinh gặp lại; ch.91 Raido và Cross cùng chọn không mở cửa tâm trí. Arc đã hoàn thành 22/22 chương.',
 'arc-2-5':'Ch.92–93 khảo sát Asterin, Taira và Raido đối chiếu cảm nhận tốc độ; ch.94 Rossa/Rokuso phản đối đề nghị khảo sát thiếu giới hạn; ch.95 Phase 2 thức tỉnh; ch.96 lời mời Kajuran chưa nhận lời. Đã có 5/24 chương văn xuôi.',
 'char-2-1':'Ch.90 tái hiện Shorai-Tai tự nguyện. Ch.95 Jinsoku Raijin xuất hiện ngoài dự định, Raido vẫn kiểm soát và tự kết thúc. Ch.96 chưa xác định mức tăng tốc hoặc quyền năng mới, chưa nhận lời đi Kajuran.',
@@ -545,6 +545,56 @@ for e in entries:
     if e['id'] in updates127:
         e['sections'].append(sec('Diễn biến V12.7 (ch.87–96)',updates127[e['id']]))
         e['related']=list(dict.fromkeys(e['related']+['jinsoku-raijin','echo-phenomena','asterin']))
+
+# V12.8: first physical visit to Kajuran, Ashel and second appearance of Phase 2.
+add('kajuran-floating-city','Thành phố nổi Kajuran','Địa lý','Nơi đoàn Hiro đến thăm trong ch.98–106 qua Apollo; tên riêng và tọa độ chưa xác nhận.',2,'Bổ sung biên tập V12.8',sections=[sec('Khu vực','Khu tiếp nhận, khu vườn Lumea, hội đồng, các khu mái vòm cổ Ashel và những tầng công trình. Không có bản đồ hoặc thông số chính thức trong concept.')],related=['kajuran','ashel','apollo','char-2-5','char-2-6','kajuran-lower-ruin'],link='#read/2/98')
+add('ashel-archive','Kho lưu trữ phía đông Ashel','Địa lý','Kho do Sirel phụ trách, nơi ghi nhận dị tượng ch.103–104.',2,'Bổ sung biên tập V12.8',sections=[sec('Tài liệu','Hình hai mái vòm, dấu giống chiếc lá tách đôi và văn bản kể việc nghe âm thanh quen thuộc nhưng không tìm thấy người. Chưa xác định thời kỳ và nguồn gốc.'),sec('Sự cố','Kẻ Canh Vòm xuất hiện dưới dạng hình bóng ma lực. Nhóm Hiro phối hợp cùng Faust, Tengen, Harven, Sirel, Emon, Rossa và Rokuso; Jinsoku Raijin tái hiện ch.104. Kho tạm đóng, chưa có kết luận nguyên nhân.')],related=['ashel','arch-guardian','jinsoku-raijin','echo-phenomena'],link='#read/2/103')
+add('arch-guardian','Kẻ Canh Vòm','Hệ thống','Hình tượng sinh vật bốn chân có cánh mỏng của Ashel; chưa xác nhận sinh vật thật hoặc báu vật.',2,'Bổ sung biên tập V12.8',sections=[sec('Biểu tượng','Bức tượng nhỏ ở lối vào gian trưng bày cũ. Các lời kể liên quan tới việc gìn giữ kho và người đi xa, chưa xác định niên đại.'),sec('Hình chiếu ch.103–104','Hình bóng bằng đường vân xanh bạc, di chuyển giữa các vùng sáng, phân thành hai hình, tan thành dải ma lực. Chưa xác nhận bản chất, ý thức hoặc chủ sở hữu.')],related=['ashel','ashel-archive','echo-phenomena'],link='#read/2/103')
+add('kajuran-visit','Chuyến thăm Kajuran (ch.97–106)','Arc & sự kiện','Đoàn Hiro thăm quê Cross, khảo sát Ashel, trở về Neralis và đối diện yêu cầu nghiên cứu mới của Larkan.',2,'Bổ sung biên tập V12.8',sections=[sec('Diễn biến','Ch.97 thỏa thuận có giới hạn; ch.98 sang Kajuran qua Apollo; ch.99 thăm khu vườn; ch.100 hội nghị; ch.101–104 khảo sát Ashel. Ch.102 tuyến thương hội song song ở thủ đô loài người; ch.105 bất đồng về yêu cầu bắt buộc; ch.106 trở về Neralis.'),sec('Tình trạng','Raido vẫn kiểm soát trong Phase 2, Cross không mở cửa tâm trí; chưa xác định nguồn gốc hồi âm. Larkan muốn mở rộng hiện diện tại thế giới loài người, TPO chưa chấp thuận.')],related=['kajuran-floating-city','ashel','jinsoku-raijin','arc-2-5','char-2-6','char-2-5'],link='#read/2/97')
+updates128={
+'part-2':'Ch.97–106: đoàn Hiro tới Kajuran, thăm Lumea, khảo sát Ashel, Phase 2 tái hiện ch.104; bất đồng Larkan về chương trình bắt buộc và trở về Neralis. Part 2 có 106/189 chương văn xuôi; ch.107 trở đi là đề cương.',
+'arc-2-5':'Ch.97–106 phát triển chuyến thăm Kajuran, khảo sát Ashel, lần hai Phase 2 và mâu thuẫn chính trị với Larkan. Có 15/24 chương hoàn chỉnh (92–106). Phase 3–4 chưa xuất hiện.',
+'char-2-1':'Ch.97–106 nhận lời có giới hạn, sang Kajuran, giúp Cross gặp Lumea; ch.104 Jinsoku Raijin tái hiện, giữ quyền điều khiển và tự kết thúc, chưa làm chủ hoàn toàn. Ch.105 từ chối chương trình bắt buộc, ch.106 trở lại Neralis.',
+'char-2-5':'Ch.99 gặp Lumea, nhận thẻ hình lá qua Raido; ch.100 và 105 tự chuyển lời về mong muốn và giới hạn. Ch.103–104 không đi theo hình bóng, phối hợp Raido; ch.106 nghe tên Kuro chan nhưng không xác nhận Doki, không mở cửa tâm trí.',
+'char-2-6':'Ch.97 chấp thuận chuyến thăm có giới hạn; ch.100 đề nghị khảo sát; ch.105 yêu cầu chương trình nghiên cứu bắt buộc, Solomon xuất hiện rồi tắt, không tấn công đoàn. Ch.106 không ngăn đoàn trở về, muốn mở rộng hiện diện ở thế giới loài người; TPO chưa chấp thuận.',
+'char-2-2':'Ch.97–106 sang Kajuran cùng nhóm, phối hợp Akemi tại cầu, kho và khu tiếp nhận; chưa thay đổi năng lực hoặc xếp hạng.',
+'char-2-3':'Ch.97–106 đối chiếu bản ghi, hỗ trợ nhóm Ashel, phối hợp Faust và Kenzan; ghi nhận lần tái hiện Phase 2, không xác định mức tăng tốc hay nguyên nhân hồi âm.',
+'char-2-4':'Ch.97–106 tham gia chuyến đi, hỗ trợ Cross/Lumea và phối hợp Phong Kiếm cùng Rin tại Ashel và khu tiếp nhận.',
+'char-2-8':'Ch.104 lần đầu trực tiếp quan sát Jinsoku Raijin, ch.105 đề xuất giao lưu tự nguyện; chưa có kết quả so tài mới với Raido.',
+'char-2-9':'Ch.101–104 hỗ trợ Ashel; ch.105 phản đối ép Raido sử dụng quyền năng; ch.106 hỗ trợ cư dân và tiễn đoàn.',
+'char-2-10':'Ch.101–104 và 106 dùng Homura hỗ trợ cư dân và phối hợp tại Ashel, ch.105 ưu tiên người dân trước chương trình bắt buộc.',
+'char-2-11':'Ch.98 đón đoàn tại thành phố nổi; ch.105 nêu lo ngại về chương trình nghiên cứu.',
+'char-2-12':'Ch.98 mở Apollo đưa đoàn sang Kajuran; ch.103–104 duy trì liên lạc, ch.105 từ chối mở cổng ngoài thỏa thuận; ch.106 đưa đoàn về Neralis. Chưa xác định Apollo gây ra hồi âm.',
+'char-2-13':'Ch.99–104 gặp Cross, giới thiệu lịch sử Thất Tinh cũ và đối chiếu ghi chép Ashel; ch.105 phản đối ép buộc, ch.106 chia tay đoàn. Không xác nhận niên đại hay danh tính bóng người.',
+'char-2-18':'Ch.102 khảo sát khu trưng bày của En, hỗ trợ người dân, chuyển bản ghi cho Kenzan.',
+'char-2-19':'Ch.102 kiểm tra quảng cáo và vật phẩm, không sao chép hiện vật chưa rõ bản chất; hỗ trợ khách cùng tổ đội.',
+'char-2-20':'Ch.102–106 đối chiếu dấu hai vòng cung với Garou; chưa xác nhận nguồn gốc.',
+'char-2-21':'Ch.98 tiễn đoàn, ch.102 theo dõi Asterin, ch.106 đón Raido tại Neralis; chưa thi tốc độ với Jinsoku Raijin.',
+'char-2-22':'Ch.97 thống nhất phạm vi chuyến thăm, ch.105 từ chối chương trình bắt buộc, ch.106 chưa đồng ý mở rộng hiện diện.',
+'char-2-23':'Ch.97–106 dẫn đoàn, hỗ trợ Ashel và bảo vệ phạm vi chuyến thăm, đưa đoàn về Neralis.',
+'char-2-28':'Ch.97–106 phiên dịch chuyến thăm, giữ nguyên ý nghĩa lời của Cross, Larkan và cư dân; hỗ trợ liên lạc và trở về.',
+'char-2-30':'Ch.102 điều tra quảng cáo, kiểm tra thông tin cùng Daichi/Kuyou/Shou/Fumi và ghi nhận dị tượng.',
+'char-2-31':'Ch.102 khu trưng bày sử dụng hình Phase 2 chưa được xác nhận, một số nhãn sai; đóng cửa để kiểm tra sau dị tượng. Chưa kết luận lỗi cố ý hoặc nguyên nhân.',
+'char-2-97':'Ch.99 gặp Cross qua Raido, kể chuyện quá khứ, tặng thẻ hình lá; ch.105–106 chia tay đoàn, khu vườn vẫn mở.',
+'raido-phases':'Ch.104 Phase 2 tái hiện lần hai ở kho Ashel, Raido còn quyền kiểm soát và tự kết thúc. Ch.106 chỉ dấu hiệu Phase 1. Phase 3–4 chưa xuất hiện.',
+'jinsoku-raijin':'Ch.104 tái hiện ở Ashel sau hoa văn Phase 1; Raido phối hợp Cross, còn kiểm soát, không xác định mức tăng tốc hay làm chủ hoàn toàn. Ch.105 bất đồng về yêu cầu nghiên cứu, ch.106 không tái hiện.',
+'zeus':'Ch.101 và 103 phản ứng ấm, ch.104 Phase 2 tái hiện, ch.106 hoa văn Phase 1 một phần. Không xác định Zeus là nguyên nhân hồi âm.',
+'apollo':'Ch.98 và 106 mở tuyến Neralis–Kajuran theo thỏa thuận. Ch.103–104 hỗ trợ liên lạc trong kho Ashel; ch.105 Faust từ chối mở cổng ngoài thỏa thuận. Dị tượng có lúc xuất hiện khi Apollo chưa mở.',
+'cross-coexistence':'Ch.99 Cross nhìn quê hương qua mắt Raido; ch.104 hai ý chí phối hợp, Raido giữ quyền điều khiển. Ch.106 Cross nghe Kuro chan nhưng không mở cửa tâm trí.',
+'ashel':'Ch.101 khảo sát cây cầu, bệ đá; ch.103–104 kho phía đông và hình bóng Kẻ Canh Vòm; ch.106 Emon nhận hai ký hiệu chưa giải mã. Chưa xác định nguồn gốc chung hồi âm.',
+'echo-phenomena':'Ch.99–106 xuất hiện ở khu vườn, cầu/kho Ashel, khu trưng bày loài người, công trình tầng thấp và khu tiếp nhận/Neralis. Bản chép Ashel mô tả hiện tượng tương tự từ trước, chưa xác định niên đại hoặc nguyên nhân; không xác nhận các bóng người là Maru/Doki.',
+'kajuran-lower-ruin':'Ch.100–106 Navel tiếp tục ghi nhận hình hai mái vòm và tiếng ngân, rời vùng bất ổn. Larkan yêu cầu chương trình tập trung, chưa xác định liên hệ nhân quả.',
+'starlight-collection':'Ch.102 một khu trưng bày mới của thương hội En dùng hình Phase 2 chưa xác nhận; xuất hiện sai nhãn và dị tượng, tạm đóng cửa; không kết luận liên quan trực tiếp đến Zeus.',
+'kajuran':'Ch.98–106 mở rộng bối cảnh thành phố nổi, Ashel, đời sống cư dân, khu vườn và các lập trường khác nhau trong Thất Tinh. Không coi mọi người Kajuran cùng quan điểm với Larkan.',
+'seven-stars':'Ch.100 Tengen nhắc tới thế hệ cũ thời Zett; ch.105 các thành viên bất đồng về nghiên cứu bắt buộc. Cross vẫn là ý chí tồn tại trong Raido, không có cơ thể độc lập.',
+'solomon':'Ch.105 ánh vàng Solomon xuất hiện trong cuộc đối thoại, sau đó Larkan tự kết thúc; chưa có trận chiến hoặc thông tin sức mạnh mới.',
+'asterin':'Ch.97–106 nối bản ghi Asterin với Ashel và chuyến thăm Kajuran. Ch.104 Phase 2 tái hiện ở Ashel; chưa kết luận Asterin là nguồn gốc.',
+'lorn-station':'Ch.100–103 bản vẽ Lorn được đối chiếu với Ashel, chưa xác nhận lịch sử chung.'}
+for e in entries:
+    if e['id'] in updates128:
+        e['sections'].append(sec('Diễn biến V12.8 (ch.97–106)',updates128[e['id']]))
+        e['related']=list(dict.fromkeys(e['related']+['kajuran-visit','ashel','kajuran-floating-city']))
+        e['related']=[x for x in e['related'] if x!=e['id']]
 
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
