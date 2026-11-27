@@ -1,11 +1,8 @@
-Chromium (HTML trực tiếp):
+V12.3 local tests
 Part1 405646
-Part2 147974 [3273, 3339, 3048, 3073, 3080, 3058, 3079, 3057, 3072, 3069]
-Wiki 65
-[['Ayakashi Koyomi', 1302], ['Trạm quan sát Neralis', 1371]]
+Part2 178697 [3092, 3059, 3052, 3089, 3069, 3081, 3058, 3101, 3079, 3045]
+Wiki 70
+[['Gemoe Kajuran', 1245], ['Rossa Kajuran', 1339], ['Rokuso Kajuran', 1159], ['Demian Kajuran', 1203], ['Tengen Kajuran', 1203]]
 PASS UI: modal, snow controls, reduced motion, cover, chapter counts, Wiki and mobile.
-
-API (máy chủ thử nghiệm, DB tạm):
-PASS: V12.1 -> V12.2 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
-
-Giới hạn: UI và API kiểm thử riêng, không triển khai Render thật; chưa kiểm thử lưu cấu hình qua tải lại hoặc PWA trên thiết bị thật.
+PASS: V12.2 -> V12.3 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
+Not tested: live Render, PWA install, persistence on reload, large load, security audit.

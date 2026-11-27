@@ -396,6 +396,36 @@ for e in entries:
         e['sections'].append(sec('Bìa V12.2','Ảnh Ayakashi Koyomi do người sáng tác cung cấp. Bìa nền trăng đỏ và London, nhúng trực tiếp trong HTML; 112 chương vẫn ở dạng đề cương.'))
         e['related']=list(dict.fromkeys(e['related']+['char-10-1']))
 
+# V12.3: verified chapter 47–56 details and related entries.
+add('neralis-overlap','Dị tượng chồng lấn 47–56','Arc & sự kiện','Các hình ảnh Kajuran và sáu lục địa xuất hiện ở nhiều nơi, chưa xác định một nguyên nhân duy nhất.',2,'Bổ sung biên tập V12.3',sections=[sec('Mốc diễn biến',['Ch.47 Homura phản ứng gần Zeus; ch.48 Demian xuất hiện tại Elnor ngoài dự định.','Ch.49–53 hình ảnh công trình cũ và lời chứng Hida gợi ý hiện tượng đã tồn tại trước các cuộc liên lạc gần đây.','Ch.55 ghi bốn vùng sáng, không xác nhận cả bốn là cổng vật lý. Ch.56 đoàn Veyran và Lethis tới Neralis theo quyết định hội đồng.'])],related=['neralis','veldran','apollo','arc-2-3'])
+add('rin-rossa-exchange','Giao lưu Phong Kiếm tại Neralis','Arc & sự kiện','Buổi giao lưu tự nguyện ch.50 giữa Tomaru Rin và Rossa, kết thúc sớm khi xuất hiện dị tượng.',2,'Bổ sung biên tập V12.3',sections=[sec('Kết quả',['Hai người biểu hiện ma lực, quan sát dải sáng màu lam; một hành lang trắng xuất hiện ngoài dự kiến.','Cả hai chủ động dừng. Không có kết quả thắng thua hoặc xác nhận nguồn gốc hiện tượng.'])],related=['char-2-2','char-2-9','neralis','arc-2-3'])
+updates123={
+'part-2':'Ch.47–56: Rokuso tới Neralis, Demian xuất hiện ở Elnor, Tengen liên lạc qua hình chiếu. Rin/Rossa giao lưu có giới hạn, Raido/Gemoe chưa đấu; Kenzan tìm thấy lời chứng về dị tượng cũ. Larkan tiếp tục hiện diện. Đoàn Veyran/Lethis xuất hiện ch.56, Cross chỉ xuất hiện ở Kajuran; chưa kích hoạt Phase.',
+'arc-2-3':'Ch.47–56 mở rộng Thất Tinh, xung đột hội đồng và các địa phương chịu dị tượng. Cross chưa đối đầu trực tiếp Raido.',
+'char-2-1':'Ch.47–56: Raido nhận diện thêm Thất Tinh, từ chối bị xem như vật mẫu; Zeus có phản ứng chưa rõ nguyên nhân. Cậu chưa có Phase, chưa gặp Cross.',
+'char-2-2':'Ch.50: giao lưu với Rossa, cả hai dừng khi thấy hành lang dị tượng. Ch.56 hỗ trợ nhân viên Neralis, không có kết quả đấu thắng thua.',
+'char-2-3':'Ch.53: cùng Kenzan và Maki xem tài liệu từ thời Genba, phỏng vấn Hida, sửa giả thuyết về ký hiệu. Ch.55–56 phối hợp Celin và Hiro.',
+'char-2-5':'Ch.49,54 Cross được nhắc tới nhưng không tham dự cuộc họp; ch.56 có cảnh riêng ở Kajuran với văn kiện hội đồng và ký ức Maru. Chưa gặp Raido.',
+'char-2-6':'Ch.54: không chấp nhận tạm dừng toàn bộ việc tiếp xúc dù có bất đồng. Ch.56 duy trì hiện diện đoàn Kajuran tại Neralis.',
+'char-2-12':'Ch.47–56: Faust (nữ theo concept) duy trì Apollo, ghi nhận Demian xuất hiện sai địa điểm và cảnh báo về giới hạn cổng; chưa kết luận nguồn gốc các dị tượng.',
+'char-2-20':'Ch.53: Kenzan tìm được lời chứng Hida về Veldran, xác nhận ký hiệu có thể là dấu phân loại tư liệu. Không khẳng định mọi dị tượng do Apollo.',
+'char-2-21':'Ch.52: Taira phối hợp Akemi, Daichi, Shou và Demian tại Veldran; không có cuộc đua hay trận thắng thua mới.',
+'char-2-28':'Sena chuyển ngữ cuộc họp Thất Tinh và lưu ý kiến bất đồng; ch.56 giữ nguyên nội dung quyết định của Larkan khi gửi TPO.',
+'char-2-29':'Orven phối hợp chuyển ngữ tại Neralis, đối diện các yêu cầu mới của hội đồng và đoàn Veyran/Lethis.',
+'kajuran':'Ch.47–56: các thành viên Thất Tinh có quan điểm khác nhau; nhiều nơi ở Kajuran cũng ghi nhận hình ảnh chồng lấn. Không quy toàn bộ cư dân về một quan điểm.',
+'apollo':'Demian xuất hiện sai địa điểm; một số vùng sáng xuất hiện ngoài hoạt động đang duy trì. Faust cảnh báo, không xác nhận mọi vùng sáng là cổng vật lý.',
+'zeus':'Phản ứng với năng lượng Homura, Gemoe và hình ảnh các cột đá chưa rõ nguyên nhân. Chưa kích hoạt Phase.',
+'elnor':'Ch.48: Demian xuất hiện ngoài dự định, Daichi/Akemi/Shou hỗ trợ trao đổi; Tera và Adela tham gia ghi nhận.',
+'veldran':'Ch.52: Taira cùng đoàn hỗ trợ cư dân khi hình ảnh mặt hồ và kiến trúc Kajuran chồng lên địa hình; ch.53 có lời chứng cũ của Hida.',
+'neralis':'Ch.47–56: xuất hiện Rokuso, giao lưu Rin/Rossa, trao đổi Tengen và Gemoe, quan sát vùng sáng mới và tiếp nhận Veyran/Lethis. Chưa xác định nguồn gốc dị tượng.'
+}
+for e in entries:
+    if e['id'] in updates123:
+        e['sections'].append(sec('Diễn biến V12.3 (ch.47–56)',updates123[e['id']]))
+        e['related']=list(dict.fromkeys(e['related']+['neralis-overlap','arc-2-3']))
+    if e['id'] in ['char-2-8','char-2-9','char-2-10','char-2-11','char-2-13']:
+        e['related']=list(dict.fromkeys(e['related']+['kajuran','part-6','char-2-6','neralis']))
+
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
 for e in entries:
