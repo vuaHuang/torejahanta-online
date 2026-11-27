@@ -1,0 +1,20 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+root=Path(__file__).resolve().parent;out=root.parent
+with sync_playwright() as p:
+ browser=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
+ page=browser.new_page(viewport={'width':1440,'height':960});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+ page.set_content((root/'index.html').read_text(),wait_until='domcontentloaded');page.evaluate('storageOK=true;persist=()=>{}')
+ assert page.locator('#modal').is_visible();assert 'Giáng sinh an lành' in page.locator('#modalContent').inner_text();assert page.locator('#christmasSnow .snowflake').count()==36;assert page.locator('body').get_attribute('data-christmas')=='on';page.screenshot(path=str(out/'Torejahanta_V12_1_Christmas.png'))
+ page.locator('#modalContent button[data-action="close-modal"]').last.click();assert not page.locator('#modal').is_visible()
+ page.screenshot(path=str(out/'Torejahanta_V12_1_Home.png'))
+ def route(h):page.evaluate('(h)=>{location.hash=h;render()}',h)
+ route('part/1');assert page.locator('.chapter-row').count()==139;assert 'Hoàn thành Part 1' in page.locator('.detailhero').inner_text();counts=page.evaluate('Array.from({length:139},(_,i)=>wc(chapter(getPart(1),i+1).text))');assert all(2000<=x<=5000 for x in counts);print('Part1',sum(counts))
+ route('part/2');assert page.locator('.chapter-row').count()==189;counts2=page.evaluate('Array.from({length:36},(_,i)=>wc(chapter(getPart(2),i+1).text))');assert all(3000<=x<=5000 for x in counts2);assert page.evaluate('!chapter(getPart(2),37).text');print('Part2',sum(counts2),counts2[-10:]);
+ route('read/2/36');assert 'Tên của người bên kia' in page.locator('.chapter-head h1').inner_text();page.screenshot(path=str(out/'Torejahanta_V12_1_Reader.png'))
+ route('part/9');page.wait_for_function('document.querySelector(".part1-illustrated img").naturalWidth>0');assert page.locator('.part1-tag').inner_text()=='PART 09';page.screenshot(path=str(out/'Torejahanta_V12_1_Part9.png'))
+ route('wiki');count=page.evaluate('wikiEntries.filter(e=>wikiWordCount(e)>1000).length');assert count==62;print('Wiki',count);print(page.evaluate("wikiEntries.filter(e=>['char-9-1','char-2-28'].includes(e.id)).map(e=>[e.title,wikiWordCount(e)])"));page.screenshot(path=str(out/'Torejahanta_V12_1_Wiki.png'))
+ page.locator('#settingsOpen').click();page.select_option('#snowSelect','off');assert page.locator('body').get_attribute('data-snow')=='off';page.select_option('#christmasSelect','off');assert page.locator('body').get_attribute('data-christmas')=='off';page.select_option('#christmasSelect','on');page.select_option('#snowSelect','on');page.locator('#modalContent button[data-action="close-modal"]').click()
+ page.set_viewport_size({'width':390,'height':844});route('part/9');assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1');page.wait_for_function('document.querySelector(".part1-illustrated img").naturalWidth>0');page.screenshot(path=str(out/'Torejahanta_V12_1_Part9_Mobile.png'))
+ route('home');assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1');page.screenshot(path=str(out/'Torejahanta_V12_1_Mobile.png'))
+ page.emulate_media(reduced_motion='reduce');assert page.locator('#christmasSnow').evaluate('(e)=>getComputedStyle(e).display')=='none';assert not errors,errors;browser.close();print('PASS UI: modal, snow controls, reduced motion, cover, chapter counts, Wiki and mobile.')

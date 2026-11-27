@@ -371,7 +371,21 @@ for e in entries:
         e['sections'].append(sec('Bìa V12.0','Ảnh Mikage Seijin do người sáng tác cung cấp, được nhúng trong HTML ở trang chủ, thư viện và chi tiết Part 8. Bìa không thay đổi trạng thái xuất bản các chương.'))
         e['related']=list(dict.fromkeys(e['related']+['char-8-1']))
     if e['id'] in ('part-2','arc-2-1','arc-2-2'):
-        e['sections'].append(sec('Bản biên tập V12.0','Chương 17–26 được bổ sung cảnh mới về lời chứng của cư dân Arvenza, lịch sử Ordel, sinh hoạt học viện, quyền bảo quản hiện vật Elnor và việc đối chiếu ký hiệu ở Kajuran. Giữ nguyên các mốc và kết thúc của V11.9. Chương 27 trở đi chưa có văn xuôi hoàn chỉnh.'))
+        e['sections'].append(sec('Bản biên tập V12.0','Chương 17–26 được bổ sung cảnh mới về lời chứng của cư dân Arvenza, lịch sử Ordel, sinh hoạt học viện, quyền bảo quản hiện vật Elnor và việc đối chiếu ký hiệu ở Kajuran. Giữ nguyên các mốc và kết thúc của V11.9. Chương 27–36 được viết mới ở V12.1.'))
+
+# V12.1 — Veldran, Keral and Neralis.
+add('veldran','Veldran','Địa lý','Thị trấn vùng đồi bên kia vịnh Elnor; thư viện trường học lưu bản đồ và lời chứng về dị tượng.',2,'Bổ sung biên tập V12.1',sections=[sec('Ch.27–30',['Iven Sol nhận bản đồ Elnor không khớp hiện tại. Avel và Lenne đối chiếu hình ảnh trong thư viện; thung lũng xuất hiện hình ảnh mặt hồ và cây cầu chồng lên cỏ khô.','Nhóm Hiro và Chiharu cung cấp thông tin cho cư dân; chưa xác định đây là cổng ổn định.'])],related=['elnor','arvenza-convergence','arc-2-2'],link='#read/2/27')
+add('keral','Bờ vực Keral','Địa lý','Di tích gần Asten; Neral Dorn từng ghi nhận hiện tượng ánh sáng trong một lá thư cũ.',2,'Bổ sung biên tập V12.1',sections=[sec('Ch.31–33',['Maki tìm lại hồ sơ, Neral và Tavia cung cấp lời chứng riêng. Nhóm bảo tồn đánh giá di tích.','Dị tượng tiếng chuông xuất hiện cùng các báo cáo từ trạm xa, gây chồng hình cảnh vật; tổ đội hỗ trợ cư dân. Chưa xác định nguyên nhân.'])],related=['veldran','elnor','arc-2-2'],link='#read/2/32')
+add('neralis','Trạm quan sát Neralis','Địa lý','Trạm cao nguyên do Celin Varo phụ trách, nơi ghi nhận trao đổi tên gọi giữa Raido và Sena.',2,'Bổ sung biên tập V12.1',sections=[sec('Ch.35–36',['Hiro, Daichi, Kenzan, Taira và nhóm Raido phối hợp với nhân viên trạm. Các quan sát có hình ảnh và âm thanh.','Raido nghe tên Sena và từ Kajuran, lặp lại qua hình chiếu. Chưa hình thành bản dịch chung hoặc xác nhận lối đi vật lý.'])],related=['keral','char-2-28','char-2-12','kajuran'],link='#read/2/35')
+for e in entries:
+    if e['id'] in ('part-2','arc-2-2','char-2-1','char-2-12','char-2-28','char-2-6','kajuran','apollo'):
+        e['sections'].append(sec('Diễn biến V12.1 (ch.27–36)',['Từ Elnor, nhóm tới Veldran và Keral; các hiện tượng chồng hình xuất hiện ở nhiều địa điểm.','Larkan thảo luận với hội đồng Kajuran ở ch.34. Tại Neralis, Sena và Raido bước đầu trao đổi tên qua hình chiếu ở ch.36; chưa có cuộc xâm lược hay Phase.']))
+        e['related']=list(dict.fromkeys(e['related']+['veldran','keral','neralis']))
+    if e['id']=='part-9':
+        e['sections'].append(sec('Bìa V12.1','Bìa Hize Yuuma do người sáng tác cung cấp; giữ tỷ lệ dọc và nhúng trong trang thư viện. Part 9 chưa được hoàn thiện văn xuôi.'))
+        e['related']=list(dict.fromkeys(e['related']+['char-9-1']))
+    if e['id']=='char-9-1':
+        e['related']=list(dict.fromkeys(e['related']+['part-9','char-9-2','char-9-3','char-9-4','reset']))
 
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'

@@ -1,5 +1,11 @@
-V12.0 Christmas Edition
-PASS: story.json Part 1 and Parts 3–10 exactly unchanged; Part 2 chapters 1–16 unchanged; chapters 17–26 individually 3000–5000 whitespace words.
-PASS: Chromium offline DOM, 139 Part 1 completed chapters, 26 Part 2 completed chapters, Part 8 image, 60 Wiki long articles, initial modal, close, toggles, reduced-motion CSS, mobile 390px no overflow.
-PASS: real local API test upgrading V11.9 SQLite to V12.0; sessions, users, comments, ratings, progress, publications, avatar, opt-in ranking, no duplicate reading credits, origin rejection, anonymous/outline rejection.
-LIMIT: browser navigation blocked by administrator; reload persistence and integrated browser+server flow not verified. PWA device install and hosting deployment not tested. No production security audit.
+Chromium:
+Part1 405646
+Part2 116826 [3115, 3082, 3037, 3053, 3042, 3021, 3030, 3048, 3039, 3065]
+Wiki 62
+[['Sena Kajuran', 1501], ['Hize Yuuma', 1450]]
+PASS UI: modal, snow controls, reduced motion, cover, chapter counts, Wiki and mobile.
+
+API:
+PASS: V12.0 -> V12.1 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
+First stress-like test hit the existing 30/min rate limiter; final test reduced duplicate requests without changing production limits.
+Limitations: separate API/UI tests; no live deployment or PWA device test.
