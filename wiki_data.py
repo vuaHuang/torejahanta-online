@@ -272,6 +272,30 @@ for e in entries:
     if e['id']=='char-1-2':e['sections'].append(sec('Chương 115','Haruka tổng hợp các quan sát từ sáu lục địa, ghi nhận ma lực tưởng tượng như một giả thuyết về ổn định ranh giới. Cô trao hồ sơ cho Maki để các bên tiếp tục đánh giá.'))
     if e['id']=='black-continent':e['sections'].append(sec('Chương 105–115','Sinh vật lạ xuất hiện bên ngoài vùng vốn được coi là cách biệt. Nguồn gốc chính xác của biến động chưa được xác nhận ở thời điểm chương 115.'))
 
+# V11.5 — narrative updates through chapter 125.
+for row in [
+('arnel','Arnel','Địa lý','Thành phố ven biển, nơi Haruka phối hợp các cộng đồng ở chương 117–118.',['Irena, Dalen, Bess, Marek và Eila hỗ trợ người dân. Haruka không qua khỏi dị tượng chương 118; các đoàn được tiếp nhận nhờ nỗ lực phối hợp.'],1,['char-1-2','haruka-map','arc-1-7']),
+('orel','Orel','Địa lý','Bán đảo và nơi tiếp nhận dân cư trong đại thảm họa.',['Chương 119–122: Mera Dast, Lian, Ressa Orel, Ovin và các nhóm phối hợp với Genba, Hajime, Hiro. Genba không qua khỏi cuộc đối đầu Vua Lục địa Đen; Hajime nhận điều phối tạm thời.'],1,['char-1-4','char-1-9','arc-1-7','black-king']),
+('black-king','Vua Lục địa Đen','Hệ thống','Hiểm họa giả tưởng xuất hiện tại Orel, chương 119–121.',['Tên dùng để nhận diện hiện tượng trong báo cáo, dựa trên truyền thuyết; bản chất chưa được xác nhận đầy đủ. Genba đối đầu và không qua khỏi; chưa xác nhận thực thể đã bị đánh bại.'],1,['black-continent','char-1-4','orel','arc-1-7']),
+]:
+    id,title,cat,summary,body,part,related=row
+    add(id,title,cat,summary,part=part,origin='Bổ sung biên tập V11.5',sections=[sec('Diễn biến đã xuất bản',body)],related=related)
+for e in entries:
+    if e['id']=='arc-1-7':
+        e['summary']='Chương 106–132 · Đại thảm họa Lục địa Đen; văn xuôi đã hoàn thiện đến chương 125.'
+        e['sections'].append(sec('Chương 116–125 đã xuất bản',['116–118: Setsuna và Haruka chia nhóm sau lời hẹn. Haruka cùng các cộng đồng hỗ trợ Arnel, không qua khỏi biến cố; Maki lưu báo cáo nguyên tên cô.','119–122: Genba đối đầu Vua Lục địa Đen tại Orel và không qua khỏi. Hajime nhận điều phối tạm thời, chưa chính thức kế nhiệm.','123–125: TTO chia rẽ về lý tưởng của Ryuga. Một số người rời nhóm. Setsuna gặp Ryuga; cuộc đối thoại kết thúc khi dị tượng biến chuyển, trước quyết chiến.']))
+        e['related']=list(dict.fromkeys(e['related']+['arnel','orel','black-king']))
+    if e['id']=='char-1-2':
+        e['sections'].append(sec('Chương 116–118',['Lời hẹn một chuyến đi không cần báo cáo. Haruka làm việc cùng các nhóm địa phương tại Arnel; không qua khỏi biến cố ma lực trong chương 118.','Maki bảo toàn báo cáo và ghi nhận đóng góp của Haruka, Marek, Eila cùng những người hỗ trợ.']))
+        e['related']=list(dict.fromkeys(e['related']+['arnel','haruka-map']))
+    if e['id']=='char-1-4':e['sections'].append(sec('Chương 119–121','Genba đến Orel, giao trách nhiệm điều phối tạm thời cho Hajime, đối đầu Vua Lục địa Đen và không qua khỏi. Kết quả đầy đủ của cuộc đối đầu chưa xác định.'))
+    if e['id']=='char-1-9':e['sections'].append(sec('Chương 121–122','Tiếp nhận điều phối tạm thời, đọc thư của Genba và đối thoại với Setsuna. Chưa chính thức trở thành hội trưởng TPO tại thời điểm chương 125.'))
+    if e['id']=='char-1-8':e['sections'].append(sec('Chương 123–125','Ryuga thúc đẩy lý tưởng tái định hình thế giới bằng một ý chí, bất đồng với Bando và gặp Setsuna. Cuộc đối thoại chưa phải trận chiến cuối.'))
+    if e['id']=='char-1-1':e['sections'].append(sec('Chương 116–125','Chia nhóm với Haruka, nhận tin mất mát ở Selvara và Orel. Gặp Hajime rồi đối thoại với Ryuga; vẫn giữ Nhẫn Kết Giới ở chương 125.'))
+    if e['id']=='tto':e['sections'].append(sec('Chương 123–124','Varo và Cera đại diện cho những thành viên muốn rời nhóm hoặc tìm gia đình. Bando yêu cầu bàn giao và tôn trọng hội đồng cư dân; Kana vẫn tin Ryuga. TTO chưa tan rã hoàn toàn ở chương 125.'))
+    if e['id']=='black-continent':e['sections'].append(sec('Chương 119–121','Hình thể được gọi là Vua Lục địa Đen xuất hiện ở phía ngoài Orel. Genba không qua khỏi khi đối đầu. Phạm vi hiện tượng thay đổi nhưng không có xác nhận toàn bộ thảm họa đã kết thúc.'))
+    if e['id']=='char-3-1':e['related']=list(dict.fromkeys(e['related']+['part-3','char-3-2','char-3-3','char-3-5']))
+
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
 for e in entries:

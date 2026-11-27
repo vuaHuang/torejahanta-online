@@ -1,9 +1,7 @@
-V11.4
-Build: PASS (python build.py).
-API regression: PASS (python test_v114.py /mnt/data/v11_3).
-Chromium: PASS (python test_ui_v114.py); browser localhost blocked by environment, offline HTML plus mocked API used for browser checks. Real API separately tested.
-New chapter word counts: 3198, 3102, 3138, 3511, 3098, 3087, 3044, 3169, 3194, 3076, 3514 (whitespace units; total 35131).
-Part 1 total: 329259; 115 chapters 2000–5000, 24 outlines. All new chapters 3000–5000.
-Wiki: 559 entries; 48 articles with body >1000 whitespace units, 511 shorter reference entries.
-Part 2 illustration, original Part 1 illustration, all ten themes, mobile viewport 390px, update announcement, account/avatar/ranking UI and credit UI tested.
-No real Render deployment or production security audit.
+V11.5
+Build: PASS (python build.py)
+API: PASS (python test_v115.py /mnt/data/v11_4)
+Chromium: PASS (python test_ui_v115.py); offline HTML + mocked API because localhost browser access blocked; actual API separately tested.
+Chapter 116–125 words: 3314,3121,3131,3070,3033,3052,3006,3047,3111,3372; total 31257. Part 1: 125/139 full chapters, 360516 words. 14 outlines.
+Wiki: 572 items, 50 long (>1000 body whitespace units), 522 short. Part 1: 189 character profiles; series 363.
+Part 3 cover desktop/mobile, all 10 themes, wiki, announcement, avatar, reading credits, leaderboard passed. No real Render deployment or production security audit.
