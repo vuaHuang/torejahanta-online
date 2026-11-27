@@ -227,8 +227,18 @@ for row in [
 ('lareth-agreement','Thỏa thuận tại Lareth','Arc & sự kiện','Thỏa thuận hạn chế tranh chấp giữa đoàn TPO, Rita và đại diện cộng đồng.',['Ch. 68: Kotoha đề xuất bảo vệ người ngoài cuộc, quyền quản lý di vật và quyền không gia nhập tổ chức. Rita ký trong phạm vi cá nhân, không đại diện toàn TTO.'],1,['lareth','char-1-16','tpo','tto'],'Bổ sung biên tập V10')]:topic(*row)
 for e in entries:
     if e['id']=='arc-1-4':e['sections'].append(sec('Kết thúc arc (61–65)','Đoàn dân đảo trở về, Hajime nhận một bữa ăn thay phần thưởng cá nhân, hội sửa điều lệ, Haruka xác định Lareth và cả đội rời Selvara.'))
-    if e['id']=='arc-1-5':e['sections'].append(sec('Chương 66–70 đã xuất bản','Enzo dẫn đội tới Lareth; trả kỷ vật, gặp Rita, phát hiện hồ sơ đường sắt, Samehada hỗ trợ cư dân. Các diễn biến 71–87 vẫn là đề cương.'))
+    if e['id']=='arc-1-5':e['sections'].append(sec('Chương 66–70 đã xuất bản','Enzo dẫn đội tới Lareth; trả kỷ vật, gặp Rita, phát hiện hồ sơ đường sắt, Samehada hỗ trợ cư dân. Chương 71–84 đã có văn xuôi đủ độ dài; chương 85–87 là bản ngắn.'))
     if e['id']=='wasteland':e['sections'].append(sec('Góc nhìn cư dân Lareth','Tên khu vực bỏ hoang không có nghĩa nơi này không có cư dân. Enzo, Ilva, Mira, Maiva và những người khác duy trì trường học, ký ức và mạng lưới liên lạc.'))
+
+# V11: verified prose 71–75; short drafts 76–90 are not full chapters.
+for e in entries:
+    if e['id']=='arc-1-5':
+        e['sections'].append(sec('Chương 71–75 (đủ độ dài)', 'Erena và Mirov cung cấp bản sao hồ sơ Lareth; Maki rà soát; Hugo tự xác nhận vai trò hai mặt và sai phạm hồ sơ; Genba yêu cầu công bố thông tin đã xác minh. Chưa xác định đầy đủ nguyên nhân thảm họa.'))
+        e['sections'].append(sec('Chương 76–84 (đủ độ dài)', 'Gen trở lại và cùng Setsuna giúp gia đình Dema ở Meren; Yuuto trải qua hành lang khả thể và tạm ngừng dùng nhẫn. Tại Ordel, hội đồng yêu cầu quyền quản lý phiến đá ký ức, Bando phản đối quyết định đơn phương; Zukan và Haruka đối chiếu dữ liệu. Arven cho xem bản ghi phía bắc, Ren gửi bản chép Kurogawa, Genba yêu cầu tổ đội về trụ sở sau bàn giao. Khi bầu trời Ordel phản chiếu hai cảnh, các phe hỗ trợ cư dân; chưa xác định nguyên nhân.'))
+    if e['id']=='arc-1-6':e['sections'].append(sec('Bản ngắn 88–90', 'Hiro hỗ trợ Yuuto nghỉ ngơi; Haruka và Nao ghi nhận hiện tượng của chiếc nhẫn; Genba nhận báo cáo riêng từ Lục địa Đen. Chưa xác nhận liên hệ giữa hai vấn đề.'))
+    if e['id']=='lareth':e['sections'].append(sec('Hồ sơ viện nghiên cứu (71–75)', 'Nhà lưu giữ Erena, Mirov và nhân chứng Davel giúp đoàn đối chiếu tài liệu. Các cơ quan từng có nhiều mục tiêu; chưa thể xác định toàn bộ trách nhiệm.'))
+    if e['id']=='char-1-15':e['summary'] += ' Ch. 71–75: xác nhận thân phận hai mặt và sai phạm hồ sơ, quyền hạn ở TPO bị đình chỉ.'
+    if e['id']=='char-1-19':e['summary'] += ' Ch. 71–75: phối hợp rà soát hồ sơ Lareth và ghi nhận lời khai Hugo.'
 
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'

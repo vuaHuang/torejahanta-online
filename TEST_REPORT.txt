@@ -1,7 +1,13 @@
-V10 — kiểm thử cục bộ
-- 70 chương Part 1 đạt 2.000–5.000 chữ; 10 chương mới 22.998 chữ, toàn bộ 193.546 chữ.
-- 531 mục Wiki, 30 bài >1.000 chữ, 501 hồ sơ ngắn.
-- Migration V9 -> V10 với CSDL tạm: giữ tài khoản, phiên, bình luận, rating, tiến độ, publication.
-- API: từ chối khách chưa đăng nhập, chương chỉ có đề cương, avatar không hợp lệ, origin sai; mỗi chương chỉ +10 điểm một lần; cập nhật avatar; BXH chỉ opt-in; ẩn BXH giữ điểm; xóa tài khoản cascade điểm; đồng bộ tiến độ không tự tạo điểm.
-- UI Chromium: HTML nạp trực tiếp, API và persistence giả lập do localhost bị ERR_BLOCKED_BY_ADMINISTRATOR. Logo/poster, thanh thông báo, 139 mục chương, 70 văn xuôi, 10 chủ đề, Wiki bộ lọc, avatar, xác nhận điểm và BXH, viewport 390px đều qua kiểm tra. Ảnh tài khoản/BXH là mock.
-- Chưa deploy Render thực, chưa kiểm thử tích hợp browser/server thật hoặc lưu trình duyệt qua reload, chưa kiểm toán bảo mật/tải lớn/PWA thiết bị thật.
+V11.1
+Chronicle Archive V11.0: http://127.0.0.1:8769
+Origin: local Host; secure cookie: False; SQLite: /tmp/tmpit4i4zdh/archive.sqlite3
+Chronicle Archive V11.1: http://127.0.0.1:8769
+Origin: local Host; secure cookie: False; SQLite: /tmp/tmpit4i4zdh/archive.sqlite3
+PASS: V11 -> V11.1 existing accounts/sessions/comments/ratings/progress/publications; avatar validation; opt-in ranking; no duplicate credits; reject outline and anonymous; cross-origin rejected; account deletion cascades.
+
+Real browser localhost unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8771/
+Call log:
+  - navigating to "http://127.0.0.1:8771/", waiting until "domcontentloaded"
+
+Last 10: [2119, 3150, 3176, 3045, 3087, 3061, 3103, 3115, 3183, 3247] 30286 total 233139
+PASS Chromium: HTML with mock API; separate real API test passed ; 84 full-length chapters, 35 long wiki articles, 10 themes, avatar, leaderboard, credit button, mobile layouts, announcement.
