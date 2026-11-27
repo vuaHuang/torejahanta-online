@@ -1,26 +1,26 @@
 /* Seasonal presentation only; reading surfaces retain their original contrast. */
-body[data-christmas="on"][data-theme="dark"]{--bg:#071e19;--panel:#102d26;--panel2:#183a31;--text:#f7f4eb;--muted:#bacdc5;--line:#34594a;--gold:#f2d398;background:radial-gradient(ellipse at 50% 0,#235343 0,transparent 55%),radial-gradient(ellipse at 100% 28%,#54202c88 0,transparent 45%),var(--bg);background-attachment:fixed}
-body[data-christmas="on"][data-theme="light"]{--bg:#eff6f2;--panel:#fffefa;--panel2:#e4efe8;--text:#183b30;--muted:#49675b;--line:#b7cfc0;--gold:#8b263b;background:linear-gradient(140deg,#f6fbff,#e0eee5 60%,#f6e6e6);background-attachment:fixed}
-body[data-christmas="on"] .topbar{border-bottom:1px solid #d9bc7e;background:linear-gradient(100deg,#0a3025,#12382e 50%,#572333);color:#fff;box-shadow:0 6px 22px #0002}
-body[data-christmas="on"] .topbar .nav,body[data-christmas="on"] .brand-title small{color:#d5e6dc}
-body[data-christmas="on"] .topbar .nav a.active,body[data-christmas="on"] .topbar .nav a:hover{color:#ffe3a0}
-body[data-christmas="on"] .topbar .btn{background:#173e31;color:#fff;border-color:#7aa48b66}
-body[data-christmas="on"] .topbar:after{content:"";height:3px;position:absolute;bottom:-3px;left:0;right:0;background:repeating-linear-gradient(115deg,#a83b4e 0 13px,#f5e6c7 13px 21px,#367a60 21px 34px,#f5e6c7 34px 42px);opacity:.9;pointer-events:none}
-body[data-christmas="on"] .brand-photo{border:2px solid #f1d298;box-shadow:0 0 0 3px #285d4a}
-body[data-christmas="on"] .btn.primary{background:#9c3246;border-color:#c45a6a;color:white}
-body[data-christmas="on"] .anniversary-hero{border-color:#d8b56b;box-shadow:0 18px 55px #0004}
-body[data-christmas="on"] .anniversary-hero:after{background:linear-gradient(90deg,#092b23 0%,#092b23f5 31%,#092b2380 61%,#311b2d18 100%)}
-body[data-christmas="on"] .anniversary-hero h1 em{color:#ffe0a2}
+body[data-christmas="on"][data-theme="dark"]{--bg:#071525;--panel:#14283c;--panel2:#1d354e;--text:#f1f8ff;--muted:#b5cbe0;--line:#345574;--gold:#c6e6ff;background:radial-gradient(ellipse at 50% 0,#244b73 0,transparent 55%),radial-gradient(ellipse at 100% 28%,#303a7488 0,transparent 45%),var(--bg);background-attachment:fixed}
+body[data-christmas="on"][data-theme="light"]{--bg:#edf5fc;--panel:#fafdff;--panel2:#e0edf8;--text:#18354e;--muted:#47647c;--line:#bfd5e8;--gold:#235c93;background:linear-gradient(140deg,#f6fbff,#deebf8 60%,#e8e8fa);background-attachment:fixed}
+body[data-christmas="on"] .topbar{border-bottom:1px solid #9ccbe8;background:linear-gradient(100deg,#0b2339,#142f4a 50%,#26395f);color:#fff;box-shadow:0 6px 22px #0002}
+body[data-christmas="on"] .topbar .nav,body[data-christmas="on"] .brand-title small{color:#dceaf8}
+body[data-christmas="on"] .topbar .nav a.active,body[data-christmas="on"] .topbar .nav a:hover{color:#c8eeff}
+body[data-christmas="on"] .topbar .btn{background:#1d3955;color:#fff;border-color:#80aed166}
+body[data-christmas="on"] .topbar:after{content:"";height:3px;position:absolute;bottom:-3px;left:0;right:0;background:linear-gradient(90deg,transparent,#b5e6ff,#7791dc,#b5e6ff,transparent);opacity:.9;pointer-events:none}
+body[data-christmas="on"] .brand-photo{border:2px solid #bfe5ff;box-shadow:0 0 0 3px #36658e}
+body[data-christmas="on"] .btn.primary{background:#315c94;border-color:#6c9bce;color:white}
+body[data-christmas="on"] .anniversary-hero{border-color:#92bee8;box-shadow:0 18px 55px #0004}
+body[data-christmas="on"] .anniversary-hero:after{background:linear-gradient(90deg,#0a1d31 0%,#0a1d31f5 31%,#0a1d3180 61%,#20315b18 100%)}
+body[data-christmas="on"] .anniversary-hero h1 em{color:#c7eaff}
 .season-kicker{display:none}
-body[data-christmas="on"] .season-kicker{display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:12px;color:#ffe4b2;border:1px solid #ffe4b266;border-radius:999px;padding:5px 12px;background:#7a25386b;margin-bottom:12px}
-body[data-christmas="on"] .v10-strip{border:1px solid #ae9465;background:linear-gradient(110deg,#153f31,#532434);color:#fff7e9;border-radius:12px}
-body[data-christmas="on"] .v10-strip strong{color:#ffdc94}
-body[data-christmas="on"] .v10-strip span{color:#f0e8df}
-body[data-christmas="on"] .v10-strip button{background:#153b30;color:#fff;border-color:#d2bc7e77}
-body[data-christmas="on"] .mobile-dock{background:#0d3127;color:#fff;border-top:1px solid #d7b977}
-body[data-christmas="on"] .mobile-dock a{color:#c9dcd3}
-body[data-christmas="on"] .mobile-dock a.active{color:#ffdf9e}
-body[data-christmas="on"] .footer{border-top-color:#b49c6555}
+body[data-christmas="on"] .season-kicker{display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:12px;color:#d6f1ff;border:1px solid #d6f1ff66;border-radius:999px;padding:5px 12px;background:#315b936b;margin-bottom:12px}
+body[data-christmas="on"] .v10-strip{border:1px solid #698bb0;background:linear-gradient(110deg,#183955,#263a63);color:#eef8ff;border-radius:12px}
+body[data-christmas="on"] .v10-strip strong{color:#ccefff}
+body[data-christmas="on"] .v10-strip span{color:#deebf8}
+body[data-christmas="on"] .v10-strip button{background:#193650;color:#fff;border-color:#a9d1f477}
+body[data-christmas="on"] .mobile-dock{background:#112d46;color:#fff;border-top:1px solid #8bb7db}
+body[data-christmas="on"] .mobile-dock a{color:#c8dced}
+body[data-christmas="on"] .mobile-dock a.active{color:#c5eaff}
+body[data-christmas="on"] .footer{border-top-color:#7cadd055}
 #christmasSnow{display:none;position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0;contain:strict}
 body[data-christmas="on"][data-snow="on"] #christmasSnow{display:block}
 body[data-christmas="on"] #app,body[data-christmas="on"] .footer{position:relative;z-index:1}
@@ -28,15 +28,20 @@ body[data-christmas="on"] #app,body[data-christmas="on"] .footer{position:relati
 body[data-theme="light"] .snowflake,body[data-theme="sepia"] .snowflake{background:#819eae;box-shadow:none}
 @keyframes snowfall{0%{transform:translate3d(0,-20px,0)}50%{transform:translate3d(var(--drift),52vh,0)}100%{transform:translate3d(0,108vh,0)}}
 body[data-reading="yes"] #christmasSnow{opacity:.35}
-.christmas-greeting{padding:24px;border:1px solid #c7a96c;border-radius:16px;background:radial-gradient(ellipse at 90% 0,#537e5a66,transparent 55%),linear-gradient(140deg,#123d2f,#122820 52%,#632637);color:#fff8e8;position:relative;overflow:hidden}
-.christmas-greeting .winter-label{font-weight:800;font-size:11px;letter-spacing:.16em;color:#ffe1a4}
+.christmas-greeting{padding:24px;border:1px solid #80b8dd;border-radius:16px;background:radial-gradient(ellipse at 90% 0,#547fbd66,transparent 55%),linear-gradient(140deg,#133957,#10273e 52%,#343b69);color:#f0f8ff;position:relative;overflow:hidden}
+.christmas-greeting .winter-label{font-weight:800;font-size:11px;letter-spacing:.16em;color:#c5ebff}
 .christmas-greeting h3{font:700 clamp(26px,5vw,42px)/1.18 var(--reader);margin:12px 0}
-.christmas-greeting .winter-stars{font-size:22px;letter-spacing:10px;color:#ffe1a4}
-.christmas-greeting p{margin:10px 0 18px;color:#e0eee7}
+.christmas-greeting .winter-stars{font-size:22px;letter-spacing:10px;color:#c5ebff}
+.christmas-greeting p{margin:10px 0 18px;color:#e0edf8}
 .christmas-greeting .winter-items{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
 .christmas-greeting .winter-items div{background:#ffffff0b;border:1px solid #ffffff29;border-radius:10px;padding:9px 12px;font-size:13px}
-.christmas-greeting .btn.primary{background:#a43a4d;color:#fff;border-color:#df8d99}
-.christmas-greeting .btn.ghost{border-color:#b9cfb8;color:#fff;background:#133329}
-@media(max-width:800px){body[data-christmas="on"] .anniversary-hero:after{background:linear-gradient(0deg,#092b23 4%,#092b23ee 34%,#092b2399 68%,#092b2310 100%)}.snowflake:nth-child(n+23){display:none}.christmas-greeting{padding:17px}.christmas-greeting .winter-items{grid-template-columns:1fr}}
+.christmas-greeting .btn.primary{background:#365e9a;color:#fff;border-color:#8fc0f3}
+.christmas-greeting .btn.ghost{border-color:#99b9d9;color:#fff;background:#16344f}
+@media(max-width:800px){body[data-christmas="on"] .anniversary-hero:after{background:linear-gradient(0deg,#0a1d31 4%,#0a1d31ee 34%,#0a1d3199 68%,#0a1d3110 100%)}.snowflake:nth-child(n+23){display:none}.christmas-greeting{padding:17px}.christmas-greeting .winter-items{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){#christmasSnow{display:none!important}.snowflake{animation:none!important}}
 @media(max-width:650px){body[data-christmas="on"] .v10-strip{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;padding:12px 14px}body[data-christmas="on"] .v10-strip strong{grid-column:1/3;grid-row:1}body[data-christmas="on"] .v10-strip span{grid-column:1/3;grid-row:2;min-width:0;font-size:12px;line-height:1.55}body[data-christmas="on"] .v10-strip [data-v10="details"]{grid-column:3;grid-row:2;margin:0;white-space:nowrap}body[data-christmas="on"] .v10-strip [data-v10="dismiss"]{grid-column:3;grid-row:1;justify-self:end;margin:0;padding:3px 9px;min-height:28px}}
+
+/* Subtle drifting aurora, behind the existing snow layer. */
+#christmasSnow::before{content:"";position:absolute;inset:-20%;background:radial-gradient(ellipse at 30% 25%,#66b8fa28,transparent 47%),radial-gradient(ellipse at 75% 15%,#a0a0ef20,transparent 50%);animation:winterAurora 22s ease-in-out infinite alternate;pointer-events:none}
+@keyframes winterAurora{from{transform:translate3d(-4%,0,0)}to{transform:translate3d(5%,8%,0)}}
+@media(prefers-reduced-motion:reduce){#christmasSnow::before{animation:none!important}}

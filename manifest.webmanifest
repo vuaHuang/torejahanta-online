@@ -1,1 +1,24 @@
-{"name":"Torejāhantā no Nikki — Chronicle Archive","short_name":"Chronicle","lang":"vi","start_url":"./#home","scope":"./","display":"standalone","background_color":"#071e19","theme_color":"#12382e","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
+{
+  "name": "Torejāhantā no Nikki — Chronicle Archive",
+  "short_name": "Chronicle",
+  "lang": "vi",
+  "start_url": "./#home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071525",
+  "theme_color": "#142f4a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

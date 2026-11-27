@@ -387,6 +387,15 @@ for e in entries:
     if e['id']=='char-9-1':
         e['related']=list(dict.fromkeys(e['related']+['part-9','char-9-2','char-9-3','char-9-4','reset']))
 
+# V12.2: cập nhật diễn biến đã được viết, giữ nguyên ID Wiki cũ.
+for e in entries:
+    if e['id'] in ('part-2','arc-2-2','arc-2-3','char-2-1','char-2-8','char-2-9','char-2-28','neralis','kajuran','apollo'):
+        e['sections'].append(sec('Diễn biến V12.2 (ch.37–46)',['Các cuộc trao đổi ở Neralis mở rộng từ tên gọi sang quyền sở hữu và sự đồng thuận; Gemoe tham dự quan sát. Dị tượng xuất hiện ở cả hai thế giới khi liên lạc tạm dừng.','Ch.44 xác nhận đoàn Kajuran xuất hiện vật lý, dù TPO chưa chấp thuận chuyến thăm; arc 2 khép lại. Ch.45–46 Gemoe và Rossa xuất hiện, nhưng Raido và Rin chưa chấp nhận so tài. Chưa có Phase hoặc cuộc đối đầu với Cross.']))
+        e['related']=list(dict.fromkeys(e['related']+['neralis','arc-2-3']))
+    if e['id']=='part-10':
+        e['sections'].append(sec('Bìa V12.2','Ảnh Ayakashi Koyomi do người sáng tác cung cấp. Bìa nền trăng đỏ và London, nhúng trực tiếp trong HTML; 112 chương vẫn ở dạng đề cương.'))
+        e['related']=list(dict.fromkeys(e['related']+['char-10-1']))
+
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
 for e in entries:
