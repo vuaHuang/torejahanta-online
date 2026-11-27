@@ -1,7 +1,4 @@
-V11.6
-Build: PASS (python build.py)
-API: PASS (python test_v116.py /mnt/data/v11_5)
-Chromium: PASS (python test_ui_v116.py); offline HTML + mocked API because localhost browser access blocked; actual API separately tested.
-Chapter 126–135 words: 3405,3443,3200,3112,3054,3060,3361,3239,3487,3628; total 32989. Part 1: 135/139 full chapters, 393505 words. 4 outlines. Chapters 1–125 unchanged.
-Wiki: 582 items, 52 long (>1000 body whitespace units), 530 short. Part 1: 196 character profiles; series 370.
-Part 4 cover desktop/mobile, all 10 themes, wiki, announcement, avatar, reading credits, leaderboard passed. No real Render deployment or production security audit.
+V11.7
+PASS test_v117.py: API local V11.6 → V11.7 migration, accounts, sessions, comments, avatar, credits, ranking, duplicate credits, outline rejection.
+PASS test_ui_v117.py: offline Chromium, 139 Part 1 chapters, 6 Part 2 chapters, 10 new chapters all 3000–5000 whitespace words, transition, Part 5 cover, 54 detailed Wiki tiles, mobile 390px.
+No live Render deployment or integrated online browser test.

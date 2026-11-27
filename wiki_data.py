@@ -326,6 +326,16 @@ for e in entries:
     if e['id']=='black-continent':e['sections'].append(sec('Chương 132','Giai đoạn lan rộng kết thúc theo báo cáo mới nhất; chưa xác nhận đầy đủ số phận thực thể được gọi là Vua Lục địa Đen hay nguyên nhân toàn bộ dị tượng.'))
     if e['id']=='char-4-1':e['related']=list(dict.fromkeys(e['related']+['part-4','char-4-2','char-4-3','char-4-5','char-4-6']))
 
+# V11.7 — end of Part 1 and opening of Part 2.
+add('arvenza','Arvenza','Địa lý','Thị trấn vùng biên có kho lưu giữ đồ vật của cư dân, nhiệm vụ đầu tiên của tổ đội Raido.',2,'Bổ sung biên tập V11.7',sections=[sec('Diễn biến ch.5–6',['Ema Lorne và Soren Ilva phối hợp Kido Fumihiro, Hiro, Rin, Garou và Raido.','Dải sáng được quan sát; Huy hiệu Zeus phản ứng ngắn, chưa xác nhận nguồn gốc. Các gia đình được thông báo về kết quả ban đầu.'])],related=['part-2','supernova','zeus'],link='#read/2/5')
+for e in entries:
+    if e['id']=='arc-1-8':
+        e['summary']='Chương 133–139 · Hậu chiến và di sản. Đã hoàn thành cả 7 chương.'
+    if e['id'] in ('arc-1-8','part-1','char-1-1'):
+        e['sections'].append(sec('Hồi kết đã xuất bản (136–139)',['Setsuna trả nợ quán mì, rời TPO, thăm Kurogawa và lưu bản sao bản đồ. Các năm lãng du được kể qua thư, lời chứng và ghi chép. Qua đời tuổi 69.','Sau hậu ký, truyện trở lại mốc năm năm sau đại thảm họa để mở Part 2; không phải năm năm sau khi Setsuna qua đời.']))
+    if e['id'] in ('part-2','arc-2-1','char-2-1','char-2-2','char-2-3','char-2-4','supernova'):
+        e['sections'].append(sec('Diễn biến đã viết (Part 2, ch.1–6)',['Raido gia nhập nhóm Hiro cùng Rin và Garou; gặp lại Akemi và Shou, trao đổi với Taira. Ch.4 giới thiệu đủ 12 Siêu Tân Tinh.','Hajime giao nhiệm vụ Arvenza; nhóm khảo sát dải sáng, chưa xác định nguồn gốc. Các Phase và cuộc xâm lược thuộc mốc sau.']))
+
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
 for e in entries:
