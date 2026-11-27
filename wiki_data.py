@@ -358,6 +358,21 @@ for e in entries:
         e['sections'].append(sec('Trở lại ở Part 2','Ch.24–26: tham gia đối chiếu hiện vật Elnor theo thỏa thuận với hội đồng. Trở lại nghề không xóa trách nhiệm quá khứ.'))
     if e['id']=='char-7-1':e['related']=list(dict.fromkeys(e['related']+['part-7','iron-wall','apocalypse','char-7-2']))
 
+# V12.0: verified revision scenes, with cross-links and source boundaries.
+for e in entries:
+    if e['id']=='char-2-28':
+        e['sections'].append(sec('Lần xuất hiện trong văn xuôi V12.0','Ch.26: Sena đối chiếu ký hiệu với Faust ở gian lưu trữ Kajuran, nhắc rằng hình dạng giống nhau chưa đủ để xác nhận ý nghĩa. Tổ đội Raido chưa biết danh tính Sena.'))
+        e['related']=list(dict.fromkeys(e['related']+['char-2-12','kajuran','apollo']))
+    if e['id']=='char-2-12':
+        e['related']=list(dict.fromkeys(e['related']+['char-2-28','char-6-9','apollo','kajuran']))
+    if e['id']=='char-8-1':
+        e['related']=list(dict.fromkeys(e['related']+['char-8-2','char-8-6','char-8-7','arc-8-5','arc-8-6','reset']))
+    if e['id']=='part-8':
+        e['sections'].append(sec('Bìa V12.0','Ảnh Mikage Seijin do người sáng tác cung cấp, được nhúng trong HTML ở trang chủ, thư viện và chi tiết Part 8. Bìa không thay đổi trạng thái xuất bản các chương.'))
+        e['related']=list(dict.fromkeys(e['related']+['char-8-1']))
+    if e['id'] in ('part-2','arc-2-1','arc-2-2'):
+        e['sections'].append(sec('Bản biên tập V12.0','Chương 17–26 được bổ sung cảnh mới về lời chứng của cư dân Arvenza, lịch sử Ordel, sinh hoạt học viện, quyền bảo quản hiện vật Elnor và việc đối chiếu ký hiệu ở Kajuran. Giữ nguyên các mốc và kết thúc của V11.9. Chương 27 trở đi chưa có văn xuôi hoàn chỉnh.'))
+
 # Detailed articles are written independently, not repeated to inflate word counts.
 long_dir=root/'wiki_long'
 for e in entries:
